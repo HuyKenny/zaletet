@@ -565,3 +565,5 @@ a.zt4-flap{display:inline-flex;align-items:center;text-decoration:none}
 .zt4-split .zt4-h2+.zt4-text{margin-top:16px}
 @media (min-width:761px){.zt4-bymonth__row{gap:0 44px}}
 .zt4-prose .zt4-temp{border:0}
+.zt4-board a.zt4-flap,.zt4-board a.zt4-flap:hover{color:var(--amber)}
+.zt4-prose p a:not(.zt4-btn),.zt4-center a:not(.zt4-more):not(.zt4-btn){text-decoration:underline;text-underline-offset:3px}
