@@ -8,23 +8,27 @@ import top from '../data/main/deals-top.html?raw';
 import note from '../data/main/deals-note.html?raw';
 import bottom from '../data/main/deals-bottom.html?raw';
 import { js, DEALS_PER, HOME_CRUMB, dealDest, deals, num, pageCount, pager, strip, type Crumb } from '../lib/site';
-import { pageSeo } from '../lib/seo';
+import { pageSeo, retitle } from '../lib/seo';
 const { n = 1 } = Astro.props as { n?: number };
 const base = '/levne-letenky-za-akcni-cenu/';
 const crumbs: Crumb[] = [HOME_CRUMB, ['Akční letenky', base]];
 const total = pageCount(deals.length, DEALS_PER);
 const rows = deals.slice((n - 1) * DEALS_PER, n * DEALS_PER);
 const url = (i: number) => (i === 1 ? base : `${base}strana/${i}/`);
+const live = pageSeo(base)!, places = [...new Set(rows.map((p) => dealDest(p)).filter((x) => x !== x.toUpperCase()))].slice(0, 4).join(', ');
+// pages 2+ are pages of their own: canonical to page 1 hid the older deals from Google
+const paged = n === 1 ? live : { ...retitle(live, `Akční letenky z Prahy a okolí – strana ${n} z ${total} | Zaletět`, `Akční letenky, strana ${n} z ${total}: ${places} a další. Cena, termíny a odletové letiště u každé nabídky.`), canonical: `https://zaletet.cz${url(n)}` };
+if (n > 1) paged.og = paged.og.map(([k, v]) => [k, k === 'og:url' ? paged.canonical! : v]);
 const bg = (p: any) => p.img ? `background-image:linear-gradient(180deg,rgba(7,18,44,.12) 0%,rgba(7,18,44,.56) 100%),url(${(p.img.sizes.medium_large || [p.img.src])[0]});` : undefined;
 ---
-<Base seo={{ ...pageSeo(base)!, ldx: [] /* the FAQ block is part of the page body */ }} nav={base} crumbs={crumbs} sticky={false} bodyClass="page-id-6010">
+<Base seo={{ ...paged, ldx: [] /* the FAQ block is part of the page body */ }} nav={base} crumbs={crumbs} sticky={false} bodyClass="page-id-6010">
 <style is:inline slot="head" set:html={css.replace(/\s+/g, ' ')}></style>
 <section class="zt4-hero zt4-hero--page">
 	<div class="zt4-wrap">
 		<Crumbs items={crumbs} />
 		<div class="zt4-hero__copy zt4-hero__copy--wide">
 			<p class="zt4-eyebrow zt4-eyebrow--amber">Akční letenky</p>
-			<h1 class="zt4-h1">Levné letenky za akční cenu</h1>
+			<h1 class="zt4-h1">Levné letenky za akční cenu{n > 1 && ` – strana ${n}`}</h1>
 			<p class="zt4-lead">Čerstvé tipy na levné letenky, akční letenky z Prahy i výhodné odlety z okolních letišť. Nabídky hlídáme průběžně a u každé najdete cenu, trasu, termíny a rychlý důvod, proč může dávat smysl.</p>
 		</div>
 	</div>

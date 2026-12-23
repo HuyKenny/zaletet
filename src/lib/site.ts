@@ -117,9 +117,41 @@ export function postRoute(html: string) {
 	return { from: a?.[1] || '', to: a?.[2] || '', dep: d ? `${d[1]}-${d[2]}-${d[3]}` : '', ret: r ? `${r[1]}-${r[2]}-${r[3]}` : '' };
 }
 export const catCodes: Record<string, string[]> = { spanelsko: ['BCN', 'AGP', 'TFS'], portugalsko: ['LIS', 'OPO', 'FNC'], italie: ['ROM', 'MIL'], nizozemsko: ['AMS'], malta: ['MLA'] };
-const ascii = (s: string) => lower(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '-');
+/** 16 route pages: which one a deal flies to (airport code in the partner link, else the destination name) */
+function dealRoute(p: Post) {
+	const n = `-${ascii(p.deal?.destination || '')}-`;
+	return byCode(postRoute(p.noRoute ? '' : p.content).to) || dests.find((d) => { const c = `-${ascii(d.city)}-`, t = `-${ascii(d.to.split(' ').slice(1).join(' '))}-`; return d.code === 'OPO' ? n === c || n === t : n.includes(c) || n.includes(t); });
+}
+const fact = (p: Post, k: string) => new RegExp(`<dt>${k}</dt>\\s*<dd>([^<]+)`, 'u').exec(p.content)?.[1] || '';
+// the facts box is what the article says; the imported deal fields are only a fallback ("INDONÉSIE za super cenu")
+const place = (s: string) => ascii(s.split(/[,(]/)[0].trim());
+const from = (p: Post) => place(fact(p, 'Odlet') || p.deal?.origin || ''), to = (p: Post) => place(fact(p, 'Destinace') || p.deal?.destination || '');
+const byRoute = new Map<string, Post[]>(), byPlace = new Map<string, Post[]>(), pos = new Map<string, number>();
+deals.forEach((p, i) => {
+	pos.set(p.slug, i);
+	const d = to(p); if (!d) return;
+	for (const [m, k] of [[byRoute, `${from(p)}>${d}`], [byPlace, d]] as const) m.has(k) ? m.get(k)!.push(p) : m.set(k, [p]);
+});
+/** newest later deal on the same route */
+export const newerDeal = (p: Post) => { const n = byRoute.get(`${from(p)}>${to(p)}`)?.[0]; return n && n.date > p.date && n.slug !== p.slug ? n : undefined; };
+/** links under a deal: same destination, the two newest, then its neighbours in time – so every deal gets links, not only the latest four */
+export function dealRelated(p: Post) {
+	const i = pos.get(p.slug) ?? 0, o = new Map<string, Post>();
+	for (const x of [...(byPlace.get(to(p)) || []).filter((x) => x.slug !== p.slug).slice(0, 3), ...deals.slice(0, 2), ...deals.slice(i + 1, i + 5), ...deals.slice(Math.max(0, i - 4), i)]) if (x.slug !== p.slug) o.set(x.slug, x);
+	return [...o.values()].slice(0, 7);
+}
+/** links on a route page: guides about the destination first, then its latest deals */
+export const routePosts = (d: Dest) => [...posts.filter((p) => !p.deal && postDest(p) === d).sort((a, b) => +/^(pocasi|kdy-koupit)/.test(b.slug) - +/^(pocasi|kdy-koupit)/.test(a.slug)).slice(0, 4), ...deals.filter((p) => dealRoute(p) === d).slice(0, 5)];
+export const weather = posts.filter((p) => p.slug.startsWith('pocasi-')).sort((a, b) => a.slug.localeCompare(b.slug));
+export const weatherName = (p: Post) => /Počasí (?:na|v|ve) ([^:]+?)(?: po měsících| a kdy|:|$)/u.exec(strip(p.title))?.[0].replace(/ (po měsících| a kdy|:)$/u, '').replace(/ a kdy$|:$/u, '') || strip(p.title);
+/** heading levels without gaps (old articles started with h3 or h4) */
+export function fixHeadings(html: string) {
+	const st: number[] = [];
+	return html.replace(/<h([2-6])\b([^>]*)>([\s\S]*?)<\/h\1>/g, (_, l, a, t) => { while (st.length && st[st.length - 1] >= +l) st.pop(); st.push(+l); return `<h${st.length + 1}${a}>${t}</h${st.length + 1}>`; });
+}
+function ascii(s: string) { return lower(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '-'); }
 /** destination a blog article is about (by slug: "pocasi-madeira", "kdy-koupit-letenky-do-parize"), if we have a route page for it */
-export const postDest = (p: Post) => p.slug.includes('thajsko') ? byCode('BKK') : dests.find((d) => `-${p.slug}`.includes('-' + ascii(d.city).slice(0, 4)) || `-${p.slug}-`.includes(`-${ascii(d.to.split(' ').slice(1).join(' '))}-`));
+export const postDest = (p: Post) => p.deal ? dealRoute(p) : p.slug.includes('thajsko') ? byCode('BKK') : dests.find((d) => `-${p.slug}`.includes('-' + ascii(d.city).slice(0, 4)) || `-${p.slug}-`.includes(`-${ascii(d.to.split(' ').slice(1).join(' '))}-`));
 /** script URL with a content hash: /js/* is edge-cached for an hour, new HTML must never run with the old script */
 export const js = (f: string) => `/js/${f}?v=${crc32(readFileSync(`public/js/${f}`, 'utf8')).toString(36)}`;
 export const pageCount = (n: number, per = PER_PAGE) => Math.max(1, Math.ceil(n / per));

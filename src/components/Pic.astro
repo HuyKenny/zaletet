@@ -1,7 +1,7 @@
 ---
 import { imgAttrs, type Img } from '../lib/site';
-interface Props { img: Img; size?: 'large' | 'medium_large'; sizes: string; eager?: boolean | 'eager'; class?: string }
-const { img, size = 'large', sizes, eager = false, class: cls } = Astro.props;
+interface Props { img: Img; alt?: string; size?: 'large' | 'medium_large'; sizes: string; eager?: boolean | 'eager'; class?: string }
+const { img, alt = '', size = 'large', sizes, eager = false, class: cls } = Astro.props;
 const a = imgAttrs(img, size);
 ---
-<img width={a.width} height={a.height} src={a.src} alt={img.alt} srcset={a.srcset} sizes={sizes} decoding="async" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? (eager === true ? 'high' : 'auto') : undefined} class={cls || undefined} />
+<img width={a.width} height={a.height} src={a.src} alt={img.alt || alt} srcset={a.srcset} sizes={sizes} decoding="async" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? (eager === true ? 'high' : 'auto') : undefined} class={cls || undefined} />

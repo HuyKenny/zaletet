@@ -14,7 +14,7 @@ for (const [p, v] of Object.entries(known)) {
 	else if (v[1] && r.to && new URL(r.to, 'https://zaletet.cz').href.split('?')[0] !== new URL(v[1], 'https://zaletet.cz').href.split('?')[0]) E('target', `${p} ${v[1]} -> ${r.to}`);
 }
 // 2) pages
-const seenT = new Map(), okLink = new Map(), smap = new Set();
+const inl = new Map(), seenT = new Map(), okLink = new Map(), smap = new Set();
 for (const f of all.filter((f) => /sitemap\d*\.xml$/.test(f))) for (const m of readFileSync(f, 'utf8').matchAll(/<loc>([^<]+)</g)) smap.add(new URL(m[1]).pathname);
 for (const f of html) {
 	const h = readFileSync(f, 'utf8'), p = '/' + f.slice(5).replace(/index\.html$/, ''), is404 = f.endsWith('404.html');
@@ -22,7 +22,16 @@ for (const f of html) {
 	if (!t) E('title', p); if ((h.match(/<h1\b/g) || []).length !== 1) E('h1', p);
 	const index = !/noindex/.test(robots);
 	if (index && !can) E('canonical', p);
-	if (index && can === 'https://zaletet.cz' + p) { if (!smap.has(p) && !/\/page\/\d+\/$/.test(p)) E('not in sitemap', p); }
+	if (index && can === 'https://zaletet.cz' + p) { if (!smap.has(p) && !/\/(page|strana)\/\d+\/$/.test(p)) E('not in sitemap', p); }
+	if (index) {
+		const d = /name="description" content="([^"]+)"/.exec(h)?.[1]; if (!d) E('description', p);
+		if (can !== 'https://zaletet.cz' + p) E('canonical elsewhere', p);
+		if (seenT.has(t)) E('duplicate title', `${p} = ${seenT.get(t)}`); else seenT.set(t, p);
+		if (/<img(?![^>]*\balt="[^"]+")[^>]*>/.test(h.replace(/<noscript[\s\S]*?<\/noscript>/g, '').replace(/aria-hidden="true"[\s\S]*?<\/section>/, ''))) E('img alt', p);
+		const main = h.slice(h.indexOf('<main'), h.indexOf('</main>')), hs = [...main.matchAll(/<h([1-6])\b/g)].map((m) => +m[1]); if (hs.some((l, i) => i && l > hs[i - 1] + 1)) E('heading levels', p);
+		for (const u of new Set([...main.matchAll(/href="(\/letenky-praha-[a-z-]+\/)"/g)].map((m) => m[1]))) if (u !== p) inl.set(u, (inl.get(u) || 0) + 1);
+		for (const m of h.matchAll(/<script[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/g)) for (const n of JSON.parse(m[1])['@graph'] || []) if (n['@type'] === 'BlogPosting' && !(n.headline && n.author?.name && n.datePublished)) E('article data', p);
+	}
 	if (!index && smap.has(p)) E('noindex in sitemap', p);
 	for (const m of h.matchAll(/<script[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1]); } catch { E('json-ld', p); } }
 	if (/undefined|\[object Object\]|NaN/.test(h.replace(/<script[\s\S]*?<\/script>/g, ''))) E('text', p);
@@ -35,6 +44,7 @@ for (const f of html) {
 		}
 	}
 }
+for (const f of html) if (f.startsWith('dist/letenky-praha-') && readFileSync(f, 'utf8').includes('zt4-hero--route"')) { const u = f.slice(4, -10), n = inl.get(u) || 0; if (n < 5) E('route links', `${u} ${n}`); }
 // 3) sitemaps list only pages that answer 200
 for (const p of smap) if (!p.endsWith('.xml') && resolve(p).status !== 200) E('sitemap', p);
 for (const f of ['robots.txt', 'sitemap_index.xml', 'feed/index.xml', '404.html', '_headers', 'data/places.json', 'data/clanky.json']) if (!existsSync('dist/' + f)) E('missing', f);

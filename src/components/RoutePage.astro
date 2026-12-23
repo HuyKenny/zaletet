@@ -5,8 +5,8 @@ import DestCard from './DestCard.astro';
 import Faq from './Faq.astro';
 import Pic from './Pic.astro';
 import Search from './Search.astro';
-import { HOME_CRUMB, cheapest, dLong, dStamp, dests, kc, lower, mediaImg, monthSearch, months, num, offers, pageData, posts, stops, type Crumb, type Dest } from '../lib/site';
-import { pageSeo } from '../lib/seo';
+import { HOME_CRUMB, cheapest, dLong, dStamp, dests, kc, lower, mediaImg, monthSearch, months, num, offers, pageData, routePosts, stops, type Crumb, type Dest } from '../lib/site';
+import { pageSeo, retitle } from '../lib/seo';
 const { d } = Astro.props as { d: Dest };
 const data = pageData(d), code = d.code, img = mediaImg(d.media);
 const crumbs: Crumb[] = [HOME_CRUMB, ['Destinace', '/levne-letenky-z-prahy/'], [`Letenky ${d.to}`, d.url]];
@@ -15,14 +15,17 @@ const prices = ms.map((m) => m.row?.price || 0).filter(Boolean);
 const max = Math.max(0, ...prices), min = prices.length ? Math.min(...prices) : 0;
 const best = ms.filter((m) => m.row && m.row.price <= min * 1.06).map((m) => lower(m.label)).slice(0, 2);
 const when = data.sections[0];
-const stem = lower([...d.city].slice(0, Math.max(4, [...d.city].length - 1)).join(''));
-const related = posts.filter((p) => lower(p.title).includes(stem)).slice(0, 4);
+const related = routePosts(d);
+const seo = pageSeo(d.url)!, title = cheap ? `Letenky ${d.to} z Prahy od ${kc(cheap.price)} | Zaletět` : seo.title;
+// airlines and stops as they are in tonight's offers, nothing guessed
+const lines = (l: typeof off) => [...new Set(l.map((o) => o.airline))].filter((a) => a && a !== 'dle nabídky').slice(0, 4).join(', ');
+const direct = lines(off.filter((o) => o.transfers === 0)), withStop = lines(off.filter((o) => (o.transfers || 0) > 0));
 const rel = new Set<string>();
 for (const r of data.related) for (const x of dests) if (r.href.includes(`/${x.slug}/`) && x.code !== code) rel.add(x.code);
 for (const x of dests) { if (rel.size >= 4) break; if (x.code !== code && x.moods.some((m) => d.moods.includes(m))) rel.add(x.code); }
 const S = '(max-width: 720px) 100vw, 470px';
 ---
-<Base seo={pageSeo(d.url)!} nav="/levne-letenky-z-prahy/" crumbs={crumbs} faq={data.faq} lcp={[img, S]}>
+<Base seo={retitle(seo, title)} nav="/levne-letenky-z-prahy/" crumbs={crumbs} faq={data.faq} lcp={[img, S]}>
 <section class="zt4-hero zt4-hero--route">
 	<div class="zt4-wrap">
 		<Crumbs items={crumbs} />
@@ -100,6 +103,9 @@ const S = '(max-width: 720px) 100vw, 470px';
 				{s.p.map((p: string) => <p set:html={p} />)}
 				{s.boxes.length > 0 && <div class="zt4-boxes">{s.boxes.map((b: any) => <div class="zt4-box"><h3>{b.h}</h3>{b.p.map((p: string) => <p set:html={p} />)}</div>)}</div>}
 			</>)}
+			<h2>Jak dlouho trvá let z Prahy {d.to}</h2>
+			<p>{d.direct ? <>Přímý let z Prahy {d.to} trvá <strong>{d.flight}</strong>. S přestupem počítejte podle délky čekání o několik hodin víc.</> : <>Cesta z Prahy {d.to} trvá celkem <strong>{d.flight}</strong>. Přesný čas záleží hlavně na délce přestupu.</>} Přilétá se na letiště {d.airport}.</p>
+			{(direct || withStop) && <p>{direct && <>V aktuálních nabídkách létá přímo {direct}. </>}{withStop && <>S přestupem teď nabízí let {withStop}.</>}</p>}
 		</article>
 		<aside class="zt4-aside">
 			<div class="zt4-card zt4-facts">

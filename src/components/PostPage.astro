@@ -5,17 +5,20 @@ import DealBox from './DealBox.astro';
 import FareBox from './FareBox.astro';
 import Pic from './Pic.astro';
 import Search from './Search.astro';
-import { BLOG_CRUMB, HOME_CRUMB, byCode, catCodes, catUrl, cityName, dFull, dests, inCat, lower, mediaImg, postCats, postRoute, posts, type Crumb, type Post } from '../lib/site';
+import { dealRelated, fixHeadings, postDest, weather, weatherName, BLOG_CRUMB, HOME_CRUMB, byCode, catCodes, catUrl, cityName, dFull, dests, inCat, lower, mediaImg, strip, postCats, postRoute, posts, type Crumb, type Post } from '../lib/site';
 import { postSeo } from '../lib/seo';
-const { p } = Astro.props as { p: Post };
+const { p: src } = Astro.props as { p: Post };
+const p = { ...src, content: fixHeadings(src.content) };
 const cats = postCats(p), cat = cats[0];
 const r = postRoute(p.noRoute ? '' : p.content);
 const cm = /<dt>Destinace<\/dt>\s*<dd>([^<]+)<\/dd>/u.exec(p.content);
 const city = cm ? cm[1].trim() : cityName(r.to);
 const label = r.to ? (city && city !== r.to ? `${city} (${r.to})` : r.to) : '';
-const codes = cats.flatMap((c) => catCodes[c.slug] || []).slice(0, 2).map((c) => byCode(c)!);
-const related = (cat ? inCat(cat.slug) : posts).filter((x) => x.id !== p.id).slice(0, 4);
-const isDeal = p.content.includes('zfi-flight-box');
+let codes = cats.flatMap((c) => catCodes[c.slug] || []).slice(0, 2).map((c) => byCode(c)!);
+const isDeal = p.content.includes('zfi-flight-box'), isWeather = p.slug.startsWith('pocasi-');
+const dest = postDest(p);
+if (dest) codes = [dest, ...codes.filter((d) => d !== dest)].slice(0, 2);
+const related = isDeal ? dealRelated(p) : (cat ? inCat(cat.slug) : posts).filter((x) => x.id !== p.id).slice(0, 4);
 // blog: teaser after the opening paragraph; articles that open with a widget or a table get it before the text
 const cut = p.content.indexOf('</p>') + 4, lead = /^\s*<p\b/.test(p.content) && cut > 4 && cut < 900 ? p.content.slice(0, cut) : '';
 const crumbs: Crumb[] = [HOME_CRUMB, BLOG_CRUMB, ...(cat ? [[cat.name, catUrl(cat.slug)] as Crumb] : []), [p.title, `/${p.slug}/`]];
@@ -32,7 +35,7 @@ const crumbs: Crumb[] = [HOME_CRUMB, BLOG_CRUMB, ...(cat ? [[cat.name, catUrl(ca
 			</p>
 			{isDeal && <DealBox p={p} to={r.to} />}
 			{p.img && <figure class="zt4-post__hero">
-				<Pic img={p.img} eager={true} sizes="(max-width: 900px) 100vw, 760px" />
+				<Pic img={p.img} alt={strip(p.title)} eager={true} sizes="(max-width: 900px) 100vw, 760px" />
 				{p.img.cap && <figcaption>{p.img.cap}</figcaption>}
 			</figure>}
 			{isDeal ? <div class="zt4-prose zt4-post__content" set:html={p.content} />
@@ -44,6 +47,10 @@ const crumbs: Crumb[] = [HOME_CRUMB, BLOG_CRUMB, ...(cat ? [[cat.name, catUrl(ca
 			</div>
 		</article>
 		<aside class="zt4-post__aside">
+			{isWeather && <div class="zt4-card zt4-relposts">
+				<h2>Počasí v dalších destinacích</h2>
+				{weather.filter((x) => x.slug !== p.slug).map((x) => <a href={`/${x.slug}/`}>{weatherName(x)}</a>)}
+			</div>}
 			{related.length > 0 && <div class="zt4-card zt4-relposts">
 				<h2>Další {cat ? lower(cat.name) : 'články'}</h2>
 				{related.map((x) => <a href={`/${x.slug}/`} set:html={x.title} />)}
