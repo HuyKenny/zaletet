@@ -10,4 +10,7 @@ await Promise.all(Array.from({ length: 12 }, async () => {
 		else if (v[1] && to && new URL(to, 'https://zaletet.cz').href.split('?')[0].replace(base, 'https://zaletet.cz') !== new URL(v[1], 'https://zaletet.cz').href.split('?')[0]) bad.push(`${p} target ${v[1]} -> ${to}`);
 	}
 }));
+// During a rollout the edge can store the previous script under the new ?v= address: compare what visitors get with the repo.
+for (const page of ['/', '/levne-letenky-za-akcni-cenu/']) for (const [src, f] of (await (await fetch(base + page, { headers: UA })).text()).matchAll(/\/js\/([a-z0-9.-]+\.js)\?v=[a-z0-9]+/g))
+	if (await (await fetch(base + src, { headers: UA })).text() !== readFileSync(`public/js/${f}`, 'utf8')) bad.push(`${src} is not the script from the repo`);
 console.log(`${base}: ${known.length} URLs, ${bad.length} differences`); console.log(bad.slice(0, 25).join('\n')); process.exit(bad.length ? 1 : 0);
