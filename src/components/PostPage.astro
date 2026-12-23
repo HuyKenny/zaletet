@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from './Crumbs.astro';
+import DealBox from './DealBox.astro';
+import FareBox from './FareBox.astro';
 import Pic from './Pic.astro';
 import Search from './Search.astro';
 import { BLOG_CRUMB, HOME_CRUMB, byCode, catCodes, catUrl, cityName, dFull, dests, inCat, lower, mediaImg, postCats, postRoute, posts, type Crumb, type Post } from '../lib/site';
@@ -13,23 +15,28 @@ const city = cm ? cm[1].trim() : cityName(r.to);
 const label = r.to ? (city && city !== r.to ? `${city} (${r.to})` : r.to) : '';
 const codes = cats.flatMap((c) => catCodes[c.slug] || []).slice(0, 2).map((c) => byCode(c)!);
 const related = (cat ? inCat(cat.slug) : posts).filter((x) => x.id !== p.id).slice(0, 4);
+const isDeal = p.content.includes('zfi-flight-box');
+// blog: teaser after the opening paragraph; articles that open with a widget or a table get it before the text
+const cut = p.content.indexOf('</p>') + 4, lead = /^\s*<p\b/.test(p.content) && cut > 4 && cut < 900 ? p.content.slice(0, cut) : '';
 const crumbs: Crumb[] = [HOME_CRUMB, BLOG_CRUMB, ...(cat ? [[cat.name, catUrl(cat.slug)] as Crumb] : []), [p.title, `/${p.slug}/`]];
 ---
-<Base seo={postSeo(p)} nav="/blog/" crumbs={crumbs}>
+<Base seo={postSeo(p)} nav="/blog/" crumbs={crumbs} sticky={!isDeal}>
 	<div class="zt4-wrap zt4-post">
 		<article class="zt4-post__main" data-pagefind-body>
 			<Crumbs items={crumbs} />
-			<h1 class="zt4-post__title" set:html={p.title} />
+			<h1 class="zt4-post__title" set:html={p.title.replace(/(\d) (?=\d{3}\b|Kč)/g, '$1\u00a0')} />
 			<p class="zt4-post__meta">
 				<time datetime={p.date}>{dFull(p.date)}</time>
 				<span aria-hidden="true">·</span><span>{p.min} min čtení</span>
 				{p.author && <><span aria-hidden="true">·</span><span>{p.author}</span></>}
 			</p>
+			{isDeal && <DealBox p={p} to={r.to} />}
 			{p.img && <figure class="zt4-post__hero">
 				<Pic img={p.img} eager={true} sizes="(max-width: 900px) 100vw, 760px" />
 				{p.img.cap && <figcaption>{p.img.cap}</figcaption>}
 			</figure>}
-			<div class="zt4-prose zt4-post__content" set:html={p.content} />
+			{isDeal ? <div class="zt4-prose zt4-post__content" set:html={p.content} />
+				: <div class="zt4-prose zt4-post__content"><Fragment set:html={lead} /><FareBox p={p} /><Fragment set:html={p.content.slice(lead.length)} /></div>}
 			<div class="zt4-post__cta" data-pagefind-ignore>
 				<h2>{r.to ? 'Ověřte si aktuální cenu' : 'Najděte letenku k příštímu výletu'}</h2>
 				<p>{r.to ? 'Akční ceny mizí rychle. Když už nejsou k mání, ukážeme nejbližší levnější termín.' : 'Porovnáme stovky spojení a najdeme nejvýhodnější cenu z Prahy i okolních letišť.'}</p>

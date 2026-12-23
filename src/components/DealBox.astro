@@ -1,0 +1,23 @@
+---
+// Price, dates and the CTA of a deal right under the headline (mobile: first screen) + sticky bar on phones.
+// A deal older than FRESH days most likely no longer costs that much, so the button leads to a live search instead.
+import { dFull, kc, strip, type Post } from '../lib/site';
+const { p, to = '' } = Astro.props as { p: Post; to?: string };
+const FRESH = 14;
+const dd = (k: string) => strip(new RegExp(`<dt>${k}</dt>\\s*<dd>([\\s\\S]*?)</dd>`, 'u').exec(p.content)?.[1] || '').trim();
+const link = /<a\b[^>]*class="[^"]*zfi-cta-button[^"]*"[^>]*>/u.exec(p.content)?.[0] || '';
+const href = (/href="([^"]+)"/.exec(link)?.[1] || '').replace(/&#0?38;|&amp;/g, '&');
+const fresh = Date.now() - Date.parse(p.date) < FRESH * 864e5 && !!href;
+const price = p.deal?.price ? kc(p.deal.price) : dd('Cena');
+const facts = [['Odlet', dd('Odlet')], ['Termíny', dd('Termíny')], ['Aerolinka', dd('Aerolinka')]].filter((f) => f[1] && !/^[A-Z0-9]{2}$/.test(f[1])); // bare IATA codes tell the reader nothing
+const cta = fresh ? { href, target: '_blank', rel: 'nofollow sponsored noopener' } : { href: '#hledat' };
+const text = fresh ? 'Zkontrolovat cenu' : 'Najít aktuální cenu';
+const ev = fresh ? 'deal_click' : 'cta_click';
+---
+<div class="zt4-buy" data-role="buy" data-pagefind-ignore>
+	<div class="zt4-buy__price"><small>{fresh ? (p.deal?.trip || 'Cena od') : `Cena z ${dFull(p.date)}`}</small><b>{price}</b></div>
+	<dl>{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+	<a class="zt4-btn zt4-btn--amber" {...cta} data-zaletet-event={ev} data-cta-location="post_top" data-route={to}>{text}</a>
+	{!fresh && <p>Nabídka už nemusí platit, ověřte si dnešní cenu.</p>}
+</div>
+<div class="zt4-sticky zt4-sticky--deal" data-role="buy-bar"><span><small>{fresh ? 'Cena od' : `Cena z ${dFull(p.date)}`}</small><b>{price}</b></span><a class="zt4-btn zt4-btn--amber" {...cta} data-zaletet-event={ev} data-cta-location="post_sticky" data-route={to}>{text}</a></div>

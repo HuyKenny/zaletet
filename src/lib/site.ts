@@ -117,6 +117,9 @@ export function postRoute(html: string) {
 	return { from: a?.[1] || '', to: a?.[2] || '', dep: d ? `${d[1]}-${d[2]}-${d[3]}` : '', ret: r ? `${r[1]}-${r[2]}-${r[3]}` : '' };
 }
 export const catCodes: Record<string, string[]> = { spanelsko: ['BCN', 'AGP', 'TFS'], portugalsko: ['LIS', 'OPO', 'FNC'], italie: ['ROM', 'MIL'], nizozemsko: ['AMS'], malta: ['MLA'] };
+const ascii = (s: string) => lower(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '-');
+/** destination a blog article is about (by slug: "pocasi-madeira", "kdy-koupit-letenky-do-parize"), if we have a route page for it */
+export const postDest = (p: Post) => p.slug.includes('thajsko') ? byCode('BKK') : dests.find((d) => `-${p.slug}`.includes('-' + ascii(d.city).slice(0, 4)) || `-${p.slug}-`.includes(`-${ascii(d.to.split(' ').slice(1).join(' '))}-`));
 export const pageCount = (n: number, per = PER_PAGE) => Math.max(1, Math.ceil(n / per));
 /** paginate_links(mid_size 1, end_size 1) → list of page numbers and 0 for dots. */
 export function pager(cur: number, total: number, mid = 1) {

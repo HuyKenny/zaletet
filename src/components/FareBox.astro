@@ -1,0 +1,11 @@
+---
+// One-line fare teaser inside blog articles: the destination the article is about, or the cheapest one from Prague.
+import { board, byCode, cheapest, kc, postDest, type Post } from '../lib/site';
+const { p } = Astro.props as { p: Post };
+const d = postDest(p), row = d ? cheapest(d.code) : board(1)[0];
+const url = d ? d.url : '/levne-letenky-z-prahy/';
+---
+{(d || row) && <a class="zt4-fare" href={url} data-zaletet-event="destination_click" data-cta-location="post_inline" data-route={d ? `PRG-${d.code}` : 'PRG'} data-pagefind-ignore>
+	<span>{d ? `Letenky ${d.to} z Prahy` : 'Letenky z Prahy'}{row && <b> od {kc(row.price)} zpátečně</b>}</span>
+	<strong>{d ? 'Zobrazit ceny' : 'Vybrat destinaci'} →</strong>
+</a>}

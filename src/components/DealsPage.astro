@@ -31,7 +31,7 @@ const bg = (p: any) => p.img ? `background-image:linear-gradient(180deg,rgba(7,1
 </section>
 <section class="zt4-section zt4-section--tight">
 	<div class="zt4-wrap zt4-deals">
-		<div class="zt4-prose zt4-prose--wide"><Fragment set:html={top} />
+		<div class="zt4-prose zt4-prose--wide">
 		<section class="zfi-landing zt-page">
 			<form class="zfi-filters" method="get" action={base}>
 				<label><span>Destinace</span><input type="search" name="zfi_destination" value="" placeholder="např. Barcelona"></label>
@@ -59,6 +59,7 @@ const bg = (p: any) => p.img ? `background-image:linear-gradient(180deg,rgba(7,1
 				{pager(n, total, 2).map((i) => <li>{i === 0 ? <span class="page-numbers dots">…</span> : i === n ? <span aria-current="page" class="page-numbers current">{i}</span> : <a class="page-numbers" href={url(i)}>{i}</a>}</li>)}
 				{n < total && <li><a class="next page-numbers" href={url(n + 1)}>Další</a></li>}
 			</ul></nav>}
+			<Fragment set:html={top} />
 			<Fragment set:html={note} />
 		</section>
 		<Fragment set:html={bottom} />

@@ -184,7 +184,7 @@
 
   /* ---------- sticky mobile CTA: shows once the first form scrolls away ---------- */
   function initSticky() {
-    var bar = document.querySelector('.zt4-sticky'), form = document.querySelector('.zt4-search');
+    var bar = document.querySelector('.zt4-sticky:not(.zt4-sticky--deal)'), form = document.querySelector('.zt4-search');
     if (!bar || !form || !('IntersectionObserver' in window)) return;
     bar.hidden = false;
     new IntersectionObserver(function (es) { bar.classList.toggle('is-on', !es[0].isIntersecting && es[0].boundingClientRect.top < 0); }).observe(form);
@@ -195,6 +195,16 @@
       setTimeout(function () { if (to) to.focus({ preventScroll: true }); }, 450);
       track('cta_click', { cta_location: 'sticky_mobile' });
     });
+  }
+
+  /* ---------- deal articles: price bar between the box under the headline and the search form at the end ---------- */
+  function initBuyBar() {
+    var bar = document.querySelector('[data-role="buy-bar"]'), box = document.querySelector('[data-role="buy"]'), end = document.querySelector('.zt4-post__cta');
+    if (!bar || !box || !('IntersectionObserver' in window)) return;
+    var past = false, atEnd = false;
+    function draw() { bar.classList.toggle('is-on', past && !atEnd); }
+    new IntersectionObserver(function (es) { past = !es[0].isIntersecting && es[0].boundingClientRect.top < 0; draw(); }).observe(box);
+    if (end) new IntersectionObserver(function (es) { atEnd = es[0].isIntersecting || es[0].boundingClientRect.top < 0; draw(); }).observe(end);
   }
 
   /* ---------- hub filter (#mesto, #more, #levne, #daleko) ---------- */
@@ -225,12 +235,17 @@
   /* ---------- outbound / CTA click tracking ---------- */
   document.addEventListener('click', function (e) {
     var a = e.target.closest('[data-zaletet-event]');
-    if (a) track(a.getAttribute('data-zaletet-event'), { cta_location: a.getAttribute('data-cta-location') || '', route: a.getAttribute('data-route') || '', link_url: a.href || '' });
+    if (!a) { /* affiliate links inside article text */
+      var s = e.target.closest('.zt4-post__content a');
+      if (s && (s.classList.contains('zfi-cta-button') || /sponsored/.test(s.rel))) track(s.host === location.host ? 'cta_click' : 'deal_click', { cta_location: 'post_content', link_url: s.href });
+      return;
+    }
+    track(a.getAttribute('data-zaletet-event'), { cta_location: a.getAttribute('data-cta-location') || '', route: a.getAttribute('data-route') || '', link_url: a.href || '' });
   });
 
   function boot() {
     document.querySelectorAll('form.zt4-search').forEach(initSearch);
-    initMenu(); initSticky(); initFilter();
+    initMenu(); initSticky(); initBuyBar(); initFilter();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
