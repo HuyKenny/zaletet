@@ -1,6 +1,6 @@
 ---
 import css from '../styles/zt4.css?raw';
-import { SITE, byCode, imgAttrs, type Crumb, type Img } from '../lib/site';
+import { js, SITE, byCode, imgAttrs, type Crumb, type Img } from '../lib/site';
 import { headHtml, type Seo } from '../lib/seo';
 interface Props { seo: Seo; nav?: string; crumbs?: Crumb[]; faq?: { q: string; a: string }[]; lcp?: [Img, string]; sticky?: boolean; bodyClass?: string }
 const { seo, nav = '', crumbs = [], faq = [], lcp, sticky = true, bodyClass = '' } = Astro.props;
@@ -90,7 +90,7 @@ const cfg = { origin: 'PRG', searchBase: 'https://hledat.zaletet.cz', marker: '2
 </footer>
 {sticky && <div class="zt4-sticky" hidden><a class="zt4-btn zt4-btn--amber" href="#hledat">Hledat letenky</a></div>}
 <script is:inline set:html={`var ZT4 = ${JSON.stringify(cfg)};`}></script>
-<script is:inline src="/js/zt4.js" defer></script>
+<script is:inline src={js('zt4.js')} defer></script>
 <slot name="foot" />
 <script is:inline id="zt4-gtag-loader">(function(){var s=document.querySelector('script[data-zt-src]');if(!s)return;var d=0;function go(){if(d)return;d=1;var n=document.createElement('script');n.async=true;n.src=s.getAttribute('data-zt-src');document.head.appendChild(n);}window.zt4LoadGtag=go;function arm(){['pointerdown','keydown','touchstart','scroll'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});if(document.readyState==='complete'){setTimeout(go,2500);}else{addEventListener('load',function(){setTimeout(go,2500);});}}if(document.prerendering){document.addEventListener('prerenderingchange',arm,{once:true});}else{arm();}})();</script>
 <script is:inline type="speculationrules">{"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-content/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prerender, .no-prerender a"}}]},"eagerness":"moderate"}]}</script>

@@ -120,6 +120,8 @@ export const catCodes: Record<string, string[]> = { spanelsko: ['BCN', 'AGP', 'T
 const ascii = (s: string) => lower(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '-');
 /** destination a blog article is about (by slug: "pocasi-madeira", "kdy-koupit-letenky-do-parize"), if we have a route page for it */
 export const postDest = (p: Post) => p.slug.includes('thajsko') ? byCode('BKK') : dests.find((d) => `-${p.slug}`.includes('-' + ascii(d.city).slice(0, 4)) || `-${p.slug}-`.includes(`-${ascii(d.to.split(' ').slice(1).join(' '))}-`));
+/** script URL with a content hash: /js/* is edge-cached for an hour, new HTML must never run with the old script */
+export const js = (f: string) => `/js/${f}?v=${crc32(readFileSync(`public/js/${f}`, 'utf8')).toString(36)}`;
 export const pageCount = (n: number, per = PER_PAGE) => Math.max(1, Math.ceil(n / per));
 /** paginate_links(mid_size 1, end_size 1) → list of page numbers and 0 for dots. */
 export function pager(cur: number, total: number, mid = 1) {

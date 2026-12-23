@@ -7,7 +7,7 @@ import css from '../styles/zfi.css?raw';
 import top from '../data/main/deals-top.html?raw';
 import note from '../data/main/deals-note.html?raw';
 import bottom from '../data/main/deals-bottom.html?raw';
-import { DEALS_PER, HOME_CRUMB, dealDest, deals, num, pageCount, pager, strip, type Crumb } from '../lib/site';
+import { js, DEALS_PER, HOME_CRUMB, dealDest, deals, num, pageCount, pager, strip, type Crumb } from '../lib/site';
 import { pageSeo } from '../lib/seo';
 const { n = 1 } = Astro.props as { n?: number };
 const base = '/levne-letenky-za-akcni-cenu/';
@@ -66,5 +66,5 @@ const bg = (p: any) => p.img ? `background-image:linear-gradient(180deg,rgba(7,1
 		</div>
 	</div>
 </section>
-<script is:inline slot="foot" src="/js/deals.js" defer></script>
+<script is:inline slot="foot" src={js('deals.js')} defer></script>
 </Base>
