@@ -1,0 +1,33 @@
+---
+// Replaces the WordPress search (/?s=…); noindex like before. Works over /data/clanky.json.
+import Base from '../layouts/Base.astro';
+import { HOME_CRUMB } from '../lib/site';
+const seo = { title: 'Hledání - Zaletět', robots: 'follow, noindex', og: [] as [string, string][] };
+void HOME_CRUMB;
+---
+<Base seo={seo}>
+<section class="zt4-hero zt4-hero--page">
+	<div class="zt4-wrap">
+		<div class="zt4-hero__copy zt4-hero__copy--wide">
+			<p class="zt4-eyebrow zt4-eyebrow--amber">Cestovní blog</p>
+			<h1 class="zt4-h1" id="q-title">Hledání</h1>
+			<p class="zt4-lead">Výsledky na blogu Zaletět.cz.</p>
+		</div>
+	</div>
+</section>
+<section class="zt4-section zt4-section--tight">
+	<div class="zt4-wrap">
+		<div class="zt4-grid3" id="q-list"></div>
+		<p class="zt4-empty" id="q-empty" hidden>Nic jsme nenašli. Zkuste <a href="/levne-letenky-za-akcni-cenu/">akční letenky</a> nebo vyhledávání.</p>
+	</div>
+</section>
+<script is:inline slot="foot">
+(function(){var q=(new URLSearchParams(location.search).get('s')||'').trim(),L=document.getElementById('q-list'),E=document.getElementById('q-empty');
+function n(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e;}
+if(!q){E.hidden=false;return;}document.getElementById('q-title').textContent='Hledání: '+q;
+fetch('/data/clanky.json').then(function(r){return r.json();}).then(function(a){var w=n(q).split(/\s+/),r=a.filter(function(p){var h=n(p.t+' '+p.e);return w.every(function(x){return h.indexOf(x)>-1;});}).slice(0,30);
+if(!r.length){E.hidden=false;return;}
+r.forEach(function(p){var c=el('a','zt4-pcard');c.href='/'+p.s+'/';var i=el('span','zt4-pcard__img');if(p.i){var g=el('img');g.src=p.i;g.alt='';g.loading='lazy';i.appendChild(g);}c.appendChild(i);var b=el('span','zt4-pcard__body'),m=el('span','zt4-pcard__meta');m.appendChild(el('span','',p.g||'Blog'));m.appendChild(el('time','',p.k));b.appendChild(m);b.appendChild(el('h2','zt4-pcard__title',p.t));c.appendChild(b);L.appendChild(c);});});})();
+</script>
+</Base>

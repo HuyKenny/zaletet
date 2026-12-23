@@ -1,0 +1,7 @@
+---
+import Archive from '../../components/Archive.astro';
+import { BLOG_CRUMB, HOME_CRUMB, pageCount, BLOG_PER, blogPosts } from '../../lib/site';
+export const getStaticPaths = () => Array.from({ length: pageCount(blogPosts.length, BLOG_PER) }, (_, i) => ({ params: { page: i ? `page/${i + 1}` : undefined }, props: { n: i + 1 } }));
+const { n } = Astro.props;
+---
+<Archive base="/blog/" list={blogPosts} per={BLOG_PER} n={n} title="Inspirace, tipy a průvodci na cesty" lead="Praktické rady, jak najít levné letenky, kam vyrazit a co v destinaci vidět — ať z dobré ceny uděláte skvělý výlet." crumbs={[HOME_CRUMB, BLOG_CRUMB]} nav="/blog/" />

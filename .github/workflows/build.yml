@@ -1,0 +1,90 @@
+name: build-deploy
+
+# Static site → Cloudflare Pages (project "zaletet").
+#   push        = build + checks + production deploy
+#   quick       = small fixes (CSS/JS/text): no import, no prices, no secret scan
+#   schedule    = nightly: new flight-deal articles (OpenAI), fresh prices, commit, deploy
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  schedule:
+    - cron: '17 0 * * *' # 1:17 CET / 2:17 CEST
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'quick = jen build a deploy · full = i kontrola tajemství · nightly = import článků + ceny · dry = import nanečisto bez deploye'
+        type: choice
+        options: [quick, full, nightly, dry]
+        default: quick
+      fake_openai:
+        description: 'Test: simulovat výpadek OpenAI (jen dry)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+env:
+  MODE: ${{ github.event_name == 'schedule' && 'nightly' || inputs.mode || 'full' }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: ${{ (github.event_name == 'push' || inputs.mode == 'full') && 0 || 1 }}
+      - name: Secret scan (gitleaks)
+        if: ${{ env.MODE == 'full' }}
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Import articles
+        if: ${{ env.MODE == 'nightly' || env.MODE == 'dry' }}
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          ZFI_FAKE_OPENAI: ${{ inputs.fake_openai && 'fail' || '' }}
+        run: |
+          if [ "$MODE" = dry ]; then php scripts/import/run.php --dry; exit 0; fi
+          php scripts/import/run.php || echo "::warning::Import článků skončil chybou, web se sestaví bez nových článků"
+          node scripts/import/images.mjs
+      - name: Prices
+        if: ${{ env.MODE == 'nightly' || env.MODE == 'dry' }}
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+        run: node scripts/fetch-prices.mjs
+      - name: Build + checks
+        run: |
+          node scripts/build-static.mjs
+          npx astro build
+          node scripts/check-dist.mjs
+      - name: Commit new content
+        if: ${{ env.MODE == 'nightly' }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/data public/wp-content
+          git diff --cached --quiet && exit 0
+          git commit -qm "nightly: articles and prices $(date -u +%F)"
+          git pull -q --rebase && git push -q
+      - name: Deploy to Cloudflare Pages
+        if: ${{ env.MODE != 'dry' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::warning::CLOUDFLARE_API_TOKEN chybí — jen build"; exit 0; fi
+          npx wrangler pages project list | grep -qw zaletet || npx wrangler pages project create zaletet --production-branch=main
+          npx wrangler pages deploy dist --project-name=zaletet --branch=main --commit-hash=$(git rev-parse HEAD) --commit-dirty=true

@@ -1,0 +1,116 @@
+{
+ "hero": {
+  "id": 7936,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-letadlo.jpg",
+  "alt": "Letadlo nad mořem a pobřežím",
+  "credit": "Foto: Julia Volk / Pexels"
+ },
+ "bcn2": {
+  "id": 7937,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-barcelona.jpg",
+  "alt": "Park Güell v Barceloně s výhledem na město",
+  "credit": "Foto: AXP Photography / Pexels"
+ },
+ "lon": {
+  "id": 7938,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-londyn.jpg",
+  "alt": "Tower Bridge v Londýně",
+  "credit": "Foto: AXP Photography / Pexels"
+ },
+ "rom": {
+  "id": 7939,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-rim.jpg",
+  "alt": "Koloseum v Římě",
+  "credit": "Foto: Görkem Özdemir / Pexels"
+ },
+ "par": {
+  "id": 7940,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-pariz.jpg",
+  "alt": "Pařížská ulice s Eiffelovou věží",
+  "credit": "Foto: larry penaloza / Pexels"
+ },
+ "lis": {
+  "id": 7941,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-lisabon.jpg",
+  "alt": "Žluté tramvaje v Lisabonu",
+  "credit": "Foto: Junior Diniz PHOTOGRAPHER IN LISBON / Pexels"
+ },
+ "tfs": {
+  "id": 7942,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-tenerife.jpg",
+  "alt": "Pláž Las Teresitas na Tenerife",
+  "credit": "Foto: Harald Pippert / Pexels"
+ },
+ "ams": {
+  "id": 7943,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-amsterdam.jpg",
+  "alt": "Barevné domy u kanálu v Amsterdamu",
+  "credit": "Foto: Adrien Olichon / Pexels"
+ },
+ "dxb": {
+  "id": 7944,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-dubaj.jpg",
+  "alt": "Panorama Dubaje za soumraku",
+  "credit": "Foto: Dreamer  Dude / Pexels"
+ },
+ "gla": {
+  "id": 7945,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-glasgow.jpg",
+  "alt": "Univerzita v Glasgow",
+  "credit": "Foto: Muhammed Zahid Bulut / Pexels"
+ },
+ "hotel": {
+  "id": 7946,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-hotel.jpg",
+  "alt": "Hotelový bazén mezi palmami",
+  "credit": "Foto: Lelani Badenhorst / Pexels"
+ },
+ "mad": {
+  "id": 7947,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-madeira.jpg",
+  "alt": "Útesy na pobřeží Madeiry",
+  "credit": "Foto: Ritvars Garoza / Pexels"
+ },
+ "agp": {
+  "id": 7948,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-malaga.jpg",
+  "alt": "Cesta s palmami k pevnosti Alcazaba v Málaze",
+  "credit": "Foto: Anita Dombi / Pexels"
+ },
+ "opo": {
+  "id": 7949,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-porto.jpg",
+  "alt": "Barevné domy na nábřeží Ribeira v Portu",
+  "credit": "Foto: Rafael  Rodrigues / Pexels"
+ },
+ "nyc": {
+  "id": 7950,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-new-york.jpg",
+  "alt": "Panorama Manhattanu v New Yorku",
+  "credit": "Foto: Malcolm Hill / Pexels"
+ },
+ "bkk": {
+  "id": 7951,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-bangkok.jpg",
+  "alt": "Chrám Wat Arun v Bangkoku za soumraku",
+  "credit": "Foto: Margarita K / Pexels"
+ },
+ "mil": {
+  "id": 7952,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-milan.jpg",
+  "alt": "Katedrála Duomo v Miláně",
+  "credit": "Foto: Lauren Cuddy / Pexels"
+ },
+ "mla": {
+  "id": 7953,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-malta.jpg",
+  "alt": "Přístav s jachtami na Maltě",
+  "credit": "Foto: Alyona Nagel / Pexels"
+ },
+ "tyo": {
+  "id": 7954,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-tokio.jpg",
+  "alt": "Křižovatka Shibuya v Tokiu",
+  "credit": "Foto: Szymon Shields / Pexels"
+ }
+}

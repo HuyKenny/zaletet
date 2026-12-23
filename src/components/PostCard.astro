@@ -1,0 +1,14 @@
+---
+import { dFull, mediaImg, postCats, type Post } from '../lib/site';
+import Pic from './Pic.astro';
+const { p, heading: H = 'h3' } = Astro.props as { p: Post; heading?: any };
+const price = /(\d[\d\s\u00a0]{2,})\s*Kč/u.exec(p.title.replace(/&nbsp;/g, '\u00a0'))?.[1].trim();
+---
+<a class="zt4-pcard" href={`/${p.slug}/`}>
+	<span class="zt4-pcard__img">{p.img ? <Pic img={p.img} size="medium_large" sizes="(max-width: 760px) calc(100vw - 32px), 380px" /> : <Pic img={mediaImg('hero')} sizes="(max-width: 720px) 100vw, 33vw" />}</span>
+	{price && <span class="zt4-tag zt4-tag--amber">{price} Kč</span>}
+	<span class="zt4-pcard__body">
+		<span class="zt4-pcard__meta"><span>{postCats(p)[0]?.name || 'Blog'}</span><time datetime={p.date}>{dFull(p.date)}</time></span>
+		<H class="zt4-pcard__title" set:html={p.title} />
+	</span>
+</a>

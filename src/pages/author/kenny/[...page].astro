@@ -1,0 +1,8 @@
+---
+import Archive from '../../../components/Archive.astro';
+import { HOME_CRUMB, pageCount, posts } from '../../../lib/site';
+export const getStaticPaths = () => Array.from({ length: pageCount(posts.filter((p) => !p.author).length) }, (_, i) => ({ params: { page: i ? `page/${i + 1}` : undefined }, props: { n: i + 1 } }));
+const list = posts.filter((p) => !p.author);
+const { n } = Astro.props;
+---
+<Archive base="/author/kenny/" list={list} n={n} title="Inspirace, tipy a průvodci na cesty" lead="Praktické rady, jak najít levné letenky, kam vyrazit a co v destinaci vidět — ať z dobré ceny uděláte skvělý výlet." crumbs={[HOME_CRUMB]}  />

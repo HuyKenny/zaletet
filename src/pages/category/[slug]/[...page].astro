@@ -1,0 +1,10 @@
+---
+import Archive from '../../../components/Archive.astro';
+import { DEALS_CAT, BLOG_CRUMB, HOME_CRUMB, categories, inCat, pageCount } from '../../../lib/site';
+export function getStaticPaths() {
+	return categories.filter((t) => t.slug !== DEALS_CAT && inCat(t.slug).length).flatMap((t) => Array.from({ length: pageCount(inCat(t.slug).length) }, (_, i) => ({ params: { slug: t.slug, page: i ? `page/${i + 1}` : undefined }, props: { t, n: i + 1 } })));
+}
+const { t, n } = Astro.props;
+const base = `/category/${t.slug}/`;
+---
+<Archive base={base} list={inCat(t.slug)} n={n} title={t.name} lead={t.desc || `Akční letenky, tipy a průvodci – ${t.name}.`} crumbs={[HOME_CRUMB, BLOG_CRUMB, [t.name, base]]} current={t.slug} nav="/blog/" />

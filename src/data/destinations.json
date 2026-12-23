@@ -1,0 +1,284 @@
+{
+    "BCN": {
+        "page": 5788,
+        "city": "Barcelona",
+        "to": "do Barcelony",
+        "in": "v Barceloně",
+        "country": "Španělsko",
+        "airport": "El Prat (BCN)",
+        "flight": "cca 2 h 30 min",
+        "direct": true,
+        "stay": "3–5 dní",
+        "media": "bcn2",
+        "moods": [
+            "city",
+            "sea"
+        ],
+        "region": "Evropa",
+        "blurb": "Gaudí, pláže a tapas"
+    },
+    "AGP": {
+        "page": 5821,
+        "city": "Málaga",
+        "to": "do Málagy",
+        "in": "v Málaze",
+        "country": "Španělsko",
+        "airport": "Málaga (AGP)",
+        "flight": "cca 3 h 15 min",
+        "direct": true,
+        "stay": "5–7 dní",
+        "media": "agp",
+        "moods": [
+            "sea",
+            "winter"
+        ],
+        "region": "Evropa",
+        "blurb": "Moře a Andalusie"
+    },
+    "AMS": {
+        "page": 5823,
+        "city": "Amsterdam",
+        "to": "do Amsterdamu",
+        "in": "v Amsterdamu",
+        "country": "Nizozemsko",
+        "airport": "Schiphol (AMS)",
+        "flight": "cca 1 h 30 min",
+        "direct": true,
+        "stay": "2–4 dny",
+        "media": "ams",
+        "moods": [
+            "city"
+        ],
+        "region": "Evropa",
+        "blurb": "Kanály a muzea"
+    },
+    "LON": {
+        "page": 5825,
+        "city": "Londýn",
+        "to": "do Londýna",
+        "in": "v Londýně",
+        "country": "Velká Británie",
+        "airport": "Stansted, Luton, Heathrow",
+        "flight": "cca 2 h",
+        "direct": true,
+        "stay": "3–5 dní",
+        "media": "lon",
+        "moods": [
+            "city"
+        ],
+        "region": "Evropa",
+        "blurb": "Nejhledanější městská trasa"
+    },
+    "PAR": {
+        "page": 5827,
+        "city": "Paříž",
+        "to": "do Paříže",
+        "in": "v Paříži",
+        "country": "Francie",
+        "airport": "Charles de Gaulle, Orly",
+        "flight": "cca 1 h 45 min",
+        "direct": true,
+        "stay": "3–4 dny",
+        "media": "par",
+        "moods": [
+            "city"
+        ],
+        "region": "Evropa",
+        "blurb": "Víkend a památky"
+    },
+    "ROM": {
+        "page": 5829,
+        "city": "Řím",
+        "to": "do Říma",
+        "in": "v Římě",
+        "country": "Itálie",
+        "airport": "Fiumicino, Ciampino",
+        "flight": "cca 2 h",
+        "direct": true,
+        "stay": "3–5 dní",
+        "media": "rom",
+        "moods": [
+            "city"
+        ],
+        "region": "Evropa",
+        "blurb": "Památky a jídlo"
+    },
+    "TFS": {
+        "page": 5831,
+        "city": "Tenerife",
+        "to": "na Tenerife",
+        "in": "na Tenerife",
+        "country": "Kanárské ostrovy",
+        "airport": "Tenerife Jih (TFS)",
+        "flight": "cca 5 h",
+        "direct": true,
+        "stay": "7–10 dní",
+        "media": "tfs",
+        "moods": [
+            "sea",
+            "winter"
+        ],
+        "region": "Evropa",
+        "blurb": "Zimní slunce"
+    },
+    "FNC": {
+        "page": 5833,
+        "city": "Madeira",
+        "to": "na Madeiru",
+        "in": "na Madeiře",
+        "country": "Portugalsko",
+        "airport": "Funchal (FNC)",
+        "flight": "cca 4 h 30 min",
+        "direct": true,
+        "stay": "7–10 dní",
+        "media": "mad",
+        "moods": [
+            "sea",
+            "winter"
+        ],
+        "region": "Evropa",
+        "blurb": "Příroda a treky"
+    },
+    "OPO": {
+        "page": 5835,
+        "city": "Porto",
+        "to": "do Porta",
+        "in": "v Portu",
+        "country": "Portugalsko",
+        "airport": "Porto (OPO)",
+        "flight": "cca 3 h",
+        "direct": true,
+        "stay": "3–5 dní",
+        "media": "opo",
+        "moods": [
+            "city"
+        ],
+        "region": "Evropa",
+        "blurb": "Portugalsko levněji"
+    },
+    "LIS": {
+        "page": 5837,
+        "city": "Lisabon",
+        "to": "do Lisabonu",
+        "in": "v Lisabonu",
+        "country": "Portugalsko",
+        "airport": "Humberto Delgado (LIS)",
+        "flight": "cca 3 h 30 min",
+        "direct": true,
+        "stay": "4–5 dní",
+        "media": "lis",
+        "moods": [
+            "city",
+            "sea"
+        ],
+        "region": "Evropa",
+        "blurb": "Město a oceán"
+    },
+    "DXB": {
+        "page": 5839,
+        "city": "Dubaj",
+        "to": "do Dubaje",
+        "in": "v Dubaji",
+        "country": "Spojené arabské emiráty",
+        "airport": "Dubai International (DXB)",
+        "flight": "cca 5 h 45 min",
+        "direct": true,
+        "stay": "5–7 dní",
+        "media": "dxb",
+        "moods": [
+            "sea",
+            "winter",
+            "far"
+        ],
+        "region": "Svět",
+        "blurb": "Zimní teplo"
+    },
+    "NYC": {
+        "page": 6114,
+        "city": "New York",
+        "to": "do New Yorku",
+        "in": "v New Yorku",
+        "country": "USA",
+        "airport": "JFK, Newark",
+        "flight": "11–13 h s přestupem",
+        "direct": false,
+        "stay": "7–10 dní",
+        "media": "nyc",
+        "moods": [
+            "city",
+            "far"
+        ],
+        "region": "Svět",
+        "blurb": "Město, které nikdy nespí"
+    },
+    "BKK": {
+        "page": 6117,
+        "city": "Bangkok",
+        "to": "do Bangkoku",
+        "in": "v Bangkoku",
+        "country": "Thajsko",
+        "airport": "Suvarnabhumi (BKK)",
+        "flight": "12–15 h s přestupem",
+        "direct": false,
+        "stay": "10–14 dní",
+        "media": "bkk",
+        "moods": [
+            "far",
+            "winter"
+        ],
+        "region": "Svět",
+        "blurb": "Brána do Thajska"
+    },
+    "MIL": {
+        "page": 6134,
+        "city": "Milán",
+        "to": "do Milána",
+        "in": "v Miláně",
+        "country": "Itálie",
+        "airport": "Malpensa, Bergamo",
+        "flight": "cca 1 h 25 min",
+        "direct": true,
+        "stay": "2–3 dny",
+        "media": "mil",
+        "moods": [
+            "city"
+        ],
+        "region": "Evropa",
+        "blurb": "Móda, Duomo a jezera"
+    },
+    "MLA": {
+        "page": 6136,
+        "city": "Malta",
+        "to": "na Maltu",
+        "in": "na Maltě",
+        "country": "Malta",
+        "airport": "Luqa (MLA)",
+        "flight": "cca 2 h 40 min",
+        "direct": true,
+        "stay": "5–7 dní",
+        "media": "mla",
+        "moods": [
+            "sea"
+        ],
+        "region": "Evropa",
+        "blurb": "Moře, historie a potápění"
+    },
+    "TYO": {
+        "page": 6138,
+        "city": "Tokio",
+        "to": "do Tokia",
+        "in": "v Tokiu",
+        "country": "Japonsko",
+        "airport": "Narita, Haneda",
+        "flight": "14–17 h s přestupem",
+        "direct": false,
+        "stay": "10–14 dní",
+        "media": "tyo",
+        "moods": [
+            "city",
+            "far"
+        ],
+        "region": "Svět",
+        "blurb": "Japonsko na vlastní pěst"
+    }
+}

@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import PostPage from '../components/PostPage.astro';
+import RoutePage from '../components/RoutePage.astro';
+import HubPage from '../components/HubPage.astro';
+import DealsPage from '../components/DealsPage.astro';
+import { HOME_CRUMB, dests, posts, type Crumb } from '../lib/site';
+import { pageSeo } from '../lib/seo';
+export function getStaticPaths() {
+	const st: Record<string, any> = { hotely: { nav: '/hotely/', sticky: false, crumb: 'Hotely' }, 'o-projektu': { crumb: 'O projektu' }, 'podminky-pouziti': {}, 'ochrana-osobnich-udaju': {}, cookies: {} };
+	return [
+		...posts.map((p) => ({ params: { slug: p.slug }, props: { kind: 'post', p } })),
+		...dests.map((d) => ({ params: { slug: d.slug }, props: { kind: 'route', d } })),
+		{ params: { slug: 'levne-letenky-z-prahy' }, props: { kind: 'hub' } },
+		{ params: { slug: 'levne-letenky-za-akcni-cenu' }, props: { kind: 'deals' } },
+		...Object.entries(st).map(([slug, o]) => ({ params: { slug }, props: { kind: 'static', ...o } })),
+	];
+}
+const { slug } = Astro.params;
+const x = Astro.props as any;
+const mains = import.meta.glob('../data/main/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const html = mains[`../data/main/${slug}.html`];
+const name = x.crumb || /<li aria-current="page">(.*?)<\/li>/.exec(html || '')?.[1] || '';
+const crumbs: Crumb[] = [HOME_CRUMB, [name, `/${slug}/`]];
+---
+{x.kind === 'post' && <PostPage p={x.p} />}
+{x.kind === 'route' && <RoutePage d={x.d} />}
+{x.kind === 'hub' && <HubPage />}
+{x.kind === 'deals' && <DealsPage />}
+{x.kind === 'static' && <Base seo={pageSeo(`/${slug}/`)!} nav={x.nav} sticky={x.sticky ?? true} crumbs={crumbs}><Fragment set:html={html} /></Base>}

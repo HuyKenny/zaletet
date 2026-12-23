@@ -1,0 +1,31 @@
+---
+import { byCode, dRange, dStamp, kc, stops, type Row } from '../lib/site';
+interface Props { rows: Row[]; title?: string; more: [string, string] }
+const { rows, title = 'Odletová tabule z Prahy', more } = Astro.props;
+const fetched = Math.max(...rows.map((r) => r.fetched));
+---
+<div class="zt4-board">
+	<div class="zt4-board__head">
+		<div>
+			<h2 class="zt4-board__title"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFB547" stroke-width="2" aria-hidden="true"><path d="M2 16l20-8-6 13-4-5-5 3 1-5z" stroke-linejoin="round"/></svg>{title}</h2>
+			<p>Nejlevnější zpáteční letenky, které jsme našli. Zjištěno {dStamp(fetched)}, cena za osobu.</p>
+		</div>
+		<a class="zt4-board__more" href={more[1]}>{more[0]} →</a>
+	</div>
+	<div class="zt4-board__table" role="table" aria-label={title}>
+		<div class="zt4-board__row zt4-board__row--head" role="row">
+			<span role="columnheader">Destinace</span><span role="columnheader">Trasa</span><span role="columnheader">Termín</span><span role="columnheader">Dopravce</span><span role="columnheader">Přestupy</span><span role="columnheader">Cena od</span><span></span>
+		</div>
+		{rows.map((r) => { const d = byCode(r.code)!; return (
+			<div class="zt4-board__row" role="row">
+				<span role="cell" class="zt4-board__city"><a href={d.url}>{d.city}</a> <small>{d.country}</small></span>
+				<span role="cell" class="zt4-mono">PRG → {r.code}</span>
+				<span role="cell" class="zt4-mono">{dRange(r)}</span>
+				<span role="cell">{r.airline}</span>
+				<span role="cell">{stops(r)}</span>
+				<span role="cell"><span class="zt4-flap">{kc(r.price)}</span></span>
+				<span role="cell"><a class="zt4-btn zt4-btn--amber zt4-btn--sm" href={r.url} rel="nofollow sponsored noopener" data-zaletet-event="deal_click" data-route={`PRG-${r.code}`}>Hledat<span class="zt4-sr"> letenky {d.to}</span></a></span>
+			</div>
+		); })}
+	</div>
+</div>

@@ -1,0 +1,5 @@
+[extend]
+useDefault = true
+[allowlist]
+description = "public verification files, article data"
+paths = ['''public/[0-9a-f]{32}\.txt''', '''public/seznam-wmt-.*\.txt''', '''src/data/.*''', '''seed/live-urls\.json''']

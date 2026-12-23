@@ -1,0 +1,98 @@
+---
+import css from '../styles/zt4.css?raw';
+import { SITE, byCode, imgAttrs, type Crumb, type Img } from '../lib/site';
+import { headHtml, type Seo } from '../lib/seo';
+interface Props { seo: Seo; nav?: string; crumbs?: Crumb[]; faq?: { q: string; a: string }[]; lcp?: [Img, string]; sticky?: boolean; bodyClass?: string }
+const { seo, nav = '', crumbs = [], faq = [], lcp, sticky = true, bodyClass = '' } = Astro.props;
+const A = '/wp-content/plugins/zaletet-travel-search/assets/v4/';
+const min = css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/\s*([{};,>])\s*/g, '$1').replace(/;}/g, '}').replaceAll('url(fonts/', `url(${A}fonts/`);
+const NAV = [['Letenky', '/'], ['Destinace', '/levne-letenky-z-prahy/'], ['Akční letenky', '/levne-letenky-za-akcni-cenu/'], ['Hotely', '/hotely/'], ['Blog', '/blog/']];
+const strip = (s: string) => s.replace(/<[^>]*>/g, '');
+const ld: any[] = [];
+if (crumbs.length > 1) ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c[0], item: SITE + c[1] })) });
+if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((q) => ({ '@type': 'Question', name: strip(q.q), acceptedAnswer: { '@type': 'Answer', text: strip(q.a) } })) });
+const l = lcp && imgAttrs(lcp[0], 'large');
+const json = (o: any) => JSON.stringify(o).replace(/</g, '\\u003c');
+const foot = ['BCN', 'LON', 'ROM', 'PAR', 'LIS', 'TFS'].map((c) => byCode(c)!);
+const cfg = { origin: 'PRG', searchBase: 'https://hledat.zaletet.cz', marker: '207835.letenky' };
+---
+<!doctype html>
+<html lang="cs" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{l && <link rel="preload" as="image" href={l.src} imagesrcset={l.srcset} imagesizes={lcp![1]} fetchpriority="high">}
+<style id="zt4-css" is:inline set:html={min}></style>
+<link rel="preload" href={`${A}fonts/figtree-latin.woff2`} as="font" type="font/woff2" crossorigin>
+<link rel="preload" href={`${A}fonts/figtree-latin-ext.woff2`} as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#0B1736">
+<link rel="icon" href={`${A}icon.svg`} type="image/svg+xml">
+<Fragment set:html={headHtml(seo)} />
+<link rel="alternate" type="application/rss+xml" title="Zaletět » RSS zdroj" href={`${SITE}/feed/`}>
+<slot name="head" />
+<script is:inline data-zt-src="https://www.googletagmanager.com/gtag/js?id=G-KC1JF395RT" id="google_gtagjs" type="text/plain"></script>
+<script is:inline id="google_gtagjs-inline">window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}if(/(^|\.)zaletet\.cz$/.test(location.hostname)){gtag('js',new Date());gtag('config','G-KC1JF395RT',{});}else{document.getElementById('google_gtagjs').removeAttribute('data-zt-src');}</script>
+{ld.map((o) => <script is:inline type="application/ld+json" set:html={json(o)} />)}
+<link rel="icon" href="/wp-content/uploads/2026/09/zaletet-site-icon-2026-150x150.png" sizes="32x32">
+<link rel="icon" href="/wp-content/uploads/2026/09/zaletet-site-icon-2026-300x300.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/wp-content/uploads/2026/09/zaletet-site-icon-2026-300x300.png">
+</head>
+<body class={`zt4 ${bodyClass}`.trim()}>
+<a class="zt4-skip" href="#obsah">Přeskočit na obsah</a>
+<header class="zt4-header">
+	<div class="zt4-wrap zt4-header__in">
+		<a class="zt4-logo" href="/" aria-label="Zaletět – úvodní stránka">
+			<svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#FFB547"/><path d="M8 19.5l18-8-5.5 14-3.5-5-5 3 1-4.5-5-.5z" stroke="#0B1736" stroke-width="2" stroke-linejoin="round"/></svg>
+			<span>Zaletět</span>
+		</a>
+		<button class="zt4-burger" type="button" aria-expanded="false" aria-controls="zt4-nav" aria-label="Otevřít menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+		<nav class="zt4-nav" id="zt4-nav" aria-label="Hlavní menu">
+			{NAV.map((n) => <a href={n[1]} aria-current={n[1] === nav ? 'page' : undefined}>{n[0]}</a>)}
+		</nav>
+		<span class="zt4-header__note">Ceny v CZK · česky</span>
+	</div>
+</header>
+<main id="obsah" class="zt4-main">
+<slot />
+</main>
+<footer class="zt4-footer">
+	<div class="zt4-wrap">
+		<div class="zt4-footer__grid">
+			<div class="zt4-footer__brand">
+				<span class="zt4-footer__logo">Zaletět</span>
+				<p>Vyhledávač levných letenek z Prahy a okolních letišť. Ceny v korunách, česky, bez příplatků.</p>
+			</div>
+			<div>
+				<h2>Destinace</h2>
+				{foot.map((d) => <a href={d.url}>Letenky {d.to}</a>)}
+				<a href="/levne-letenky-z-prahy/">Všechny destinace</a>
+			</div>
+			<div>
+				<h2>Průvodce</h2>
+				<a href="/levne-letenky-z-prahy/">Levné letenky z Prahy</a>
+				<a href="/levne-letenky-za-akcni-cenu/">Akční a chybové letenky</a>
+				<a href="/hotely/">Hotely</a>
+				<a href="/blog/">Blog</a>
+			</div>
+			<div>
+				<h2>O webu</h2>
+				<a href="/o-projektu/">O projektu</a>
+				<a href="/podminky-pouziti/">Podmínky použití</a>
+				<a href="/ochrana-osobnich-udaju/">Ochrana osobních údajů</a>
+				<a href="/cookies/">Cookies</a>
+			</div>
+		</div>
+		<div class="zt4-footer__bottom">
+			<span>© {new Date().getUTCFullYear()} Zaletět.cz · Provozovatel: Ha Duy Huy, IČO 07876823</span>
+			<span>Fotky: Pexels · Odkazy na partnery jsou affiliate, cenu to neovlivní.</span>
+		</div>
+	</div>
+</footer>
+{sticky && <div class="zt4-sticky" hidden><a class="zt4-btn zt4-btn--amber" href="#hledat">Hledat letenky</a></div>}
+<script is:inline set:html={`var ZT4 = ${JSON.stringify(cfg)};`}></script>
+<script is:inline src="/js/zt4.js" defer></script>
+<slot name="foot" />
+<script is:inline id="zt4-gtag-loader">(function(){var s=document.querySelector('script[data-zt-src]');if(!s)return;var d=0;function go(){if(d)return;d=1;var n=document.createElement('script');n.async=true;n.src=s.getAttribute('data-zt-src');document.head.appendChild(n);}window.zt4LoadGtag=go;function arm(){['pointerdown','keydown','touchstart','scroll'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});if(document.readyState==='complete'){setTimeout(go,2500);}else{addEventListener('load',function(){setTimeout(go,2500);});}}if(document.prerendering){document.addEventListener('prerenderingchange',arm,{once:true});}else{arm();}})();</script>
+<script is:inline type="speculationrules">{"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-content/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prerender, .no-prerender a"}}]},"eagerness":"moderate"}]}</script>
+</body>
+</html>

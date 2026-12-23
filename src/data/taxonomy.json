@@ -1,0 +1,192 @@
+{
+ "categories": [
+  {
+   "id": 36,
+   "slug": "dansko",
+   "name": "Dánsko",
+   "desc": ""
+  },
+  {
+   "id": 37,
+   "slug": "egypt",
+   "name": "Egypt",
+   "desc": ""
+  },
+  {
+   "id": 17,
+   "slug": "faerske-ostrovy",
+   "name": "Faerské ostrovy",
+   "desc": ""
+  },
+  {
+   "id": 10,
+   "slug": "italie",
+   "name": "Itálie",
+   "desc": ""
+  },
+  {
+   "id": 47,
+   "slug": "kdy-kam-jet",
+   "name": "Kdy kam jet",
+   "desc": ""
+  },
+  {
+   "id": 46,
+   "slug": "levne-letenky-za-akcni-cenu",
+   "name": "Levné letenky za akční cenu",
+   "desc": "Akční letenky, výhodné lety z Prahy i okolních letišť a inspirace pro levné cestování."
+  },
+  {
+   "id": 26,
+   "slug": "madarsko",
+   "name": "Maďarsko",
+   "desc": ""
+  },
+  {
+   "id": 30,
+   "slug": "malajsie",
+   "name": "Malajsie",
+   "desc": ""
+  },
+  {
+   "id": 21,
+   "slug": "malta",
+   "name": "Malta",
+   "desc": ""
+  },
+  {
+   "id": 33,
+   "slug": "nizozemsko",
+   "name": "Nizozemsko",
+   "desc": ""
+  },
+  {
+   "id": 18,
+   "slug": "portugalsko",
+   "name": "Portugalsko",
+   "desc": ""
+  },
+  {
+   "id": 22,
+   "slug": "rakousko",
+   "name": "Rakousko",
+   "desc": ""
+  },
+  {
+   "id": 15,
+   "slug": "recko",
+   "name": "Řecko",
+   "desc": ""
+  },
+  {
+   "id": 12,
+   "slug": "spanelsko",
+   "name": "Španělsko",
+   "desc": ""
+  },
+  {
+   "id": 1,
+   "slug": "tipy-a-triky",
+   "name": "Tipy a triky",
+   "desc": ""
+  }
+ ],
+ "tags": [
+  {
+   "id": 34,
+   "slug": "amsterdam",
+   "name": "Amsterdam",
+   "desc": ""
+  },
+  {
+   "id": 13,
+   "slug": "barcelona",
+   "name": "Barcelona",
+   "desc": ""
+  },
+  {
+   "id": 27,
+   "slug": "budapest",
+   "name": "Budapešt",
+   "desc": ""
+  },
+  {
+   "id": 25,
+   "slug": "co-videt-v-milane",
+   "name": "Co vidět v Miláně",
+   "desc": ""
+  },
+  {
+   "id": 29,
+   "slug": "faro",
+   "name": "Faro",
+   "desc": ""
+  },
+  {
+   "id": 20,
+   "slug": "fuerteventura",
+   "name": "Fuerteventura",
+   "desc": ""
+  },
+  {
+   "id": 32,
+   "slug": "kanarske-ostrovy",
+   "name": "Kanárské ostrovy",
+   "desc": ""
+  },
+  {
+   "id": 35,
+   "slug": "kodan",
+   "name": "Kodaň",
+   "desc": ""
+  },
+  {
+   "id": 31,
+   "slug": "langkawi",
+   "name": "Langkawi",
+   "desc": ""
+  },
+  {
+   "id": 28,
+   "slug": "madeira",
+   "name": "Madeira",
+   "desc": ""
+  },
+  {
+   "id": 14,
+   "slug": "mallorca",
+   "name": "Mallorca",
+   "desc": ""
+  },
+  {
+   "id": 24,
+   "slug": "milan",
+   "name": "Milán",
+   "desc": ""
+  },
+  {
+   "id": 19,
+   "slug": "porto",
+   "name": "Porto",
+   "desc": ""
+  },
+  {
+   "id": 16,
+   "slug": "rhodos",
+   "name": "Rhodos",
+   "desc": ""
+  },
+  {
+   "id": 11,
+   "slug": "rim",
+   "name": "Řím",
+   "desc": ""
+  },
+  {
+   "id": 23,
+   "slug": "viden",
+   "name": "Vídeň",
+   "desc": ""
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+---
+import Archive from '../../../components/Archive.astro';
+import { HOME_CRUMB, tags, inTag, pageCount } from '../../../lib/site';
+export function getStaticPaths() {
+	return tags.filter((t) => inTag(t.slug).length).flatMap((t) => Array.from({ length: pageCount(inTag(t.slug).length) }, (_, i) => ({ params: { slug: t.slug, page: i ? `page/${i + 1}` : undefined }, props: { t, n: i + 1 } })));
+}
+const { t, n } = Astro.props;
+const base = `/tag/${t.slug}/`;
+---
+<Archive base={base} list={inTag(t.slug)} n={n} title="Inspirace, tipy a průvodci na cesty" lead="Praktické rady, jak najít levné letenky, kam vyrazit a co v destinaci vidět — ať z dobré ceny uděláte skvělý výlet." crumbs={[HOME_CRUMB]} />

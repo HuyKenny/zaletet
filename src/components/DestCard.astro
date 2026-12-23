@@ -1,0 +1,17 @@
+---
+import { byCode, cheapest, crc32, mediaImg, num } from '../lib/site';
+import Pic from './Pic.astro';
+const { code, heading: H = 'h3' } = Astro.props as { code: string; heading?: any };
+const d = byCode(code)!;
+const c = cheapest(code);
+const tint = ['#FFB547', '#FF6B5A', '#FFFFFF'][crc32(code) % 3];
+---
+<a class="zt4-dcard" href={d.url} data-moods={d.moods.join(' ')} data-price={c?.price ?? 0} data-zaletet-event="destination_click" data-route={`PRG-${code}`}>
+	<span class="zt4-dcard__img"><Pic img={mediaImg(d.media)} sizes="(max-width: 760px) calc(50vw - 22px), (max-width: 1100px) 31vw, 280px" /></span>
+	<span class="zt4-tag">PRG → {code}</span>
+	{c && <span class:list={['zt4-sticker', c.price >= 10000 && 'zt4-sticker--long']} style={`--tint: ${tint}`}>od<b>{num(c.price)}</b>Kč</span>}
+	<span class="zt4-dcard__body">
+		<H class="zt4-dcard__city">{d.city}</H>
+		<span class="zt4-dcard__meta">{d.country} · {d.flight}</span>
+	</span>
+</a>

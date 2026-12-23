@@ -1,0 +1,53 @@
+---
+interface Props { cta: string; compact?: boolean; toCode?: string; toLabel?: string; dep?: string; ret?: string }
+const { cta, compact = false, toCode = '', toLabel = '', dep = '', ret = '' } = Astro.props;
+const u = 'f1';
+---
+<form class:list={['zt4-search', compact && 'zt4-search--compact']} id="hledat" role="search" aria-label="Vyhledat letenky" data-cta={cta} autocomplete="off" novalidate>
+	<div class="zt4-search__top">
+		<div class="zt4-trip" role="radiogroup" aria-label="Typ cesty">
+			<label><input type="radio" name={`${u}-tt`} value="return" checked> Zpáteční</label>
+			<label><input type="radio" name={`${u}-tt`} value="oneway"> Jednosměrná</label>
+		</div>
+	</div>
+	<div class="zt4-search__fields">
+		<div class="zt4-field zt4-field--place">
+			<label for={`${u}-from`}>Odkud</label>
+			<input id={`${u}-from`} type="text" value="Praha (PRG)" data-role="from" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls={`${u}-from-list`}>
+			<input type="hidden" value="PRG" data-role="from-code">
+			<div class="zt4-suggest" id={`${u}-from-list`} role="listbox" data-role="from-suggest"></div>
+		</div>
+		<button class="zt4-swap" type="button" data-role="swap" aria-label="Prohodit odkud a kam"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h13l-4-4M17 17H4l4 4"/></svg></button>
+		<div class="zt4-field zt4-field--place">
+			<label for={`${u}-to`}>Kam</label>
+			<input id={`${u}-to`} type="text" value={toLabel} placeholder="Město nebo letiště" data-role="to" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls={`${u}-to-list`}>
+			<input type="hidden" value={toCode} data-role="to-code">
+			<div class="zt4-suggest" id={`${u}-to-list`} role="listbox" data-role="to-suggest"></div>
+		</div>
+		<div class="zt4-field">
+			<label for={`${u}-dep`}>Odlet</label>
+			<input id={`${u}-dep`} type="date" data-role="dep" value={dep}>
+		</div>
+		<div class="zt4-field" data-role="ret-field">
+			<label for={`${u}-ret`}>Návrat</label>
+			<input id={`${u}-ret`} type="date" data-role="ret" value={ret}>
+		</div>
+		<div class="zt4-field">
+			<label for={`${u}-pax`}>Cestující</label>
+			<select id={`${u}-pax`} data-role="pax">
+				<option value="1">1 dospělý</option>
+				<option value="2">2 dospělí</option>
+				<option value="3">3 dospělí</option>
+				<option value="4">4 dospělí</option>
+			</select>
+		</div>
+		<button class="zt4-btn zt4-btn--amber zt4-search__go" type="submit">Hledat letenky <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+	</div>
+	<p class="zt4-search__status" role="status" data-role="status" hidden></p>
+	{!compact && <ul class="zt4-trust">
+		<li>Vyhledávání zdarma, bez příplatků</li>
+		<li>Ceny v korunách</li>
+		<li>Rezervace přímo u ověřeného partnera</li>
+		<li>Umí i Vídeň, Drážďany a Krakov</li>
+	</ul>}
+</form>

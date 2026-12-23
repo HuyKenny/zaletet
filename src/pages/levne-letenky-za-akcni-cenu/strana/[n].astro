@@ -1,0 +1,6 @@
+---
+import DealsPage from '../../../components/DealsPage.astro';
+import { DEALS_PER, deals, pageCount } from '../../../lib/site';
+export const getStaticPaths = () => Array.from({ length: pageCount(deals.length, DEALS_PER) - 1 }, (_, i) => ({ params: { n: String(i + 2) } }));
+---
+<DealsPage n={+Astro.params.n!} />

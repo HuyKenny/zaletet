@@ -1,0 +1,5 @@
+---
+import type { Crumb } from '../lib/site';
+const { items } = Astro.props as { items: Crumb[] };
+---
+{items.length > 1 && <nav class="zt4-crumbs" aria-label="Drobečková navigace"><ol>{items.map((c, i) => i === items.length - 1 ? <li aria-current="page" set:html={c[0]} /> : <li><a href={c[1]} set:html={c[0]} /></li>)}</ol></nav>}

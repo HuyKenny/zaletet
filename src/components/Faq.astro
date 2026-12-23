@@ -1,0 +1,18 @@
+---
+import { strip } from '../lib/site';
+const { faq, title } = Astro.props as { faq: { q: string; a: string }[]; title: string };
+---
+{faq?.length > 0 && <section class="zt4-section zt4-faq">
+	<div class="zt4-wrap zt4-split">
+		<div>
+			<p class="zt4-eyebrow">FAQ</p>
+			<h2 class="zt4-h2">{title}</h2>
+		</div>
+		<div class="zt4-faq__list">
+			{faq.map((qa, i) => <details class="zt4-card" open={i === 0}>
+				<summary set:html={strip(qa.q)} />
+				<div class="zt4-faq__a"><p set:html={qa.a} /></div>
+			</details>)}
+		</div>
+	</div>
+</section>}

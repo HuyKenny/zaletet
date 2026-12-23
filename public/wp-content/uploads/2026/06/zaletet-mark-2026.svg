@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Zaletět.cz">
+  <rect width="64" height="64" rx="17" fill="#00C2A8"/>
+  <!-- origami paper-plane, navy ink -->
+  <path d="M15 38.5 L47 19.5 c2.4-1.4 4.6 1.4 3 3.7 L34.7 45.6 c-0.9 1.3-2.9 1.1-3.5-0.3 l-3.1-7.4 -8.6-2.1 c-1.7-0.4-2-2.6-0.5-3.3 Z" fill="#0B1736"/>
+  <!-- inner fold highlight -->
+  <path d="M31.2 45.3 L30 36.8 47.2 20.1 Z" fill="#0B1736" opacity="0.45"/>
+</svg>

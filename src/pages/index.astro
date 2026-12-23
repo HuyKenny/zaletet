@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import Board from '../components/Board.astro';
+import DestCard from '../components/DestCard.astro';
+import Pic from '../components/Pic.astro';
+import PostCard from '../components/PostCard.astro';
+import Search from '../components/Search.astro';
+import moods from '../data/main/home-moods.html?raw';
+import how from '../data/main/home-how.html?raw';
+import band from '../data/main/home-band.html?raw';
+import { board, byCode, cheapest, dests, kc, mediaImg, num, posts } from '../lib/site';
+import { pageSeo } from '../lib/seo';
+const S = '(max-width: 760px) 170px, 280px';
+const rows = board(6);
+const cards = [['ROM', 'zt4-pc--a', '#FF6B5A'], ['BCN', 'zt4-pc--b', '#FFB547'], ['LON', 'zt4-pc--c', '#FFFFFF']];
+---
+<Base seo={pageSeo('/')!} nav="/" lcp={[mediaImg('bcn2'), S]}>
+<section class="zt4-hero zt4-hero--home">
+	<div class="zt4-wrap">
+		<div class="zt4-hero__grid">
+			<div class="zt4-hero__copy">
+				{rows[0] && <p class="zt4-pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2 16l20-8-6 13-4-5-5 3 1-5z" stroke-linejoin="round"/></svg>Dnes z Prahy už od {kc(rows[0].price)} zpátečně</p>}
+				<h1 class="zt4-h1">Levné letenky z Prahy <span>i celého světa</span></h1>
+				<p class="zt4-lead">Porovnáme stovky leteckých společností a najdeme nejvýhodnější spojení během pár vteřin. Zdarma, bez příplatků a s kontrolou ceny ještě před platbou.</p>
+			</div>
+			<div class="zt4-postcards" aria-hidden="true">
+				<svg class="zt4-postcards__arc" viewBox="0 0 620 470" fill="none" preserveAspectRatio="none"><path d="M20 440 C 160 300, 300 460, 600 60" stroke="#FFB547" stroke-width="2.5" stroke-dasharray="3 11" stroke-linecap="round"/><circle cx="20" cy="440" r="8" fill="#FFB547"/></svg>
+				<span class="zt4-postcards__prg">PRG</span>
+				{cards.map(([code, cls, tint], i) => { const d = byCode(code)!, c = cheapest(code); return (
+					<span class={`zt4-pc ${cls}`}>
+						<Pic img={mediaImg(d.media)} sizes={S} eager={i === 1 ? true : 'eager'} />
+						<span class="zt4-pc__name">{d.city}</span>
+						{c && <span class="zt4-sticker zt4-pc__st" style={`--tint: ${tint}`}>od<b>{num(c.price)}</b>Kč</span>}
+					</span>
+				); })}
+			</div>
+		</div>
+		<Search cta="home_hero_form" />
+		<div class="zt4-chips">
+			<span>Oblíbené trasy:</span>
+			{['BCN', 'LON', 'ROM', 'PAR', 'LIS', 'TFS', 'DXB'].map((c) => <a href={byCode(c)!.url}>{byCode(c)!.city}</a>)}
+		</div>
+	</div>
+</section>
+
+<Fragment set:html={moods} />
+{rows.length > 0 && <section class="zt4-section"><div class="zt4-wrap"><Board rows={rows} more={['Všechny akční letenky', '/levne-letenky-za-akcni-cenu/']} /></div></section>}
+
+<section class="zt4-section">
+	<div class="zt4-wrap">
+		<div class="zt4-head">
+			<div>
+				<p class="zt4-eyebrow">Destinace</p>
+				<h2 class="zt4-h2">Kam Češi létají nejradši</h2>
+				<p class="zt4-sub">Každá destinace má vlastního průvodce: ceny podle měsíců, letiště, přímé lety a tipy.</p>
+			</div>
+			<a class="zt4-more" href="/levne-letenky-z-prahy/">Všech {dests.length} destinací →</a>
+		</div>
+		<div class="zt4-grid4">{['BCN', 'LON', 'ROM', 'PAR', 'LIS', 'TFS', 'AMS', 'DXB'].map((c) => <DestCard code={c} />)}</div>
+	</div>
+</section>
+
+<Fragment set:html={how} />
+<section class="zt4-section">
+	<div class="zt4-wrap">
+		<div class="zt4-head">
+			<div>
+				<p class="zt4-eyebrow">Akční letenky a tipy</p>
+				<h2 class="zt4-h2">Čerstvé úlovky z blogu</h2>
+			</div>
+			<a class="zt4-more" href="/blog/">Na blog →</a>
+		</div>
+		<div class="zt4-grid3">{posts.slice(0, 3).map((p) => <PostCard p={p} />)}</div>
+	</div>
+</section>
+
+<Fragment set:html={band} />
+</Base>

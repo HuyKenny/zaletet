@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from './Crumbs.astro';
+import PostCard from './PostCard.astro';
+import { PER_PAGE, catUrl, categories, inCat, pageCount, pager, type Crumb, type Post } from '../lib/site';
+import { archiveSeo } from '../lib/seo';
+interface Props { base: string; list: Post[]; n: number; title: string; lead: string; crumbs: Crumb[]; current?: string; nav?: string; per?: number }
+const { base, list, n, title, lead, crumbs, current, nav = '', per = PER_PAGE } = Astro.props;
+const total = pageCount(list.length, per);
+const rows = list.slice((n - 1) * per, n * per);
+// equal counts keep the order WordPress showed
+const TIE = ['tipy-a-triky', 'kdy-kam-jet', 'egypt', 'dansko'], tie = (s: string) => (TIE.indexOf(s) + 1) || 99;
+const cats = categories.map((c) => ({ c, k: inCat(c.slug).length })).filter((x) => x.k).sort((a, b) => b.k - a.k || tie(a.c.slug) - tie(b.c.slug) || a.c.name.localeCompare(b.c.name, 'cs')).slice(0, 10).map((x) => x.c);
+const url = (i: number) => (i === 1 ? base : `${base}page/${i}/`);
+---
+<Base seo={archiveSeo(base, n, total)} nav={nav} crumbs={crumbs}>
+<section class="zt4-hero zt4-hero--page">
+	<div class="zt4-wrap">
+		<Crumbs items={crumbs} />
+		<div class="zt4-hero__copy zt4-hero__copy--wide">
+			<p class="zt4-eyebrow zt4-eyebrow--amber">Cestovní blog</p>
+			<h1 class="zt4-h1">{title}</h1>
+			<p class="zt4-lead">{lead}</p>
+		</div>
+		<nav class="zt4-chips" aria-label="Kategorie blogu">
+			<a href="/blog/" aria-current={base === '/blog/' ? 'page' : undefined}>Vše</a>
+			{cats.map((c) => <a href={catUrl(c.slug)} aria-current={c.slug === current ? 'page' : undefined}>{c.name}</a>)}
+		</nav>
+	</div>
+</section>
+<section class="zt4-section zt4-section--tight">
+	<div class="zt4-wrap">
+		<div class="zt4-grid3">{rows.map((p) => <PostCard p={p} heading="h2" />)}</div>
+		<nav class="zt4-pager" aria-label="Stránkování">
+			{total > 1 && <>
+				{n > 1 && <a class="prev page-numbers" href={url(n - 1)}>← Novější</a>}
+				{pager(n, total).map((i) => i === 0 ? <span class="page-numbers dots">…</span> : i === n ? <span aria-current="page" class="page-numbers current">{i}</span> : <a class="page-numbers" href={url(i)}>{i}</a>)}
+				{n < total && <a class="next page-numbers" href={url(n + 1)}>Starší →</a>}
+			</>}
+		</nav>
+	</div>
+</section>
+</Base>

@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from './Crumbs.astro';
+import Pic from './Pic.astro';
+import Search from './Search.astro';
+import { BLOG_CRUMB, HOME_CRUMB, byCode, catCodes, catUrl, cityName, dFull, dests, inCat, lower, mediaImg, postCats, postRoute, posts, type Crumb, type Post } from '../lib/site';
+import { postSeo } from '../lib/seo';
+const { p } = Astro.props as { p: Post };
+const cats = postCats(p), cat = cats[0];
+const r = postRoute(p.noRoute ? '' : p.content);
+const cm = /<dt>Destinace<\/dt>\s*<dd>([^<]+)<\/dd>/u.exec(p.content);
+const city = cm ? cm[1].trim() : cityName(r.to);
+const label = r.to ? (city && city !== r.to ? `${city} (${r.to})` : r.to) : '';
+const codes = cats.flatMap((c) => catCodes[c.slug] || []).slice(0, 2).map((c) => byCode(c)!);
+const related = (cat ? inCat(cat.slug) : posts).filter((x) => x.id !== p.id).slice(0, 4);
+const crumbs: Crumb[] = [HOME_CRUMB, BLOG_CRUMB, ...(cat ? [[cat.name, catUrl(cat.slug)] as Crumb] : []), [p.title, `/${p.slug}/`]];
+---
+<Base seo={postSeo(p)} nav="/blog/" crumbs={crumbs}>
+	<div class="zt4-wrap zt4-post">
+		<article class="zt4-post__main" data-pagefind-body>
+			<Crumbs items={crumbs} />
+			<h1 class="zt4-post__title" set:html={p.title} />
+			<p class="zt4-post__meta">
+				<time datetime={p.date}>{dFull(p.date)}</time>
+				<span aria-hidden="true">·</span><span>{p.min} min čtení</span>
+				{p.author && <><span aria-hidden="true">·</span><span>{p.author}</span></>}
+			</p>
+			{p.img && <figure class="zt4-post__hero">
+				<Pic img={p.img} eager={true} sizes="(max-width: 900px) 100vw, 760px" />
+				{p.img.cap && <figcaption>{p.img.cap}</figcaption>}
+			</figure>}
+			<div class="zt4-prose zt4-post__content" set:html={p.content} />
+			<div class="zt4-post__cta" data-pagefind-ignore>
+				<h2>{r.to ? 'Ověřte si aktuální cenu' : 'Najděte letenku k příštímu výletu'}</h2>
+				<p>{r.to ? 'Akční ceny mizí rychle. Když už nejsou k mání, ukážeme nejbližší levnější termín.' : 'Porovnáme stovky spojení a najdeme nejvýhodnější cenu z Prahy i okolních letišť.'}</p>
+				<Search cta="post_end" compact toCode={r.to} toLabel={label} dep={r.dep} ret={r.ret} />
+			</div>
+		</article>
+		<aside class="zt4-post__aside">
+			{related.length > 0 && <div class="zt4-card zt4-relposts">
+				<h2>Další {cat ? lower(cat.name) : 'články'}</h2>
+				{related.map((x) => <a href={`/${x.slug}/`} set:html={x.title} />)}
+				{cat && <a class="zt4-more" href={catUrl(cat.slug)}>Všechny →</a>}
+			</div>}
+			{codes.map((d) => <a class="zt4-card zt4-destmini" href={d.url}>
+				<Pic img={mediaImg(d.media)} sizes="340px" />
+				<strong>Letenky {d.to}</strong>
+				<span>Ceny podle měsíců, letiště a tipy →</span>
+			</a>)}
+			<a class="zt4-card zt4-destmini zt4-destmini--ink" href="/levne-letenky-z-prahy/">
+				<strong>Letenky z Prahy</strong>
+				<span>Všech {dests.length} destinací s živými cenami →</span>
+			</a>
+		</aside>
+	</div>
+</Base>
