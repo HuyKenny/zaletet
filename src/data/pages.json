@@ -172,7 +172,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a ukládají se do krátkodobé cache. Před rezervací vždy ověřte finální cenu u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu u partnera."
    },
    {
     "q": "Ukazuje stránka zpáteční letenky?",
@@ -307,7 +307,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a ukládají se do krátkodobé cache. Před rezervací vždy ověřte finální cenu u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu u partnera."
    },
    {
     "q": "Ukazuje stránka zpáteční letenky?",
@@ -427,7 +427,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a ukládají se do krátkodobé cache. Před rezervací vždy ověřte finální cenu u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu u partnera."
    },
    {
     "q": "Ukazuje stránka zpáteční letenky?",
@@ -552,7 +552,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a ukládají se do krátkodobé cache. Před rezervací vždy ověřte finální cenu u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu u partnera."
    },
    {
     "q": "Ukazuje stránka zpáteční letenky?",
@@ -682,7 +682,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a ukládají se do krátkodobé cache. Před rezervací vždy ověřte finální cenu u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu u partnera."
    },
    {
     "q": "Ukazuje stránka zpáteční letenky?",
@@ -812,7 +812,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a ukládají se do krátkodobé cache. Před rezervací vždy ověřte finální cenu u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu u partnera."
    },
    {
     "q": "Ukazuje stránka zpáteční letenky?",
@@ -932,7 +932,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a ukládají se do krátkodobé cache. Před rezervací vždy ověřte finální cenu u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu u partnera."
    },
    {
     "q": "Ukazuje stránka zpáteční letenky?",
@@ -1057,7 +1057,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a ukládají se do krátkodobé cache. Před rezervací vždy ověřte finální cenu u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu u partnera."
    },
    {
     "q": "Ukazuje stránka zpáteční letenky?",
@@ -1182,7 +1182,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a ukládají se do krátkodobé cache. Před rezervací vždy ověřte finální cenu u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu u partnera."
    },
    {
     "q": "Ukazuje stránka zpáteční letenky?",
@@ -1312,7 +1312,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a ukládají se do krátkodobé cache. Před rezervací vždy ověřte finální cenu u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu u partnera."
    },
    {
     "q": "Ukazuje stránka zpáteční letenky?",
@@ -1445,7 +1445,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a krátce se cachují. Před rezervací vždy ověřte finální cenu včetně zavazadel u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu včetně zavazadel u partnera."
    }
   ],
   "related": [
@@ -1579,7 +1579,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a krátce se cachují. Před rezervací vždy ověřte finální cenu včetně zavazadel u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu včetně zavazadel u partnera."
    }
   ],
   "related": [
@@ -1713,7 +1713,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a krátce se cachují. Před rezervací vždy ověřte finální cenu včetně zavazadel u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu včetně zavazadel u partnera."
    }
   ],
   "related": [
@@ -1847,7 +1847,7 @@
    },
    {
     "q": "Jsou ceny na stránce aktuální?",
-    "a": "Ceny se načítají přes Travelpayouts a krátce se cachují. Před rezervací vždy ověřte finální cenu včetně zavazadel u partnera."
+    "a": "Ceny aktualizujeme každý den podle posledních vyhledávání, u aerolinky se ale mohou mezitím změnit. Před rezervací vždy ověřte finální cenu včetně zavazadel u partnera."
    }
   ],
   "related": [

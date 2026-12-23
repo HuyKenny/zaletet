@@ -57,5 +57,112 @@
  },
  "/indonesie-jakarta-air-china-11990/": {
   "title": "Letenky do Jakarty s Air China z Vídně za 11 990 Kč"
+ },
+ "/pocasi-thajsko/": {
+  "title": "Počasí v Thajsku po měsících: Phuket, Samui, kdy jet",
+  "desc": "Počasí v Thajsku po měsících: teploty, deště a moře na Phuketu, Ko Samui a v Bangkoku. Kdy má které pobřeží období dešťů a kdy letět."
+ },
+ "/pocasi-kypr/": {
+  "title": "Počasí na Kypru po měsících: teplota moře a kdy jet",
+  "desc": "Počasí na Kypru po měsících: teploty v Limassolu, teplota moře, deště a slunce. Kdy se dá koupat, kdy je moc horko a kdy letět."
+ },
+ "/pocasi-kapverdy/": {
+  "title": "Počasí na Kapverdách po měsících: moře, vítr, kdy jet",
+  "desc": "Počasí na Kapverdách po měsících: teploty na ostrově Sal, teplota moře, deště a slunce. Proč v zimě fouká a kdy tam letět."
+ },
+ "/pocasi-tenerife/": {
+  "title": "Počasí na Tenerife po měsících: teplota moře, kdy jet",
+  "desc": "Počasí na Tenerife od ledna do prosince: teploty ve dne i v noci, moře, deště a slunce. Proč je jih sušší než sever a kdy letět."
+ },
+ "/pocasi-gran-canaria/": {
+  "desc": "Počasí na Gran Canarii od ledna do prosince: teploty, moře, deště a slunce. Proč je na jihu tepleji než v Las Palmas a kdy letět."
+ },
+ "/pocasi-madeira/": {
+  "title": "Počasí na Madeiře po měsících: teplota moře, kdy jet",
+  "desc": "Počasí na Madeiře od ledna do prosince: teploty ve Funchalu, moře, deště a slunce. Čím se liší jih a sever ostrova a kdy letět."
+ },
+ "/pocasi-maledivy/": {
+  "title": "Počasí na Maledivách po měsících: deště, moře, kdy jet"
+ },
+ "/pocasi-zanzibar/": {
+  "title": "Počasí na Zanzibaru po měsících: období dešťů, kdy jet"
+ },
+ "/pocasi-dubaj/": {
+  "title": "Počasí v Dubaji po měsících: teplota moře a kdy jet",
+  "desc": "Počasí v Dubaji od ledna do prosince: teploty ve dne i v noci, moře, deště a slunce. Kdy je příjemně a kdy extrémní horko."
+ },
+ "/pocasi-v-egypte/": {
+  "title": "Počasí v Egyptě po měsících: teplota moře a kdy jet",
+  "desc": "Počasí v Egyptě po měsících: teploty a moře v Hurghadě, Šarm aš-Šajchu a Luxoru. Kdy se koupat, kdy na památky a kdy počítat s větrem."
+ },
+ "/pocasi-na-kanarskych-ostrovech-a-kdy-se-sem-vydat/": {
+  "title": "Počasí na Kanárských ostrovech po měsících: kdy jet",
+  "desc": "Počasí na Kanárských ostrovech po měsících: Tenerife, Gran Canaria, Lanzarote a Fuerteventura. Teploty, moře, deště, vítr a kdy letět."
+ },
+ "/pocasi-na-malte-a-kdy-se-sem-vydat-pruvodce-pro-idealni-dovolenou/": {
+  "title": "Počasí na Maltě po měsících: teplota moře a kdy jet",
+  "desc": "Počasí na Maltě po měsících: teploty přes den i v noci, teplota moře, deště a slunce. Kdy se koupat, kdy na památky a jaká je Malta v zimě."
+ },
+ "/pocasi-na-rhodosu-kdy-vyrazit-na-slunny-ostrov/": {
+  "title": "Počasí na Rhodosu po měsících: teplota moře, kdy jet",
+  "desc": "Počasí na Rhodosu po měsících: teploty přes den i v noci, teplota moře, deště, slunce a vítr. Kdy na koupání, kdy na výlety a kam před větrem."
+ },
+ "/prirucni-zavazadlo-do-letadla/": {
+  "title": "Příruční zavazadlo do letadla: rozměry a váha 2026",
+  "desc": "Rozměry a váha příručního zavazadla u Ryanairu, Wizz Air, easyJetu a Smartwings: co je zdarma, kdy připlatit a jak se vyhnout poplatku."
+ },
+ "/ryanair-prirucni-zavazadlo/": {
+  "desc": "Ryanair příruční zavazadlo: rozměry tašky zdarma, co přináší Priority, kolik stojí a kolik zaplatíte, když se zavazadlo nevejde do rámu."
+ },
+ "/tekutiny-do-letadla/": {
+  "title": "Tekutiny do letadla 2026: 100 ml a výjimka 2 l v Praze",
+  "desc": "Kolik tekutin do letadla? Nádoby do 100 ml v litrovém sáčku, výjimky pro léky a děti. V Praze na Terminálu 2 projde i nádoba do 2 litrů."
+ },
+ "/smartwings-prirucni-zavazadlo/": {
+  "desc": "Smartwings příruční zavazadlo: kufr 55 × 40 × 23 cm do 8 kg je v ceně všech tarifů. Kdy smíte i osobní věc a co platí u zájezdů s CK."
+ },
+ "/parkovani-letiste-praha/": {
+  "desc": "Parkování na letišti Praha: dlouhodobá parkoviště PA–PD, krátké stání za 80 Kč/h, Kiss & Fly 10 minut zdarma a tipy, jak ušetřit."
+ },
+ "/kam-v-zime-k-mori/": {
+  "title": "Kam v zimě k moři: 10 destinací podle teploty moře",
+  "desc": "Kam v zimě k moři z Prahy? Deset destinací podle teploty vzduchu i moře, dešťů a délky letu: Kanáry, Egypt, Kapverdy, Dubaj, Thajsko."
+ },
+ "/letiste-viden/": {
+  "desc": "Letiště Vídeň: jak se tam dostat z Prahy a Brna autem, vlakem a autobusem, kde parkovat a proč se z Vídně vyplatí létat."
+ },
+ "/online-check-in/": {
+  "desc": "Kdy se otevírá a zavírá online check-in u Smartwings, Ryanairu a Wizz Air, kolik stojí odbavení na letišti a co dělat, když nefunguje."
+ },
+ "/wizz-air-zavazadla/": {
+  "desc": "Wizz Air zavazadla: zdarma 40 × 30 × 20 cm do 10 kg, kufr 55 × 40 × 23 cm jen s WIZZ Priority. Jak se měří kolečka a jak ušetřit."
+ },
+ "/libanky/": {
+  "title": "Líbánky: kam na svatební cestu podle měsíce a rozpočtu",
+  "desc": "Kam na líbánky? Destinace podle ročního období a rozpočtu: Evropa, Maledivy, Thajsko, Japonsko i USA. A kdy koupit letenky."
+ },
+ "/kam-na-valentyna/": {
+  "title": "Kam na Valentýna 2027: romantický víkend z Prahy",
+  "desc": "Kam na Valentýna 2027? Tipy na víkend 12.–14. února z Prahy: Paříž, Řím, Benátky, Verona, Vídeň, Amsterdam i Lisabon. A kdy koupit letenky."
+ },
+ "/doprava-na-mallorce-kompletni-pruvodce-cestovanim-po-ostrove/": {
+  "title": "Doprava na Mallorce: autobusy, vlaky a půjčení auta",
+  "desc": "Jak se dostat po Mallorce: autobusy v Palmě i mezi městy, vlaky, historický vlak do Sólleru a na co si dát pozor při půjčení auta."
+ },
+ "/co-delat-na-mallorce-kompletni-pruvodce-aktivitami/": {
+  "title": "Co dělat na Mallorce: pláže, památky, túry a trhy",
+  "desc": "Co dělat na Mallorce: nejkrásnější pláže, ceny lehátek, vodní sporty, památky, pěší túry, cyklistika, trhy a místní svátky."
+ },
+ "/doprava-v-barcelone-kompletni-pruvodce-mestskou-dopravou/": {
+  "title": "Doprava v Barceloně: metro, jízdenky a turistické busy",
+  "desc": "Městská doprava v Barceloně: jaké jízdenky na metro a autobusy koupit, kolik stojí, kde je pořídit, turistické autobusy a taxi."
+ },
+ "/jak-se-dostat-z-letiste-fiumicino-do-centra-rima/": {
+  "title": "Z letiště Fiumicino do centra Říma: vlak, bus, taxi",
+  "desc": "Jak se dostat z letiště Fiumicino do centra Říma ve dne i v noci: možnosti dopravy, noční autobusy a taxi."
+ },
+ "/fuerteventura-ostrov-vetru-slunce-a-nekonecnych-plazi/": {
+  "title": "Fuerteventura: co vidět, nejkrásnější pláže a kdy jet",
+  "desc": "Průvodce ostrovem Fuerteventura: nejkrásnější pláže a místa, co na ostrově dělat, jaké je tu počasí a kdy se sem vydat."
  }
 }

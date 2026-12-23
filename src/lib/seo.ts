@@ -39,12 +39,14 @@ const BRAND = / [-–|] Zaletět$/, REDAKCE = { '@type': 'Organization', name: '
 export function postSeo(p: Post): Seo {
 	let s = over(`/${p.slug}/`, rawPostSeo(p));
 	if (s.title.length > 60 && BRAND.test(s.title)) s = retitle(s, s.title.replace(BRAND, ''));
+	// imported articles carry a frozen SEO snapshot; an edited article must report its real date
+	s = { ...s, og: s.og.map(([k, v]) => [k, k === 'og:updated_time' || k === 'article:modified_time' ? p.modified : v] as [string, string]) };
 	const g: any[] = s.ld?.['@graph'];
 	if (!g) return s;
 	const named = new Set(g.filter((n) => n.name).map((n) => n['@id']));
 	const graph = g.filter((n) => !(n['@type'] === 'Person' && !n.name)).map((n) => n['@type'] !== 'BlogPosting' ? n
 		: { ...n, headline: plain(p.title), author: p.deal || !named.has(n.author?.['@id']) ? REDAKCE : { '@type': 'Person', ...n.author } });
-	return { ...s, ld: { ...s.ld, '@graph': graph } };
+	return { ...s, ld: { ...s.ld, '@graph': graph.map((n) => (n.dateModified ? { ...n, dateModified: p.modified } : n)) } };
 }
 
 function rawPostSeo(p: Post): Seo {

@@ -521,3 +521,10 @@ body.zt4{font-size:16px}
 .zt4-buy dl div:nth-child(1){display:none}
 .zt4-sticky--deal.is-on{display:flex}
 }
+
+/* month picker in weather articles */
+.zt-toc{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 26px}
+.zt-toc span{flex:0 0 100%;font-size:14px;color:var(--muted)}
+.zt-toc a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line,#dfe5ec);border-radius:8px;font-size:15px;text-decoration:none}
+.zt-toc a:hover,.zt-toc a:focus-visible{border-color:currentColor}
+h3[id]{scroll-margin-top:90px}
