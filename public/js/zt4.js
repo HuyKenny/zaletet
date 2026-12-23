@@ -58,6 +58,20 @@
     }));
   }
 
+  /* cheapest known fare per destination: [code, city, country, price, depart, return], cheapest first */
+  var fares = null;
+  function loadFares() {
+    return fares || (fares = fetch('/data/fares.json').then(function (r) { return r.json(); }).then(function (l) {
+      var t = iso(new Date()); return l.filter(function (f) { return f[4] >= t; });
+    }).catch(function () { fares = null; return []; }));
+  }
+  function kc(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + '\u00a0Kč'; }
+  function range(a, b) {
+    var d = +a.slice(8, 10) + '. ' , m = +a.slice(5, 7) + '. ', e = b ? +b.slice(8, 10) + '. ' + +b.slice(5, 7) + '.' : '';
+    return !b ? (d + m).trim() : a.slice(0, 7) === b.slice(0, 7) ? d.trim() + '–' + e : (d + m).trim() + ' – ' + e;
+  }
+  function plus(s, n) { var d = new Date(s + 'T12:00:00'); d.setDate(d.getDate() + n); return iso(d); }
+
   /* ---------- search form ---------- */
   function initSearch(form) {
     var q = function (role) { return form.querySelector('[data-role="' + role + '"]'); };
@@ -65,7 +79,7 @@
     var dep = q('dep'), ret = q('ret'), retField = q('ret-field'), pax = q('pax'), status = q('status');
     var cta = form.getAttribute('data-cta') || 'search';
 
-    var today = iso(new Date());
+    var today = iso(new Date()), touched = false, fareEl = q('fare'), chips = form.querySelectorAll('[data-quick]'), given = dep && dep.value;
     if (dep) {
       dep.min = today;
       if (!dep.value || dep.value < today) { var d1 = new Date(); d1.setDate(d1.getDate() + 21); dep.value = iso(d1); }
@@ -79,15 +93,47 @@
       });
     }
 
+    if (given && given < today) showFare(null); /* the page is older than its cheapest date */
+    function press(k) { chips.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-quick') === k ? 'true' : 'false'); }); }
+    function setDates(a, b) { dep.value = a; ret.min = a; ret.value = b || plus(a, 7); }
+    function showFare(f) {
+      chips.forEach(function (b) { if (b.getAttribute('data-quick') === 'cheap') b.hidden = !f; });
+      if (!fareEl) return;
+      fareEl.hidden = !f;
+      if (f) fareEl.innerHTML = 'Vyplněný je nejlevnější termín, který jsme našli: <b>' + range(f[4], f[5]) + ', zpáteční od ' + kc(f[3]) + '</b>. Cena se může změnit.';
+    }
+    /* destination chosen: offer its cheapest dates, but never overwrite dates the visitor picked */
+    function useFare(code, force) {
+      return loadFares().then(function (l) {
+        var f = l.filter(function (x) { return x[0] === code; })[0];
+        if ((fromCode.value || 'PRG') !== 'PRG') f = null;
+        showFare(f && (force || !touched) ? f : null);
+        if (f) chips[0].hidden = false;
+        if (f && (force || !touched)) { setDates(f[4], f[5]); press('cheap'); } else if (!touched) press('');
+      });
+    }
+    chips.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var k = b.getAttribute('data-quick');
+        track('date_quick', { choice: k, cta_location: cta });
+        if (k === 'cheap') { useFare(toCode.value, true); return; }
+        touched = true; showFareText(false); press(k);
+        if (k === 'week') { setDates(dep.value, plus(dep.value, 7)); return; }
+        var d = new Date(today + 'T12:00:00'); d.setDate(d.getDate() + 14 + (5 - d.getDay() + 7) % 7); setDates(iso(d), plus(iso(d), 2));
+      });
+    });
+    function showFareText(on) { if (fareEl) fareEl.hidden = !on; }
+    [dep, ret].forEach(function (i) { if (i) i.addEventListener('change', function () { touched = true; showFareText(false); press(''); }); });
+
     function oneway() { var c = form.querySelector('input[type=radio]:checked'); return !!c && c.value === 'oneway'; }
     form.querySelectorAll('input[type=radio]').forEach(function (r) {
-      r.addEventListener('change', function () { if (retField) retField.classList.toggle('is-off', oneway()); });
+      r.addEventListener('change', function () { if (retField) retField.classList.toggle('is-off', oneway()); if (oneway()) showFareText(false); });
     });
 
     var swap = q('swap');
     if (swap) swap.addEventListener('click', function () {
       var v = from.value; from.value = to.value; to.value = v;
-      var c = fromCode.value; fromCode.value = toCode.value; toCode.value = c;
+      var c = fromCode.value; fromCode.value = toCode.value; toCode.value = c; showFare(null); press('');
     });
 
     function setStatus(msg, type) {
@@ -104,25 +150,36 @@
       function pick(p) {
         input.value = p.name + ' (' + p.code + ')'; codeEl.value = p.code; close();
         input.closest('.zt4-field').classList.remove('is-error'); setStatus('');
+        if (input === to) { useFare(p.code); if (p.price) track('destination_pick', { destination: p.code, cta_location: cta }); } else if (p.code !== 'PRG') { showFare(null); press(''); }
       }
       function render() {
         if (!items.length) { close(); return; }
         box.innerHTML = items.map(function (p, i) {
           return '<button type="button" role="option" id="' + box.id + '-' + i + '" data-i="' + i + '"><span>' + esc(p.name) +
-            '<small>' + esc(p.country_name || '') + '</small></span><b>' + esc(p.code) + '</b></button>';
+            '<small>' + esc(p.country_name || '') + '</small></span><b>' + (p.price ? 'od ' + kc(p.price) : esc(p.code)) + '</b></button>';
         }).join('');
+        if (items[0].price) box.insertAdjacentHTML('afterbegin', '<p>Nejlevnější zpáteční letenky z Prahy</p>');
         box.classList.add('is-open'); input.setAttribute('aria-expanded', 'true'); active = -1;
         box.querySelectorAll('button').forEach(function (b) {
           b.addEventListener('mousedown', function (e) { e.preventDefault(); pick(items[+b.getAttribute('data-i')]); });
         });
       }
+      /* nothing typed yet: offer destinations with prices instead of an empty box */
+      function popular() {
+        if (input !== to || (fromCode.value || 'PRG') !== 'PRG') return false;
+        loadFares().then(function (l) {
+          if (input.value.trim() || document.activeElement !== input) return;
+          items = l.map(function (f) { return { code: f[0], name: f[1], country_name: f[2], price: f[3] }; }); render();
+        });
+        return true;
+      }
       var run = debounce(function () {
         var term = input.value.trim();
-        if (term.length < 2) { close(); return; }
+        if (term.length < 2) { if (term || !popular()) close(); return; }
         places(term).then(function (list) { items = Array.isArray(list) ? list : []; render(); });
       }, 200);
       input.addEventListener('input', function () { codeEl.value = ''; run(); });
-      input.addEventListener('focus', function () { if (input === to && codeEl.value) input.select(); });
+      input.addEventListener('focus', function () { if (input === to && codeEl.value) input.select(); if (!input.value.trim()) popular(); });
       input.addEventListener('blur', function () { setTimeout(close, 150); });
       input.addEventListener('keydown', function (e) {
         var btns = box.querySelectorAll('button');
@@ -143,7 +200,7 @@
       var n = pax ? (parseInt(pax.value, 10) || 1) : 1;
       var route = o + ddmm(dep.value) + d + (oneway() ? '' : ddmm(ret.value)) + n;
       var base = (CFG.searchBase || 'https://www.aviasales.com').replace(/\/$/, '');
-      return base + '/search/' + route + (CFG.marker ? '?marker=' + encodeURIComponent(CFG.marker) : '');
+      return base + '/search/' + route + (CFG.marker ? '?marker=' + encodeURIComponent(CFG.marker + '_' + cta) : '');
     }
     function resolve(input, codeEl) {
       var c = (codeEl.value || '').toUpperCase();

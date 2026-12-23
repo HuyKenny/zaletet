@@ -5,7 +5,7 @@ import DealBox from './DealBox.astro';
 import FareBox from './FareBox.astro';
 import Pic from './Pic.astro';
 import Search from './Search.astro';
-import { dealRelated, fixHeadings, postDest, weather, weatherName, BLOG_CRUMB, HOME_CRUMB, byCode, catCodes, catUrl, cityName, dFull, dests, inCat, lower, mediaImg, strip, postCats, postRoute, posts, type Crumb, type Post } from '../lib/site';
+import { cheapest, dealFrom, dealRelated, dealTo, fixHeadings, postDest, weather, weatherName, BLOG_CRUMB, HOME_CRUMB, byCode, catCodes, catUrl, cityName, dFull, dests, inCat, lower, mediaImg, strip, postCats, postRoute, posts, type Crumb, type Post } from '../lib/site';
 import { postSeo } from '../lib/seo';
 const { p: src } = Astro.props as { p: Post };
 const p = { ...src, content: fixHeadings(src.content) };
@@ -21,6 +21,9 @@ if (dest) codes = [dest, ...codes.filter((d) => d !== dest)].slice(0, 2);
 const related = isDeal ? dealRelated(p) : (cat ? inCat(cat.slug) : posts).filter((x) => x.id !== p.id).slice(0, 4);
 // blog: teaser after the opening paragraph; articles that open with a widget or a table get it before the text
 const cut = p.content.indexOf('</p>') + 4, lead = /^\s*<p\b/.test(p.content) && cut > 4 && cut < 900 ? p.content.slice(0, cut) : '';
+// deal dates still ahead win; otherwise the cheapest dates we know for the destination
+const start = isDeal ? dealFrom(p) : undefined, goal = isDeal && !p.noRoute && !r.to ? dealTo(p) : undefined, abroad = !!start && start[0] !== 'PRG';
+const live = r.dep >= new Date().toISOString().slice(0, 10), fare = live || abroad ? null : cheapest(r.to || goal?.[0] || dest?.code || '');
 const crumbs: Crumb[] = [HOME_CRUMB, BLOG_CRUMB, ...(cat ? [[cat.name, catUrl(cat.slug)] as Crumb] : []), [p.title, `/${p.slug}/`]];
 ---
 <Base seo={postSeo(p)} nav="/blog/" crumbs={crumbs} sticky={!isDeal}>
@@ -41,9 +44,9 @@ const crumbs: Crumb[] = [HOME_CRUMB, BLOG_CRUMB, ...(cat ? [[cat.name, catUrl(ca
 			{isDeal ? <div class="zt4-prose zt4-post__content" set:html={p.content} />
 				: <div class="zt4-prose zt4-post__content"><Fragment set:html={lead} /><FareBox p={p} /><Fragment set:html={p.content.slice(lead.length)} /></div>}
 			<div class="zt4-post__cta" data-pagefind-ignore>
-				<h2>{r.to ? 'Ověřte si aktuální cenu' : 'Najděte letenku k příštímu výletu'}</h2>
-				<p>{r.to ? 'Akční ceny mizí rychle. Když už nejsou k mání, ukážeme nejbližší levnější termín.' : 'Porovnáme stovky spojení a najdeme nejvýhodnější cenu z Prahy i okolních letišť.'}</p>
-				<Search cta="post_end" compact toCode={r.to} toLabel={label} dep={r.dep} ret={r.ret} />
+				<h2>{r.to || goal ? 'Ověřte si aktuální cenu' : 'Najděte letenku k příštímu výletu'}</h2>
+				<p>{r.to || goal ? 'Akční ceny mizí rychle. Když už nejsou k mání, ukážeme nejbližší levnější termín.' : 'Porovnáme stovky spojení a najdeme nejvýhodnější cenu z Prahy i okolních letišť.'}</p>
+				<Search cta="post_end" compact {...(fare ? { fare } : { toCode: r.to || goal?.[0] || '', toLabel: label || (goal ? `${goal[1]} (${goal[0]})` : ''), dep: live ? r.dep : '', ret: live ? r.ret : '' })} from={start} />
 			</div>
 		</article>
 		<aside class="zt4-post__aside">

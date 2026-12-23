@@ -2,18 +2,21 @@
 // Deals feed (WP shortcode [zaletet_levne_letenky]). Filters and the old ?zfi_page=N run in public/js/deals.js;
 // pages 2+ are static so crawlers still reach every deal (canonical = page 1, as on WordPress).
 import Base from '../layouts/Base.astro';
+import Board from './Board.astro';
 import Crumbs from './Crumbs.astro';
+import Search from './Search.astro';
 import css from '../styles/zfi.css?raw';
 import top from '../data/main/deals-top.html?raw';
 import note from '../data/main/deals-note.html?raw';
 import bottom from '../data/main/deals-bottom.html?raw';
-import { js, DEALS_PER, HOME_CRUMB, dealDest, deals, num, pageCount, pager, strip, type Crumb } from '../lib/site';
+import { board, js, DEALS_PER, HOME_CRUMB, dealDest, deals, num, pageCount, pager, strip, type Crumb } from '../lib/site';
 import { pageSeo, retitle } from '../lib/seo';
 const { n = 1 } = Astro.props as { n?: number };
 const base = '/levne-letenky-za-akcni-cenu/';
 const crumbs: Crumb[] = [HOME_CRUMB, ['Akční letenky', base]];
 const total = pageCount(deals.length, DEALS_PER);
 const rows = deals.slice((n - 1) * DEALS_PER, n * DEALS_PER);
+const fares = board(5);
 const url = (i: number) => (i === 1 ? base : `${base}strana/${i}/`);
 const live = pageSeo(base)!, places = [...new Set(rows.map((p) => dealDest(p)).filter((x) => x !== x.toUpperCase()))].slice(0, 4).join(', ');
 // pages 2+ are pages of their own: canonical to page 1 hid the older deals from Google
@@ -21,7 +24,7 @@ const paged = n === 1 ? live : { ...retitle(live, `Akční letenky z Prahy a oko
 if (n > 1) paged.og = paged.og.map(([k, v]) => [k, k === 'og:url' ? paged.canonical! : v]);
 const bg = (p: any) => p.img ? `background-image:linear-gradient(180deg,rgba(7,18,44,.12) 0%,rgba(7,18,44,.56) 100%),url(${(p.img.sizes.medium_large || [p.img.src])[0]});` : undefined;
 ---
-<Base seo={{ ...paged, ldx: [] /* the FAQ block is part of the page body */ }} nav={base} crumbs={crumbs} sticky={false} bodyClass="page-id-6010">
+<Base seo={{ ...paged, ldx: [] /* the FAQ block is part of the page body */ }} nav={base} crumbs={crumbs} bodyClass="page-id-6010">
 <style is:inline slot="head" set:html={css.replace(/\s+/g, ' ')}></style>
 <section class="zt4-hero zt4-hero--page">
 	<div class="zt4-wrap">
@@ -31,6 +34,7 @@ const bg = (p: any) => p.img ? `background-image:linear-gradient(180deg,rgba(7,1
 			<h1 class="zt4-h1">Levné letenky za akční cenu{n > 1 && ` – strana ${n}`}</h1>
 			<p class="zt4-lead">Čerstvé tipy na levné letenky, akční letenky z Prahy i výhodné odlety z okolních letišť. Nabídky hlídáme průběžně a u každé najdete cenu, trasu, termíny a rychlý důvod, proč může dávat smysl.</p>
 		</div>
+		<Search cta="deals_form" compact />
 	</div>
 </section>
 <section class="zt4-section zt4-section--tight">
@@ -43,7 +47,8 @@ const bg = (p: any) => p.img ? `background-image:linear-gradient(180deg,rgba(7,1
 				<button type="submit">Filtrovat</button>
 			</form>
 			<div class="zfi-card-grid">
-				{rows.map((p) => { const t = strip(p.title), o = p.deal?.origin || 'Praha'; return (
+				{rows.map((p, i) => { const t = strip(p.title), o = p.deal?.origin || 'Praha'; return (<>
+					{n === 1 && i === 3 && fares.length > 0 && <div class="zfi-card-grid__wide"><Board rows={fares} title="Nejlevnější letenky z Prahy" more={['Všechny destinace', '/levne-letenky-z-prahy/']} /></div>}
 					<article class="zfi-card">
 						<a class:list={['zfi-card-image', p.img && 'zfi-has-photo']} href={`/${p.slug}/`} aria-label={t} style={bg(p)}>
 							<span class="zfi-card-route"><span>{o}</span><strong>{dealDest(p)}</strong></span>
@@ -56,7 +61,7 @@ const bg = (p: any) => p.img ? `background-image:linear-gradient(180deg,rgba(7,1
 							<a class="zfi-card-link" href={`/${p.slug}/`}>Zobrazit detail</a>
 						</div>
 					</article>
-				); })}
+				</>); })}
 			</div>
 			{total > 1 && <nav class="zfi-pagination" aria-label="Stránkování akčních letenek"><ul class="page-numbers">
 				{n > 1 && <li><a class="prev page-numbers" href={url(n - 1)}>Předchozí</a></li>}

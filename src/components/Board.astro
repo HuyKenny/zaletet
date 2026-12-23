@@ -23,7 +23,7 @@ const fetched = Math.max(...rows.map((r) => r.fetched));
 				<span role="cell" class="zt4-mono">{dRange(r)}</span>
 				<span role="cell">{r.airline}</span>
 				<span role="cell">{stops(r)}</span>
-				<span role="cell"><span class="zt4-flap">{kc(r.price)}</span></span>
+				<span role="cell"><a class="zt4-flap" href={r.url} rel="nofollow sponsored noopener" data-zaletet-event="deal_click" data-cta-location="board_price" data-route={`PRG-${r.code}`}>{kc(r.price)}</a></span>
 				<span role="cell"><a class="zt4-btn zt4-btn--amber zt4-btn--sm" href={r.url} rel="nofollow sponsored noopener" data-zaletet-event="deal_click" data-route={`PRG-${r.code}`}>Hledat<span class="zt4-sr"> letenky {d.to}</span></a></span>
 			</div>
 		); })}

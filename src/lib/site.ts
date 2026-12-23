@@ -3,6 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import dest from '../data/destinations.json';
 import media from '../data/media.json';
 import pages from '../data/pages.json';
+import placeList from '../data/places.json';
 import names from '../data/names.json';
 import taxo from '../data/taxonomy.json';
 import images from '../data/images.json';
@@ -132,6 +133,18 @@ deals.forEach((p, i) => {
 	const d = to(p); if (!d) return;
 	for (const [m, k] of [[byRoute, `${from(p)}>${d}`], [byPlace, d]] as const) m.has(k) ? m.get(k)!.push(p) : m.set(k, [p]);
 });
+/** airport code + Czech name for a single place written in a facts box ("Denpasar Bali", "Vídeň"); lists of cities give nothing */
+function airport(s: string): [string, string] | undefined {
+	const plain = (x: string) => lower(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim(), L = placeList.places as string[][];
+	const iata = /\(([A-Z]{3})\)/.exec(s)?.[1], t = plain(s.replace(/\([^)]*\)/g, '')), head = t.split(',')[0];
+	if (!t || t.split(',').length > 2 || /[/;+]| a | nebo |navrat/.test(t)) return;
+	const words = head.split(/[^a-z0-9]+/).filter((w) => w.length > 2), key = (w: string) => L.find((x) => x[3].split(' ').includes(w));
+	// a region after the city ("Palermo Sicílie", "Sal Island") must not decide
+	const hit = L.find((x) => x[0] === iata) || L.find((x) => plain(x[1]) === head) || key(words[0] || '') || words.slice(1).filter((w) => !/^(island|sicili|kret|sard|kypr|korsik)/.test(w)).map(key).find(Boolean);
+	return hit && [hit[0], hit[1]];
+}
+export const dealFrom = (p: Post) => airport(fact(p, 'Odlet') || p.deal?.origin || '');
+export const dealTo = (p: Post) => airport(fact(p, 'Destinace') || p.deal?.destination || '');
 /** newest later deal on the same route */
 export const newerDeal = (p: Post) => { const n = byRoute.get(`${from(p)}>${to(p)}`)?.[0]; return n && n.date > p.date && n.slug !== p.slug ? n : undefined; };
 /** links under a deal: same destination, the two newest, then its neighbours in time – so every deal gets links, not only the latest four */

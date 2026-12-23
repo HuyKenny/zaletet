@@ -528,3 +528,16 @@ body.zt4{font-size:16px}
 .zt-toc a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line,#dfe5ec);border-radius:8px;font-size:15px;text-decoration:none}
 .zt-toc a:hover,.zt-toc a:focus-visible{border-color:currentColor}
 h3[id]{scroll-margin-top:90px}
+
+/* search form: quick dates + the fare the dates belong to */
+.zt4-quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.zt4-quick button{min-height:40px;padding:0 14px;border:1.5px solid var(--line-2);border-radius:10px;background:#fff;color:var(--ink);font:600 15px var(--fb);cursor:pointer}
+.zt4-quick button:hover{border-color:var(--blue)}
+.zt4-quick button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.zt4-quick button[hidden]{display:none}
+.zt4-search__fare{margin:10px 2px 0;font-size:15px;line-height:1.45;color:#3F4863}
+.zt4-suggest p{margin:0;padding:12px 16px 6px;font-size:14px;font-weight:600;color:var(--muted)}
+.zfi-card-grid__wide{grid-column:1/-1}
+.zt4-field input:focus-visible,.zt4-field select:focus-visible{outline:0}
+a.zt4-flap{display:inline-flex;align-items:center;text-decoration:none}
+@media (max-width:760px){a.zt4-flap{min-height:44px}a.zt4-flap::after{content:'→';margin-left:8px}}

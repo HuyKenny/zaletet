@@ -1,6 +1,10 @@
 ---
-interface Props { cta: string; compact?: boolean; toCode?: string; toLabel?: string; dep?: string; ret?: string }
-const { cta, compact = false, toCode = '', toLabel = '', dep = '', ret = '' } = Astro.props;
+import { byCode, dRange, kc, type Row } from '../lib/site';
+// fare = cheapest return fare we know for the destination: fills "Kam" and both dates, so the results show the price we advertise
+interface Props { cta: string; compact?: boolean; toCode?: string; toLabel?: string; dep?: string; ret?: string; from?: [string, string]; fare?: Row | null }
+const { cta, compact = false, fare, from = ['PRG', 'Praha'] } = Astro.props;
+const fd = fare && byCode(fare.code), toCode = Astro.props.toCode || fare?.code || '', toLabel = Astro.props.toLabel || (fd ? `${fd.city} (${fd.code})` : '');
+const { dep = fare?.depart || '', ret = fare?.return || '' } = Astro.props;
 const u = 'f1';
 ---
 <form class:list={['zt4-search', compact && 'zt4-search--compact']} id="hledat" role="search" aria-label="Vyhledat letenky" data-cta={cta} autocomplete="off" novalidate>
@@ -13,8 +17,8 @@ const u = 'f1';
 	<div class="zt4-search__fields">
 		<div class="zt4-field zt4-field--place">
 			<label for={`${u}-from`}>Odkud</label>
-			<input id={`${u}-from`} type="text" value="Praha (PRG)" data-role="from" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls={`${u}-from-list`}>
-			<input type="hidden" value="PRG" data-role="from-code">
+			<input id={`${u}-from`} type="text" value={`${from[1]} (${from[0]})`} data-role="from" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls={`${u}-from-list`}>
+			<input type="hidden" value={from[0]} data-role="from-code">
 			<div class="zt4-suggest" id={`${u}-from-list`} role="listbox" data-role="from-suggest"></div>
 		</div>
 		<button class="zt4-swap" type="button" data-role="swap" aria-label="Prohodit odkud a kam"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h13l-4-4M17 17H4l4 4"/></svg></button>
@@ -43,6 +47,12 @@ const u = 'f1';
 		</div>
 		<button class="zt4-btn zt4-btn--amber zt4-search__go" type="submit">Hledat letenky <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 	</div>
+	<div class="zt4-quick" role="group" aria-label="Rychlá volba termínu">
+		<button type="button" data-quick="cheap" hidden={!fare} aria-pressed={fare ? 'true' : 'false'}>Nejlevnější termín</button>
+		<button type="button" data-quick="weekend" aria-pressed="false">Víkend</button>
+		<button type="button" data-quick="week" aria-pressed="false">Týden</button>
+	</div>
+	<p class="zt4-search__fare" data-role="fare" hidden={!fare}>{fare && <>Vyplněný je nejlevnější termín, který jsme našli: <b>{dRange(fare)}, zpáteční od {kc(fare.price)}</b>. Cena se může změnit.</>}</p>
 	<p class="zt4-search__status" role="status" data-role="status" hidden></p>
 	{!compact && <ul class="zt4-trust">
 		<li>Vyhledávání zdarma, bez příplatků</li>

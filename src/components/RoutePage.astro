@@ -46,7 +46,7 @@ const S = '(max-width: 720px) 100vw, 470px';
 				{cheap && <span class="zt4-sticker zt4-rhero__st" style="--tint: #FFB547">zpáteční od<b>{num(cheap.price)}</b>Kč</span>}
 			</div>
 		</div>
-		<Search cta={`route_${code.toLowerCase()}`} compact toCode={code} toLabel={`${d.city} (${code})`} />
+		<Search cta={`route_${code.toLowerCase()}`} compact toCode={code} toLabel={`${d.city} (${code})`} fare={cheap} />
 	</div>
 </section>
 

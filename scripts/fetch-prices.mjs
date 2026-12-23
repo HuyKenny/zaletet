@@ -25,15 +25,24 @@ function row(r, code, sub) {
 	return { code, price: +r.price || 0, airline: names.airlines[(r.airline || '').toUpperCase()] || 'dle nabídky', transfers: r.transfers ?? null, return_transfers: r.return_transfers ?? null, depart: dep, return: ret,
 		url: `${base}${rel}${rel.includes('?') ? '&' : '?'}marker=207835.${sub}`, fetched: Math.floor(Date.now() / 1000) };
 }
+// a usable trip: at least two nights away and leaving within seven months (the cheapest raw fare is often a same-day return or a date next autumn)
+const horizon = new Date(Date.now() + 213 * 864e5).toISOString().slice(0, 10);
+const nights = (r) => (Date.parse((r.return_at || '').slice(0, 10)) - Date.parse((r.departure_at || '').slice(0, 10))) / 864e5;
+const usable = (l) => l && l.filter((r) => nights(r) >= 2 && nights(r) <= 30 && r.departure_at.slice(0, 10) <= horizon).sort((a, b) => a.price - b.price);
+/** cheapest first, one offer per pair of dates */
+const pick = (l, n) => { const s = new Set(); return l.filter((r) => { const k = r.departure_at.slice(0, 10) + (r.return_at || '').slice(0, 10); return s.has(k) ? false : s.add(k); }).slice(0, n); };
 const now = new Date(), out = { cheapest: {}, months: {}, offers: {} };
 const yms = Array.from({ length: 7 }, (_, i) => new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + i, 1)).toISOString().slice(0, 7));
-for (const c of codes) {
+const one = async (c) => {
 	const sub = 'v4_' + c.toLowerCase();
-	const [a, o, ...m] = await Promise.all([api(c, '', 3), api(c, '', 6), ...yms.map((y) => api(c, y, 1))]);
-	out.cheapest[c] = a ? (a[0] ? row(a[0], c, sub) : null) : old.cheapest[c] ?? null;
+	const [o0, ...m0] = await Promise.all([api(c, '', 100), ...yms.map((y) => api(c, y, 30))]), m = m0.map(usable);
+	// the all-dates call may be full of dates we skip, so the monthly calls count as well
+	const o = o0 || m.some(Boolean) ? pick(usable([...(o0 || []), ...m.flatMap((x) => x || [])]), 6) : null;
+	out.cheapest[c] = o ? (o[0] ? row(o[0], c, sub) : null) : old.cheapest[c] ?? null;
 	out.offers[c] = o ? o.map((r) => row(r, c, sub)) : old.offers[c] ?? [];
 	out.months[c] = Object.fromEntries(yms.map((y, i) => [y, m[i] ? (m[i][0] ? row(m[i][0], c, 'v4_month') : null) : old.months[c]?.[y] ?? null]));
-}
+};
+for (let i = 0; i < codes.length; i += 3) await Promise.all(codes.slice(i, i + 3).map(one));
 writeFileSync(F, JSON.stringify(out));
 console.log(`prices: ${ok} ok, ${fail} failed, ${Object.values(out.cheapest).filter(Boolean).length}/${codes.length} destinations`);
 if (fail > ok) console.log('::warning::Travelpayouts API většinou selhalo, část cen je z minula');
