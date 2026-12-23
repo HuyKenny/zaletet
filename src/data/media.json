@@ -112,5 +112,89 @@
   "url": "https://zaletet.cz/wp-content/uploads/2026/09/zaletet-v4-tokio.jpg",
   "alt": "Křižovatka Shibuya v Tokiu",
   "credit": "Foto: Szymon Shields / Pexels"
+ },
+ "dps": {
+  "id": 910001,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-bali.jpg",
+  "alt": "Rýžové terasy mezi palmami na Bali",
+  "credit": "Foto: Tom Fisk / Pexels"
+ },
+ "hkt": {
+  "id": 910002,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-phuket.jpg",
+  "alt": "Tradiční dřevěné lodě na pláži na Phuketu",
+  "credit": "Foto: Yurix Sardinelly / Pexels"
+ },
+ "han": {
+  "id": 910003,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hanoj.jpg",
+  "alt": "Rohový dům a obchody ve staré čtvrti v Hanoji",
+  "credit": "Foto: Ama Journey / Pexels"
+ },
+ "alc": {
+  "id": 910004,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-alicante.jpg",
+  "alt": "Pláž Postiguet a hrad Santa Bárbara v Alicante",
+  "credit": "Foto: Emilio Sánchez  Hernández / Pexels"
+ },
+ "hrg": {
+  "id": 910005,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hurghada.jpg",
+  "alt": "Pláž se slunečníky u Rudého moře v Hurghadě",
+  "credit": "Foto: Vika Glitter / Pexels"
+ },
+ "her": {
+  "id": 910006,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-kreta.jpg",
+  "alt": "Laguna Balos s tyrkysovou vodou na Krétě",
+  "credit": "Foto: Francesco Ungaro / Pexels"
+ },
+ "ist": {
+  "id": 910007,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-istanbul.jpg",
+  "alt": "Panorama Istanbulu s mešitou Sulejmana",
+  "credit": "Foto: Yasin Vatansever / Pexels"
+ },
+ "vlc": {
+  "id": 910008,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-valencie.jpg",
+  "alt": "Město umění a věd ve Valencii",
+  "credit": "Foto: Diego F. Parra / Pexels"
+ },
+ "nap": {
+  "id": 910009,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-neapol.jpg",
+  "alt": "Neapolský přístav a sopka Vesuv z výšky",
+  "credit": "Foto: Kelly / Pexels"
+ },
+ "rak": {
+  "id": 910010,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-marrakes.jpg",
+  "alt": "Tržiště s koberci a lampami v medině v Marrákeši",
+  "credit": "Foto: Uiliam Nörnberg / Pexels"
+ },
+ "ath": {
+  "id": 910011,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-ateny.jpg",
+  "alt": "Parthenon na aténské Akropoli",
+  "credit": "Foto: José Barbosa / Pexels"
+ },
+ "ayt": {
+  "id": 910012,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-antalya.jpg",
+  "alt": "Starý přístav a útesy v Antalyi",
+  "credit": "Foto: Oğuzhan Çoban / Pexels"
+ },
+ "pmo": {
+  "id": 910013,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-palermo.jpg",
+  "alt": "Katedrála v Palermu s palmami",
+  "credit": "Foto: Inmaculada Peña / Pexels"
+ },
+ "lca": {
+  "id": 910014,
+  "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-larnaka.jpg",
+  "alt": "Pláž a promenáda s palmami v Larnace",
+  "credit": "Foto: Valeria Drozdova / Pexels"
  }
 }

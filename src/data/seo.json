@@ -8390,5 +8390,2133 @@
     }
    ]
   }
+ },
+ "/letenky-praha-bali/": {
+  "title": "Letenky na Bali z Prahy | Zaletět",
+  "desc": "Levné letenky na Bali z Prahy: nejnižší zpáteční ceny podle měsíců, přestupy, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-bali/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky na Bali z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky na Bali z Prahy: nejnižší zpáteční ceny podle měsíců, přestupy, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-bali/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-bali.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-bali.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "900"
+   ],
+   [
+    "og:image:alt",
+    "Rýžové terasy mezi palmami na Bali"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky na Bali z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky na Bali z Prahy: nejnižší zpáteční ceny podle měsíců, přestupy, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-bali.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-bali.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-bali.jpg",
+     "width": "1200",
+     "height": "900",
+     "caption": "Rýžové terasy mezi palmami na Bali",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-bali/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-bali/",
+     "name": "Letenky na Bali z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-bali.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-phuket/": {
+  "title": "Letenky na Phuket z Prahy | Zaletět",
+  "desc": "Levné letenky na Phuket z Prahy: nejnižší zpáteční ceny podle měsíců, přestupy, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-phuket/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky na Phuket z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky na Phuket z Prahy: nejnižší zpáteční ceny podle měsíců, přestupy, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-phuket/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-phuket.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-phuket.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "800"
+   ],
+   [
+    "og:image:alt",
+    "Tradiční dřevěné lodě na pláži na Phuketu"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky na Phuket z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky na Phuket z Prahy: nejnižší zpáteční ceny podle měsíců, přestupy, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-phuket.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-phuket.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-phuket.jpg",
+     "width": "1200",
+     "height": "800",
+     "caption": "Tradiční dřevěné lodě na pláži na Phuketu",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-phuket/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-phuket/",
+     "name": "Letenky na Phuket z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-phuket.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-hanoj/": {
+  "title": "Letenky do Hanoje z Prahy | Zaletět",
+  "desc": "Levné letenky do Hanoje z Prahy: nejnižší zpáteční ceny podle měsíců, přestupy, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-hanoj/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Hanoje z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Hanoje z Prahy: nejnižší zpáteční ceny podle měsíců, přestupy, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-hanoj/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hanoj.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hanoj.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "801"
+   ],
+   [
+    "og:image:alt",
+    "Rohový dům a obchody ve staré čtvrti v Hanoji"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Hanoje z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Hanoje z Prahy: nejnižší zpáteční ceny podle měsíců, přestupy, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hanoj.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hanoj.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hanoj.jpg",
+     "width": "1200",
+     "height": "801",
+     "caption": "Rohový dům a obchody ve staré čtvrti v Hanoji",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-hanoj/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-hanoj/",
+     "name": "Letenky do Hanoje z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hanoj.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-alicante/": {
+  "title": "Letenky do Alicante z Prahy | Zaletět",
+  "desc": "Levné letenky do Alicante z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-alicante/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Alicante z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Alicante z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-alicante/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-alicante.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-alicante.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "800"
+   ],
+   [
+    "og:image:alt",
+    "Pláž Postiguet a hrad Santa Bárbara v Alicante"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Alicante z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Alicante z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-alicante.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-alicante.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-alicante.jpg",
+     "width": "1200",
+     "height": "800",
+     "caption": "Pláž Postiguet a hrad Santa Bárbara v Alicante",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-alicante/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-alicante/",
+     "name": "Letenky do Alicante z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-alicante.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-hurghada/": {
+  "title": "Letenky do Hurghady z Prahy | Zaletět",
+  "desc": "Levné letenky do Hurghady z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-hurghada/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Hurghady z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Hurghady z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-hurghada/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hurghada.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hurghada.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "798"
+   ],
+   [
+    "og:image:alt",
+    "Pláž se slunečníky u Rudého moře v Hurghadě"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Hurghady z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Hurghady z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hurghada.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hurghada.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hurghada.jpg",
+     "width": "1200",
+     "height": "798",
+     "caption": "Pláž se slunečníky u Rudého moře v Hurghadě",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-hurghada/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-hurghada/",
+     "name": "Letenky do Hurghady z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-hurghada.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-kreta/": {
+  "title": "Letenky na Krétu z Prahy | Zaletět",
+  "desc": "Levné letenky na Krétu z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-kreta/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky na Krétu z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky na Krétu z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-kreta/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-kreta.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-kreta.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "800"
+   ],
+   [
+    "og:image:alt",
+    "Laguna Balos s tyrkysovou vodou na Krétě"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky na Krétu z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky na Krétu z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-kreta.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-kreta.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-kreta.jpg",
+     "width": "1200",
+     "height": "800",
+     "caption": "Laguna Balos s tyrkysovou vodou na Krétě",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-kreta/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-kreta/",
+     "name": "Letenky na Krétu z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-kreta.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-istanbul/": {
+  "title": "Letenky do Istanbulu z Prahy | Zaletět",
+  "desc": "Levné letenky do Istanbulu z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-istanbul/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Istanbulu z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Istanbulu z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-istanbul/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-istanbul.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-istanbul.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "800"
+   ],
+   [
+    "og:image:alt",
+    "Panorama Istanbulu s mešitou Sulejmana"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Istanbulu z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Istanbulu z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-istanbul.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-istanbul.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-istanbul.jpg",
+     "width": "1200",
+     "height": "800",
+     "caption": "Panorama Istanbulu s mešitou Sulejmana",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-istanbul/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-istanbul/",
+     "name": "Letenky do Istanbulu z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-istanbul.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-valencie/": {
+  "title": "Letenky do Valencie z Prahy | Zaletět",
+  "desc": "Levné letenky do Valencie z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-valencie/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Valencie z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Valencie z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-valencie/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-valencie.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-valencie.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "801"
+   ],
+   [
+    "og:image:alt",
+    "Město umění a věd ve Valencii"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Valencie z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Valencie z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-valencie.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-valencie.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-valencie.jpg",
+     "width": "1200",
+     "height": "801",
+     "caption": "Město umění a věd ve Valencii",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-valencie/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-valencie/",
+     "name": "Letenky do Valencie z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-valencie.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-neapol/": {
+  "title": "Letenky do Neapole z Prahy | Zaletět",
+  "desc": "Levné letenky do Neapole z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-neapol/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Neapole z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Neapole z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-neapol/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-neapol.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-neapol.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "899"
+   ],
+   [
+    "og:image:alt",
+    "Neapolský přístav a sopka Vesuv z výšky"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Neapole z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Neapole z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-neapol.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-neapol.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-neapol.jpg",
+     "width": "1200",
+     "height": "899",
+     "caption": "Neapolský přístav a sopka Vesuv z výšky",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-neapol/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-neapol/",
+     "name": "Letenky do Neapole z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-neapol.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-marrakes/": {
+  "title": "Letenky do Marrákeše z Prahy | Zaletět",
+  "desc": "Levné letenky do Marrákeše z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-marrakes/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Marrákeše z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Marrákeše z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-marrakes/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-marrakes.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-marrakes.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "762"
+   ],
+   [
+    "og:image:alt",
+    "Tržiště s koberci a lampami v medině v Marrákeši"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Marrákeše z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Marrákeše z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-marrakes.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-marrakes.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-marrakes.jpg",
+     "width": "1200",
+     "height": "762",
+     "caption": "Tržiště s koberci a lampami v medině v Marrákeši",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-marrakes/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-marrakes/",
+     "name": "Letenky do Marrákeše z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-marrakes.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-ateny/": {
+  "title": "Letenky do Atén z Prahy | Zaletět",
+  "desc": "Levné letenky do Atén z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-ateny/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Atén z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Atén z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-ateny/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-ateny.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-ateny.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "791"
+   ],
+   [
+    "og:image:alt",
+    "Parthenon na aténské Akropoli"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Atén z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Atén z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-ateny.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-ateny.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-ateny.jpg",
+     "width": "1200",
+     "height": "791",
+     "caption": "Parthenon na aténské Akropoli",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-ateny/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-ateny/",
+     "name": "Letenky do Atén z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-ateny.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-antalya/": {
+  "title": "Letenky do Antalye z Prahy | Zaletět",
+  "desc": "Levné letenky do Antalye z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-antalya/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Antalye z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Antalye z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-antalya/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-antalya.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-antalya.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "801"
+   ],
+   [
+    "og:image:alt",
+    "Starý přístav a útesy v Antalyi"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Antalye z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Antalye z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-antalya.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-antalya.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-antalya.jpg",
+     "width": "1200",
+     "height": "801",
+     "caption": "Starý přístav a útesy v Antalyi",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-antalya/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-antalya/",
+     "name": "Letenky do Antalye z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-antalya.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-palermo/": {
+  "title": "Letenky do Palerma z Prahy | Zaletět",
+  "desc": "Levné letenky do Palerma z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-palermo/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Palerma z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Palerma z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-palermo/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-palermo.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-palermo.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "799"
+   ],
+   [
+    "og:image:alt",
+    "Katedrála v Palermu s palmami"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Palerma z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Palerma z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-palermo.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-palermo.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-palermo.jpg",
+     "width": "1200",
+     "height": "799",
+     "caption": "Katedrála v Palermu s palmami",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-palermo/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-palermo/",
+     "name": "Letenky do Palerma z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-palermo.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
+ },
+ "/letenky-praha-larnaka/": {
+  "title": "Letenky do Larnaky z Prahy | Zaletět",
+  "desc": "Levné letenky do Larnaky z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště.",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "canonical": "https://zaletet.cz/letenky-praha-larnaka/",
+  "og": [
+   [
+    "og:locale",
+    "cs_CZ"
+   ],
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:title",
+    "Letenky do Larnaky z Prahy | Zaletět"
+   ],
+   [
+    "og:description",
+    "Levné letenky do Larnaky z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "og:url",
+    "https://zaletet.cz/letenky-praha-larnaka/"
+   ],
+   [
+    "og:site_name",
+    "Zaletět"
+   ],
+   [
+    "og:updated_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "og:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-larnaka.jpg"
+   ],
+   [
+    "og:image:secure_url",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-larnaka.jpg"
+   ],
+   [
+    "og:image:width",
+    "1200"
+   ],
+   [
+    "og:image:height",
+    "803"
+   ],
+   [
+    "og:image:alt",
+    "Pláž a promenáda s palmami v Larnace"
+   ],
+   [
+    "og:image:type",
+    "image/jpeg"
+   ],
+   [
+    "article:published_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-12-23T19:58:39+01:00"
+   ],
+   [
+    "twitter:card",
+    "summary_large_image"
+   ],
+   [
+    "twitter:title",
+    "Letenky do Larnaky z Prahy | Zaletět"
+   ],
+   [
+    "twitter:description",
+    "Levné letenky do Larnaky z Prahy: nejnižší zpáteční ceny podle měsíců, přímé lety, délka letu, počasí a doprava z letiště."
+   ],
+   [
+    "twitter:image",
+    "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-larnaka.jpg"
+   ]
+  ],
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Person",
+      "Organization"
+     ],
+     "@id": "https://zaletet.cz/#person",
+     "name": "Ha Duy Huy",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "@id": "https://zaletet.cz/#logo",
+      "url": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "contentUrl": "https://zaletet.cz/wp-content/uploads/2024/08/logo-1-e1723803799267.png",
+      "caption": "Zaletět",
+      "inLanguage": "cs",
+      "width": "500",
+      "height": "236"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://zaletet.cz/#website",
+     "url": "https://zaletet.cz",
+     "name": "Zaletět",
+     "alternateName": "Zaletět",
+     "publisher": {
+      "@id": "https://zaletet.cz/#person"
+     },
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-larnaka.jpg",
+     "url": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-larnaka.jpg",
+     "width": "1200",
+     "height": "803",
+     "caption": "Pláž a promenáda s palmami v Larnace",
+     "inLanguage": "cs"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://zaletet.cz/letenky-praha-larnaka/#webpage",
+     "url": "https://zaletet.cz/letenky-praha-larnaka/",
+     "name": "Letenky do Larnaky z Prahy | Zaletět",
+     "datePublished": "2026-12-23T19:58:39+01:00",
+     "dateModified": "2026-12-23T19:58:39+01:00",
+     "isPartOf": {
+      "@id": "https://zaletet.cz/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://zaletet.cz/wp-content/uploads/2026/12/letenky-praha-larnaka.jpg"
+     },
+     "inLanguage": "cs"
+    }
+   ]
+  }
  }
 }

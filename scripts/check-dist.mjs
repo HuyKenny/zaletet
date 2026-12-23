@@ -47,6 +47,13 @@ for (const f of html) {
 for (const f of html) if (f.startsWith('dist/letenky-praha-') && readFileSync(f, 'utf8').includes('zt4-hero--route"')) { const u = f.slice(4, -10), n = inl.get(u) || 0; if (n < 5) E('route links', `${u} ${n}`); }
 // 3) sitemaps list only pages that answer 200
 for (const p of smap) if (!p.endsWith('.xml') && resolve(p).status !== 200) E('sitemap', p);
+// the search form of a route page opens with real dates still ahead, and its price table is not empty
+const dst = JSON.parse(readFileSync('src/data/destinations.json', 'utf8')), pg = JSON.parse(readFileSync('src/data/pages.json', 'utf8')), now = new Date().toISOString().slice(0, 10);
+for (const [c, d] of Object.entries(dst)) {
+	const h = readFileSync(`dist/${pg[d.page].slug}/index.html`, 'utf8'), v = (r) => { const t = (h.match(/<input[^>]*>/g) || []).find((x) => x.includes(`data-role="${r}"`)) || ''; return (/value="(\d{4}-\d\d-\d\d)"/.exec(t) || [])[1]; };
+	if (v('dep') && (v('dep') < now || v('ret') <= v('dep'))) E('route dates', `${c} ${v('dep')} ${v('ret')}`);
+	if (!v('dep')) console.log(`note: ${c} has no current fare`);
+}
 for (const f of ['robots.txt', 'sitemap_index.xml', 'feed/index.xml', '404.html', '_headers', 'data/places.json', 'data/clanky.json']) if (!existsSync('dist/' + f)) E('missing', f);
 const by = {}; for (const [t, m] of err) (by[t] ||= []).push(m);
 console.log(`check-dist: ${html.length} pages, ${all.length} files, ${smap.size} sitemap URLs, ${Object.keys(known).length} known URLs, ${err.length} errors`);

@@ -18,7 +18,7 @@ const filters = [['vse', 'Všechny'], ['mesto', 'Víkend ve městě'], ['more', 
 		<Crumbs items={crumbs} />
 		<div class="zt4-hero__copy zt4-hero__copy--wide">
 			<p class="zt4-eyebrow zt4-eyebrow--amber">Letiště Praha (PRG)</p>
-			<h1 class="zt4-h1">Levné letenky z Prahy</h1>
+			<h1 class="zt4-h1">Letenky z Prahy</h1>
 			<p class="zt4-lead">Přehled zpátečních letenek z Prahy do oblíbených destinací. Živé ceny, praktické tipy a průvodce ke každé trase na jednom místě.</p>
 		</div>
 		<Search cta="hub_form" compact />
@@ -28,7 +28,7 @@ const filters = [['vse', 'Všechny'], ['mesto', 'Víkend ve městě'], ['more', 
 	<div class="zt4-wrap">
 		<div class="zt4-head"><div>
 			<p class="zt4-eyebrow">Destinace z Prahy</p>
-			<h2 class="zt4-h2">Levné letenky z Prahy podle destinace</h2>
+			<h2 class="zt4-h2">Letenky z Prahy podle destinace</h2>
 		</div></div>
 		<div class="zt4-filter" role="group" aria-label="Filtrovat destinace">
 			{filters.map((f, i) => <button type="button" data-filter={f[0]} aria-pressed={i === 0 ? 'true' : 'false'}>{f[1]}</button>)}
@@ -38,5 +38,5 @@ const filters = [['vse', 'Všechny'], ['mesto', 'Víkend ve městě'], ['more', 
 	</div>
 </section>
 {rows.length > 0 && <section class="zt4-section"><div class="zt4-wrap"><Board rows={rows} title="Nejlevnější zpáteční letenky z Prahy" more={['Akční a chybové letenky', '/levne-letenky-za-akcni-cenu/']} /></div></section>}
-<Fragment set:html={text} />
+<Fragment set:html={text.replace('%N%', String(dests.length))} />
 </Base>

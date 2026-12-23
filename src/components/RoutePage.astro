@@ -16,7 +16,8 @@ const max = Math.max(0, ...prices), min = prices.length ? Math.min(...prices) : 
 const best = ms.filter((m) => m.row && m.row.price <= min * 1.06).map((m) => lower(m.label)).slice(0, 2);
 const when = data.sections[0];
 const related = routePosts(d);
-const seo = pageSeo(d.url)!, title = cheap ? `Letenky ${d.to} z Prahy od ${kc(cheap.price)} | Zaletět` : seo.title;
+const seo = pageSeo(d.url)!, t0 = `Levné letenky ${d.to} z Prahy${cheap ? ` od ${kc(cheap.price)}` : ''}`, title = t0.length <= 50 ? `${t0} | Zaletět` : t0;
+const climate = (data as any).climate as number[] | undefined, MN = ['leden', 'únor', 'březen', 'duben', 'květen', 'červen', 'červenec', 'srpen', 'září', 'říjen', 'listopad', 'prosinec'];
 // airlines and stops as they are in tonight's offers, nothing guessed
 const lines = (l: typeof off) => [...new Set(l.map((o) => o.airline))].filter((a) => a && a !== 'dle nabídky').slice(0, 4).join(', ');
 const direct = lines(off.filter((o) => o.transfers === 0)), withStop = lines(off.filter((o) => (o.transfers || 0) > 0));
@@ -40,7 +41,7 @@ const S = '(max-width: 720px) 100vw, 470px';
 				<span class="zt4-tag zt4-rhero__tag">PRG → {code}</span>
 				<span class="zt4-rhero__facts">
 					<span><small>Délka letu</small><b>{d.flight}</b></span>
-					<span><small>Přímé lety</small><b>{d.direct ? 'ano' : 'přestup'}</b></span>
+					<span><small>{d.direct ? 'Přímé lety' : 'Přestup'}</small><b>ano</b></span>
 					<span><small>Pobyt</small><b>{d.stay}</b></span>
 				</span>
 				{cheap && <span class="zt4-sticker zt4-rhero__st" style="--tint: #FFB547">zpáteční od<b>{num(cheap.price)}</b>Kč</span>}
@@ -103,6 +104,10 @@ const S = '(max-width: 720px) 100vw, 470px';
 				{s.p.map((p: string) => <p set:html={p} />)}
 				{s.boxes.length > 0 && <div class="zt4-boxes">{s.boxes.map((b: any) => <div class="zt4-box"><h3>{b.h}</h3>{b.p.map((p: string) => <p set:html={p} />)}</div>)}</div>}
 			</>)}
+			{climate && <><h2>Teploty {d.in} podle měsíců</h2>
+				<p>Průměrná nejvyšší denní teplota za roky 2016 až 2025.</p>
+				<table class="zt4-temp"><tbody>{[0, 6].map((o) => <><tr>{MN.slice(o, o + 6).map((m) => <th scope="col">{m}</th>)}</tr><tr>{climate.slice(o, o + 6).map((t) => <td>{t} °C</td>)}</tr></>)}</tbody></table>
+				<p class="zt4-src">Zdroj: Open-Meteo, reanalýza ERA5.</p></>}
 			<h2>Jak dlouho trvá let z Prahy {d.to}</h2>
 			<p>{d.direct ? <>Přímý let z Prahy {d.to} trvá <strong>{d.flight}</strong>. S přestupem počítejte podle délky čekání o několik hodin víc.</> : <>Cesta z Prahy {d.to} trvá celkem <strong>{d.flight}</strong>. Přesný čas záleží hlavně na délce přestupu.</>} Přilétá se na letiště {d.airport}.</p>
 			{(direct || withStop) && <p>{direct && <>V aktuálních nabídkách létá přímo {direct}. </>}{withStop && <>S přestupem teď nabízí let {withStop}.</>}</p>}
@@ -138,6 +143,7 @@ const S = '(max-width: 720px) 100vw, 470px';
 		<h2 class="zt4-h2">Další letenky z Prahy</h2>
 		<div class="zt4-grid4">{[...rel].slice(0, 4).map((c) => <DestCard code={c} />)}</div>
 		<p class="zt4-center"><a class="zt4-more" href="/levne-letenky-z-prahy/">Všechny letenky z Prahy →</a></p>
+		<p class="zt4-center">Letíte jinam? Vyhledejte <a href="/">levné letenky</a> do kterékoli destinace.</p>
 	</div>
 </section>
 </Base>

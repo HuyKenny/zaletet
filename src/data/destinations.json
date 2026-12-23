@@ -280,5 +280,255 @@
         ],
         "region": "Svět",
         "blurb": "Japonsko na vlastní pěst"
+    },
+    "DPS": {
+        "page": 900001,
+        "city": "Bali",
+        "to": "na Bali",
+        "country": "Indonésie",
+        "airport": "Bali Denpasar (DPS)",
+        "flight": "od 15 h",
+        "direct": false,
+        "stay": "14–21 dní",
+        "media": "dps",
+        "moods": [
+            "far",
+            "sea"
+        ],
+        "region": "Svět",
+        "blurb": "Rýžová pole a surf",
+        "in": "na Bali"
+    },
+    "HKT": {
+        "page": 900002,
+        "city": "Phuket",
+        "to": "na Phuket",
+        "country": "Thajsko",
+        "airport": "Phuket (HKT)",
+        "flight": "od 12 h",
+        "direct": false,
+        "stay": "10–16 dní",
+        "media": "hkt",
+        "moods": [
+            "far",
+            "sea",
+            "winter"
+        ],
+        "region": "Svět",
+        "blurb": "Pláže Andamanského moře",
+        "in": "na Phuketu"
+    },
+    "HAN": {
+        "page": 900003,
+        "city": "Hanoj",
+        "to": "do Hanoje",
+        "country": "Vietnam",
+        "airport": "Hanoj Noi Bai (HAN)",
+        "flight": "od 12 h",
+        "direct": false,
+        "stay": "14–21 dní",
+        "media": "han",
+        "moods": [
+            "far",
+            "city"
+        ],
+        "region": "Svět",
+        "blurb": "Staré město a Ha Long",
+        "in": "v Hanoji"
+    },
+    "ALC": {
+        "page": 900004,
+        "city": "Alicante",
+        "to": "do Alicante",
+        "country": "Španělsko",
+        "airport": "Alicante (ALC)",
+        "flight": "cca 2 h 50 min",
+        "direct": true,
+        "stay": "4–10 dní",
+        "media": "alc",
+        "moods": [
+            "sea",
+            "city"
+        ],
+        "region": "Evropa",
+        "blurb": "Costa Blanca",
+        "in": "v Alicante"
+    },
+    "HRG": {
+        "page": 900005,
+        "city": "Hurghada",
+        "to": "do Hurghady",
+        "country": "Egypt",
+        "airport": "Hurghada (HRG)",
+        "flight": "cca 4 h 20 min",
+        "direct": true,
+        "stay": "7–14 dní",
+        "media": "hrg",
+        "moods": [
+            "sea",
+            "winter"
+        ],
+        "region": "Evropa",
+        "blurb": "Rudé moře celý rok",
+        "in": "v Hurghadě"
+    },
+    "HER": {
+        "page": 900006,
+        "city": "Kréta",
+        "to": "na Krétu",
+        "country": "Řecko",
+        "airport": "Heraklion (HER)",
+        "flight": "cca 2 h 50 min",
+        "direct": true,
+        "stay": "7–14 dní",
+        "media": "her",
+        "moods": [
+            "sea"
+        ],
+        "region": "Evropa",
+        "blurb": "Laguny a soutěsky",
+        "in": "na Krétě"
+    },
+    "IST": {
+        "page": 900007,
+        "city": "Istanbul",
+        "to": "do Istanbulu",
+        "country": "Turecko",
+        "airport": "Istanbul (IST a SAW)",
+        "flight": "cca 2 h 40 min",
+        "direct": true,
+        "stay": "3–5 dní",
+        "media": "ist",
+        "moods": [
+            "city"
+        ],
+        "region": "Evropa",
+        "blurb": "Bazary a Bospor",
+        "in": "v Istanbulu"
+    },
+    "VLC": {
+        "page": 900008,
+        "city": "Valencie",
+        "to": "do Valencie",
+        "country": "Španělsko",
+        "airport": "Valencie (VLC)",
+        "flight": "cca 2 h 35 min",
+        "direct": true,
+        "stay": "3–6 dní",
+        "media": "vlc",
+        "moods": [
+            "city",
+            "sea"
+        ],
+        "region": "Evropa",
+        "blurb": "Město, pláž a paella",
+        "in": "ve Valencii"
+    },
+    "NAP": {
+        "page": 900009,
+        "city": "Neapol",
+        "to": "do Neapole",
+        "country": "Itálie",
+        "airport": "Neapol (NAP)",
+        "flight": "cca 2 h",
+        "direct": true,
+        "stay": "3–6 dní",
+        "media": "nap",
+        "moods": [
+            "city",
+            "sea"
+        ],
+        "region": "Evropa",
+        "blurb": "Pizza, Vesuv a Pompeje",
+        "in": "v Neapoli"
+    },
+    "RAK": {
+        "page": 900010,
+        "city": "Marrákeš",
+        "to": "do Marrákeše",
+        "country": "Maroko",
+        "airport": "Marrákeš Menara (RAK)",
+        "flight": "cca 4 h",
+        "direct": true,
+        "stay": "4–7 dní",
+        "media": "rak",
+        "moods": [
+            "city",
+            "winter"
+        ],
+        "region": "Evropa",
+        "blurb": "Medina a hory",
+        "in": "v Marrákeši"
+    },
+    "ATH": {
+        "page": 900011,
+        "city": "Atény",
+        "to": "do Atén",
+        "country": "Řecko",
+        "airport": "Atény (ATH)",
+        "flight": "cca 2 h 30 min",
+        "direct": true,
+        "stay": "3–5 dní",
+        "media": "ath",
+        "moods": [
+            "city",
+            "sea"
+        ],
+        "region": "Evropa",
+        "blurb": "Akropole a ostrovy",
+        "in": "v Aténách"
+    },
+    "AYT": {
+        "page": 900012,
+        "city": "Antalya",
+        "to": "do Antalye",
+        "country": "Turecko",
+        "airport": "Antalya (AYT)",
+        "flight": "cca 2 h 55 min",
+        "direct": true,
+        "stay": "7–12 dní",
+        "media": "ayt",
+        "moods": [
+            "sea"
+        ],
+        "region": "Evropa",
+        "blurb": "Turecká riviéra",
+        "in": "v Antalyi"
+    },
+    "PMO": {
+        "page": 900013,
+        "city": "Palermo",
+        "to": "do Palerma",
+        "country": "Itálie",
+        "airport": "Palermo (PMO)",
+        "flight": "cca 2 h 20 min",
+        "direct": true,
+        "stay": "4–7 dní",
+        "media": "pmo",
+        "moods": [
+            "city",
+            "sea"
+        ],
+        "region": "Evropa",
+        "blurb": "Sicílie a trhy",
+        "in": "v Palermu"
+    },
+    "LCA": {
+        "page": 900014,
+        "city": "Larnaka",
+        "to": "do Larnaky",
+        "country": "Kypr",
+        "airport": "Larnaka (LCA)",
+        "flight": "cca 3 h 25 min",
+        "direct": true,
+        "stay": "5–10 dní",
+        "media": "lca",
+        "moods": [
+            "sea",
+            "winter"
+        ],
+        "region": "Evropa",
+        "blurb": "Kypr skoro celý rok",
+        "in": "v Larnace"
     }
 }

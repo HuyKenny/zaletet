@@ -117,11 +117,11 @@ export function postRoute(html: string) {
 	const a = /CDF:C([A-Z]{3}),CDT:C([A-Z]{3})/.exec(html), d = /DD:(\d{4})_(\d{2})_(\d{2})/.exec(html), r = /DR:(\d{4})_(\d{2})_(\d{2})/.exec(html);
 	return { from: a?.[1] || '', to: a?.[2] || '', dep: d ? `${d[1]}-${d[2]}-${d[3]}` : '', ret: r ? `${r[1]}-${r[2]}-${r[3]}` : '' };
 }
-export const catCodes: Record<string, string[]> = { spanelsko: ['BCN', 'AGP', 'TFS'], portugalsko: ['LIS', 'OPO', 'FNC'], italie: ['ROM', 'MIL'], nizozemsko: ['AMS'], malta: ['MLA'] };
-/** 16 route pages: which one a deal flies to (airport code in the partner link, else the destination name) */
+export const catCodes: Record<string, string[]> = { spanelsko: ['BCN', 'AGP', 'TFS', 'VLC', 'ALC'], recko: ['ATH', 'HER'], egypt: ['HRG'], portugalsko: ['LIS', 'OPO', 'FNC'], italie: ['ROM', 'MIL', 'NAP', 'PMO'], nizozemsko: ['AMS'], malta: ['MLA'] };
+/** route pages: which one a deal flies to (airport code in the partner link, else the destination name) */
 function dealRoute(p: Post) {
 	const n = `-${ascii(p.deal?.destination || '')}-`;
-	return byCode(postRoute(p.noRoute ? '' : p.content).to) || dests.find((d) => { const c = `-${ascii(d.city)}-`, t = `-${ascii(d.to.split(' ').slice(1).join(' '))}-`; return d.code === 'OPO' ? n === c || n === t : n.includes(c) || n.includes(t); });
+	return byCode(postRoute(p.noRoute ? '' : p.content).to) || dests.find((d) => { const c = `-${ascii(d.city)}-`, t = `-${ascii(d.to.split(' ').slice(1).join(' '))}-`; return d.code === 'OPO' ? n === c || n === t : n.includes(c) || n.includes(t); }) || byCode((!p.noRoute && dealTo(p)?.[0]) || '');
 }
 const fact = (p: Post, k: string) => new RegExp(`<dt>${k}</dt>\\s*<dd>([^<]+)`, 'u').exec(p.content)?.[1] || '';
 // the facts box is what the article says; the imported deal fields are only a fallback ("INDONÉSIE za super cenu")

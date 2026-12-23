@@ -8,10 +8,11 @@ import Search from '../components/Search.astro';
 import moods from '../data/main/home-moods.html?raw';
 import how from '../data/main/home-how.html?raw';
 import band from '../data/main/home-band.html?raw';
-import { board, byCode, cheapest, dests, kc, mediaImg, num, posts } from '../lib/site';
+import { board, byCode, cheapest, dRange, dStamp, dests, kc, mediaImg, months, num, posts, type Row } from '../lib/site';
 import { pageSeo } from '../lib/seo';
 const S = '(max-width: 760px) 170px, 280px';
-const rows = board(6);
+const rows = board(6), all = board(99);
+const byMonth = months(dests[0].code).map((m, i) => ({ label: m.label, best: dests.map((d) => months(d.code)[i].row).filter((r): r is Row => !!r).sort((a, b) => a.price - b.price).slice(0, 3) })).filter((m) => m.best.length === 3);
 const cards = [['ROM', 'zt4-pc--a', '#FF6B5A'], ['BCN', 'zt4-pc--b', '#FFB547'], ['LON', 'zt4-pc--c', '#FFFFFF']];
 ---
 <Base seo={pageSeo('/')!} nav="/" lcp={[mediaImg('bcn2'), S]}>
@@ -60,6 +61,22 @@ const cards = [['ROM', 'zt4-pc--a', '#FF6B5A'], ['BCN', 'zt4-pc--b', '#FFB547'],
 	</div>
 </section>
 
+{byMonth.length > 0 && <section class="zt4-section" id="podle-mesice">
+	<div class="zt4-wrap">
+		<div class="zt4-head"><div>
+			<h2 class="zt4-h2">Nejlevnější letenky podle měsíce</h2>
+			<p class="zt4-sub">Tři nejnižší zpáteční ceny z Prahy pro každý měsíc odletu. Zjištěno {dStamp(Math.max(...all.map((r) => r.fetched)))}, cena se může změnit.</p>
+		</div></div>
+		<div class="zt4-card zt4-bymonth">
+			{byMonth.map((m) => <div class="zt4-bymonth__row">
+				<h3>{m.label}</h3>
+				{m.best.map((r) => <a href={byCode(r.code)!.url} data-zaletet-event="destination_click" data-cta-location="home_month" data-route={`PRG-${r.code}`}><b>{byCode(r.code)!.city}</b><span class="zt4-mono">{kc(r.price)}</span><small>{dRange(r)}</small></a>)}
+			</div>)}
+		</div>
+		<h2 class="zt4-h2 zt4-h2--next">Levné letenky podle destinace</h2>
+		<ul class="zt4-allfares">{all.map((r) => <li><a href={byCode(r.code)!.url}>Letenky {byCode(r.code)!.to}</a><span class="zt4-mono">od {kc(r.price)}</span></li>)}</ul>
+	</div>
+</section>}
 <Fragment set:html={how} />
 <section class="zt4-section">
 	<div class="zt4-wrap">

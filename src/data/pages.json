@@ -2026,5 +2026,1181 @@
     "text": "zimní teplo"
    }
   ]
+ },
+ "900001": {
+  "type": "route",
+  "code": "DPS",
+  "slug": "letenky-praha-bali",
+  "h1": "Letenky na Bali z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Chrámy, rýžová pole a vlny Indického oceánu. Podívejte se, kdy je let na Bali nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Chrámy, rýžová pole a vlny Indického oceánu.",
+  "sections": [
+   {
+    "h": "Kdy letět na Bali",
+    "p": [
+     "Suché období na Bali trvá zhruba od dubna do října, deště přicházejí nejčastěji od listopadu do března. Teplota se během roku skoro nemění, takže o termínu rozhoduje hlavně déšť a cena letenky.",
+     "Nejvíc lidí letí v červenci, v srpnu a na přelomu roku. Příznivý kompromis bývá květen, červen a září: je sucho a na ostrově je volněji. Dálkovou letenku začněte sledovat aspoň tři až čtyři měsíce předem."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Lety a přestupy z Prahy na Bali",
+    "p": [
+     "Přímý let z Prahy na Bali jsme v přehledech linek nenašli, počítejte s jedním nebo dvěma přestupy. Obvyklé jsou spoje přes Abú Dhabí, Dauhá, Dubaj nebo Istanbul.",
+     "Nejkratší cesta s jedním přestupem v našich datech trvá 15 hodin. Levnější nabídky mívají delší čekání, proto si před platbou zkontrolujte celkový čas i to, jestli jsou oba lety na jedné rezervaci."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště k hotelu",
+    "p": [
+     "Letiště Ngurah Rai leží na jihu ostrova, asi 13 kilometrů od Denpasaru. Kuta, Jimbaran a Sanur jsou blízko, do Ubudu nebo na sever ostrova je to výrazně dál a cestu prodlužují zácpy. Vyplatí se mít první noc na jihu, když přilétáte večer."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Kolik trvá let z Prahy na Bali?",
+    "a": "S jedním přestupem nejméně kolem 15 hodin. U levnějších spojení s dlouhým čekáním to může být i přes 24 hodin."
+   },
+   {
+    "q": "Kdy je na Bali nejlepší počasí?",
+    "a": "Od dubna do října, kdy je sucho. Teploty se celý rok drží kolem 30 stupňů."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-bangkok/",
+    "title": "Bangkok",
+    "text": "Brána do Thajska"
+   },
+   {
+    "href": "/letenky-praha-phuket/",
+    "title": "Phuket",
+    "text": "Pláže Andamanského moře"
+   },
+   {
+    "href": "/letenky-praha-hanoj/",
+    "title": "Hanoj",
+    "text": "Staré město a Ha Long"
+   },
+   {
+    "href": "/letenky-praha-tokio/",
+    "title": "Tokio",
+    "text": "Japonsko na vlastní pěst"
+   }
+  ],
+  "climate": [
+   29,
+   29,
+   30,
+   30,
+   29,
+   28,
+   27,
+   28,
+   28,
+   29,
+   30,
+   30
+  ]
+ },
+ "900002": {
+  "type": "route",
+  "code": "HKT",
+  "slug": "letenky-praha-phuket",
+  "h1": "Letenky na Phuket z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Pláže, ostrovy a výchozí bod na Phi Phi. Podívejte se, kdy je let na Phuket nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Pláže, ostrovy a výchozí bod na Phi Phi.",
+  "sections": [
+   {
+    "h": "Kdy letět na Phuket",
+    "p": [
+     "Na Phuketu je nejlepší počasí od listopadu do dubna, kdy je moře klidné a prší málo. Od května do října přináší monzun přeháňky a na západních plážích i vlny, zato bývají levnější hotely.",
+     "Letenky jsou nejdražší o Vánocích a v lednu. Když můžete, zkuste konec dubna, listopad nebo začátek prosince."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Lety a přestupy z Prahy na Phuket",
+    "p": [
+     "Pravidelná přímá linka z Prahy na Phuket nelétá. V zimě sem z Prahy létá charter společnosti Neos, který se prodává hlavně jako zájezd. Samostatnou letenku hledejte s přestupem, například přes Abú Dhabí, Šardžá, Dauhá nebo Istanbul.",
+     "Nejkratší cesta s jedním přestupem v našich datech trvá zhruba 12 hodin. Druhá možnost je letět do Bangkoku a pokračovat vnitrostátním letem. Porovnejte celkovou cenu i se zavazadlem."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště na pláže",
+    "p": [
+     "Letiště je na severu ostrova, 32 kilometrů od města Phuket. Nejblíž máte pláže Nai Yang a Mai Khao, na Patong, Karon nebo Katu počítejte s delší cestou autem. Když jedete na Phi Phi, ověřte si čas posledního trajektu ještě před koupí letenky."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Létá se z Prahy na Phuket přímo?",
+    "a": "Jen charterem v zimní sezoně, obvykle v rámci zájezdu. Běžné letenky mají aspoň jeden přestup."
+   },
+   {
+    "q": "Je lepší letět na Phuket, nebo do Bangkoku?",
+    "a": "Kvůli plážím na jihu rovnou na Phuket. Bangkok se vyplatí, když chcete vidět i město a sever země, nebo když vyjde s vnitrostátním letem výrazně levněji."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-bangkok/",
+    "title": "Bangkok",
+    "text": "Brána do Thajska"
+   },
+   {
+    "href": "/letenky-praha-bali/",
+    "title": "Bali",
+    "text": "Rýžová pole a surf"
+   },
+   {
+    "href": "/letenky-praha-hanoj/",
+    "title": "Hanoj",
+    "text": "Staré město a Ha Long"
+   },
+   {
+    "href": "/letenky-praha-dubaj/",
+    "title": "Dubaj",
+    "text": "Zimní teplo"
+   }
+  ],
+  "climate": [
+   30,
+   31,
+   32,
+   31,
+   30,
+   30,
+   29,
+   29,
+   29,
+   29,
+   29,
+   29
+  ]
+ },
+ "900003": {
+  "type": "route",
+  "code": "HAN",
+  "slug": "letenky-praha-hanoj",
+  "h1": "Letenky do Hanoje z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Staré město, pouliční jídlo a cesta do zátoky Ha Long. Podívejte se, kdy je let do Hanoje nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Staré město, pouliční jídlo a cesta do zátoky Ha Long.",
+  "sections": [
+   {
+    "h": "Kdy letět do Hanoje",
+    "p": [
+     "Na sever Vietnamu se nejlépe cestuje v březnu, dubnu, říjnu a listopadu: není vedro a prší méně. Zima je v Hanoji překvapivě chladná, léto horké, vlhké a deštivé.",
+     "Pozor na svátek Tet, lunární nový rok na přelomu ledna a února. Letenky jsou v té době drahé a řada obchodů a restaurací zavírá."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Lety a přestupy z Prahy do Hanoje",
+    "p": [
+     "Od října 2026 létá z Prahy do Hanoje dvakrát týdně Vietjet s mezipřistáním v Almaty. Často se o lince píše jako o přímé, letadlo ale cestou zastavuje.",
+     "Další spojení nabízejí Etihad, Qatar Airways, Turkish Airlines nebo LOT s přestupem na svých základnách. U Vietjetu si spočítejte cenu i s odbaveným zavazadlem, u tradičních dopravců bývá častěji v ceně."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště do centra",
+    "p": [
+     "Letiště Noi Bai je asi 35 kilometrů od centra. Do staré čtvrti a k hlavnímu nádraží jezdí autobus číslo 86, pohodlnější je taxi nebo auto objednané předem. Metro na letiště zatím nevede."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Létá se z Prahy do Hanoje přímo?",
+    "a": "Vietjet létá z Prahy bez přesedání na jinou linku, ale s mezipřistáním v Almaty. Úplně nepřerušený let jsme v přehledech linek nenašli."
+   },
+   {
+    "q": "Kdy je v Hanoji nejlepší počasí?",
+    "a": "V březnu, dubnu, říjnu a listopadu. Od května do září je horko a často prší."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-bangkok/",
+    "title": "Bangkok",
+    "text": "Brána do Thajska"
+   },
+   {
+    "href": "/letenky-praha-phuket/",
+    "title": "Phuket",
+    "text": "Pláže Andamanského moře"
+   },
+   {
+    "href": "/letenky-praha-bali/",
+    "title": "Bali",
+    "text": "Rýžová pole a surf"
+   },
+   {
+    "href": "/letenky-praha-tokio/",
+    "title": "Tokio",
+    "text": "Japonsko na vlastní pěst"
+   }
+  ],
+  "climate": [
+   21,
+   22,
+   26,
+   29,
+   31,
+   33,
+   33,
+   32,
+   31,
+   28,
+   26,
+   22
+  ]
+ },
+ "900004": {
+  "type": "route",
+  "code": "ALC",
+  "slug": "letenky-praha-alicante",
+  "h1": "Letenky do Alicante z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Pláže Costa Blanca a hrad nad městem. Podívejte se, kdy je let do Alicante nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Pláže Costa Blanca a hrad nad městem.",
+  "sections": [
+   {
+    "h": "Kdy letět do Alicante",
+    "p": [
+     "Koupací sezona na Costa Blanca trvá od června do října. V zimě tu bývá přes den kolem 16 stupňů, což stačí na procházky, výlety i kolo.",
+     "Nejlevnější bývá zima a brzké jaro, nejdražší červenec a srpen. Dobrou volbou jsou květen, červen a druhá polovina září."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy do Alicante",
+    "p": [
+     "Přímo z Prahy létají podle přehledu z prosince 2026 easyJet a Eurowings, každý jen jednou nebo dvakrát týdně. Nabídka se na letní sezonu 2027 mění, proto si linku ověřte pro svůj termín.",
+     "Když přímý let nesedí, bývá výhodný přestup nebo odlet z Bratislavy či Vídně. V okolí je i letiště ve Valencii."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště do města a na pláže",
+    "p": [
+     "Letiště leží asi 9 kilometrů jihozápadně od Alicante. Do centra k nádraží a přístavu jezdí autobus C6. Do Benidormu nebo Torrevieji si předem najděte přímý autobus, případně si půjčte auto."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jak dlouho trvá let z Prahy do Alicante?",
+    "a": "Přímý let zhruba 2 hodiny a 50 minut. S přestupem nejčastěji pět a více hodin."
+   },
+   {
+    "q": "Dá se v Alicante koupat na jaře?",
+    "a": "Vzduch má v květnu přes den kolem 23 stupňů, moře je ale ještě chladné. Na koupání je jistější červen až říjen."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-valencie/",
+    "title": "Valencie",
+    "text": "Město, pláž a paella"
+   },
+   {
+    "href": "/letenky-praha-barcelona/",
+    "title": "Barcelona",
+    "text": "Gaudí, pláže a tapas"
+   },
+   {
+    "href": "/letenky-praha-malaga/",
+    "title": "Málaga",
+    "text": "Moře a Andalusie"
+   },
+   {
+    "href": "/letenky-praha-palermo/",
+    "title": "Palermo",
+    "text": "Sicílie a trhy"
+   }
+  ],
+  "climate": [
+   16,
+   17,
+   18,
+   20,
+   23,
+   27,
+   29,
+   30,
+   27,
+   24,
+   20,
+   17
+  ]
+ },
+ "900005": {
+  "type": "route",
+  "code": "HRG",
+  "slug": "letenky-praha-hurghada",
+  "h1": "Letenky do Hurghady z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Korálové útesy a teplo i uprostřed zimy. Podívejte se, kdy je let do Hurghady nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Korálové útesy a teplo i uprostřed zimy.",
+  "sections": [
+   {
+    "h": "Kdy letět do Hurghady",
+    "p": [
+     "Do Hurghady se dá letět celý rok a skoro nikdy tu neprší. Nejpříjemnější je duben, květen, říjen a listopad. V létě mají odpoledne kolem 35 stupňů, v zimě přes dvacet, ale večery jsou chladné a často fouká.",
+     "Letenky a hotely zdražují hlavně o jarních a podzimních prázdninách a na Vánoce. Leden a začátek února bývají levnější."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy do Hurghady",
+    "p": [
+     "Přímo z Prahy létají podle přehledu z prosince 2026 Smartwings a Air Cairo. Část kapacity prodávají cestovní kanceláře, takže se vyplatí porovnat samotnou letenku i zájezd.",
+     "Nejlevnější nabídky mívají přestup, často v Istanbulu. Zkontrolujte, jestli nečekáte na letišti přes noc."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště k hotelu",
+    "p": [
+     "Letiště je na okraji města, asi 5 kilometrů od čtvrti El Dahar. Do Sahl Hasheesh, Makadi Bay nebo Somy se jede delší dobu na jih, do El Gouny na sever. Transfer si domluvte s hotelem předem, ušetříte si smlouvání po příletu."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jak dlouho se letí z Prahy do Hurghady?",
+    "a": "Přímý let trvá zhruba 4 hodiny a 20 minut."
+   },
+   {
+    "q": "Je v Hurghadě teplo i v lednu?",
+    "a": "Přes den bývá kolem 21 stupňů. Na slunci je příjemně, na večer a na loď si vezměte bundu."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-tenerife/",
+    "title": "Tenerife",
+    "text": "Zimní slunce"
+   },
+   {
+    "href": "/letenky-praha-dubaj/",
+    "title": "Dubaj",
+    "text": "Zimní teplo"
+   },
+   {
+    "href": "/letenky-praha-antalya/",
+    "title": "Antalya",
+    "text": "Turecká riviéra"
+   },
+   {
+    "href": "/letenky-praha-larnaka/",
+    "title": "Larnaka",
+    "text": "Kypr skoro celý rok"
+   }
+  ],
+  "climate": [
+   21,
+   21,
+   24,
+   27,
+   31,
+   34,
+   35,
+   35,
+   33,
+   30,
+   26,
+   23
+  ]
+ },
+ "900006": {
+  "type": "route",
+  "code": "HER",
+  "slug": "letenky-praha-kreta",
+  "h1": "Letenky na Krétu z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Laguny, soutěsky a pláže na největším řeckém ostrově. Podívejte se, kdy je let na Krétu nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Laguny, soutěsky a pláže na největším řeckém ostrově.",
+  "sections": [
+   {
+    "h": "Kdy letět na Krétu",
+    "p": [
+     "Hlavní sezona na Krétě trvá od května do října. V červenci a srpnu bývá kolem 31 stupňů, přes den ale pomáhá vítr. Na výlety a soutěsky je lepší květen, začátek června a druhá polovina září.",
+     "Letenky na léto se vyplatí hledat už na jaře. V zimě bývá spojů méně a často s přestupem."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy na Krétu",
+    "p": [
+     "V sezoně létají z Prahy do Heraklionu přímo Smartwings a Eurowings. Smartwings má v prosincovém přehledu i linku do Chanie na západě ostrova. Zimní provoz se v jednotlivých zdrojích liší, proto si termín ověřte.",
+     "Porovnejte obě letiště podle toho, kde budete bydlet. Heraklion se hodí pro střed a východ, Chania pro Balos, Elafonisi a soutěsku Samaria."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Heraklion, nebo Chania?",
+    "p": [
+     "Letiště v Heraklionu leží asi 5 kilometrů východně od centra. Ostrov je dlouhý a přejezd z jednoho konce na druhý zabere i několik hodin. Na delší pobyt se proto hodí auto, nebo přílet na jedno letiště a odlet z druhého."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Na které letiště na Krétě letět?",
+    "a": "Do Heraklionu, když bydlíte ve střední nebo východní části. Do Chanie, když míříte na západ ostrova."
+   },
+   {
+    "q": "Kdy je na Krétě nejlepší počasí?",
+    "a": "Na koupání od června do září, na výlety v květnu a říjnu, kdy bývá kolem 25 stupňů."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-ateny/",
+    "title": "Atény",
+    "text": "Akropole a ostrovy"
+   },
+   {
+    "href": "/letenky-praha-antalya/",
+    "title": "Antalya",
+    "text": "Turecká riviéra"
+   },
+   {
+    "href": "/letenky-praha-larnaka/",
+    "title": "Larnaka",
+    "text": "Kypr skoro celý rok"
+   },
+   {
+    "href": "/letenky-praha-malta/",
+    "title": "Malta",
+    "text": "Moře, historie a potápění"
+   }
+  ],
+  "climate": [
+   16,
+   16,
+   18,
+   21,
+   25,
+   29,
+   31,
+   31,
+   28,
+   25,
+   21,
+   17
+  ]
+ },
+ "900007": {
+  "type": "route",
+  "code": "IST",
+  "slug": "letenky-praha-istanbul",
+  "h1": "Letenky do Istanbulu z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Mešity, bazary a trajekt mezi dvěma kontinenty. Podívejte se, kdy je let do Istanbulu nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Mešity, bazary a trajekt mezi dvěma kontinenty.",
+  "sections": [
+   {
+    "h": "Kdy letět do Istanbulu",
+    "p": [
+     "Na prohlídku města jsou nejlepší duben, květen, září a říjen. V létě bývá kolem 29 stupňů a památky jsou plné, v zimě počítejte s deštěm a teplotou kolem deseti stupňů.",
+     "Zimní termíny patří k nejlevnějším. Ceny rostou o Velikonocích, v létě a v době muslimských svátků."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy do Istanbulu",
+    "p": [
+     "Přímo z Prahy létají Turkish Airlines na letiště Istanbul (IST) a Pegasus s AJetem na letiště Sabiha Gökçen (SAW). Spojů je několik denně, takže si můžete vybrat i čas příletu.",
+     "Pegasus a AJet bývají levnější, základní tarif ale často nezahrnuje větší zavazadlo. U Turkish Airlines porovnávejte cenu včetně kufru, rozdíl se tím někdy smaže."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letišť do centra",
+    "p": [
+     "Letiště Istanbul leží na evropské straně a do města vede metro M11, na Taksim jezdí autobusy Havaist. Sabiha Gökçen je na asijské straně, 32 kilometrů od centra, a jezdí sem metro M4 z Kadıköy. Podle toho, kde bydlíte, může dražší let na bližší letiště vyjít celkově výhodněji."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Které letiště v Istanbulu je lepší?",
+    "a": "Pro evropskou část s památkami bývá praktičtější IST, pro asijskou stranu SAW. Rozhoduje i čas příletu a cena dopravy."
+   },
+   {
+    "q": "Jak dlouho trvá let z Prahy do Istanbulu?",
+    "a": "Přímý let 2 hodiny a 35 až 50 minut podle letiště."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-ateny/",
+    "title": "Atény",
+    "text": "Akropole a ostrovy"
+   },
+   {
+    "href": "/letenky-praha-antalya/",
+    "title": "Antalya",
+    "text": "Turecká riviéra"
+   },
+   {
+    "href": "/letenky-praha-rim/",
+    "title": "Řím",
+    "text": "Památky a jídlo"
+   },
+   {
+    "href": "/letenky-praha-neapol/",
+    "title": "Neapol",
+    "text": "Pizza, Vesuv a Pompeje"
+   }
+  ],
+  "climate": [
+   9,
+   10,
+   13,
+   17,
+   21,
+   27,
+   29,
+   29,
+   26,
+   20,
+   16,
+   12
+  ]
+ },
+ "900008": {
+  "type": "route",
+  "code": "VLC",
+  "slug": "letenky-praha-valencie",
+  "h1": "Letenky do Valencie z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Moderní architektura, tržnice a městská pláž. Podívejte se, kdy je let do Valencie nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Moderní architektura, tržnice a městská pláž.",
+  "sections": [
+   {
+    "h": "Kdy letět do Valencie",
+    "p": [
+     "Na poznávání se Valencie hodí skoro celý rok, v lednu tu přes den bývá kolem 16 stupňů. Koupací sezona je od června do září, nejpříjemnější kombinaci města a moře nabízí červen a září.",
+     "V polovině března se koná slavnost Las Fallas. Je to zážitek, ale letenky i ubytování jsou v té době výrazně dražší."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy do Valencie",
+    "p": [
+     "Přímo z Prahy létá podle přehledu z prosince 2026 Eurowings. Smartwings linku na zimu přerušují a vracejí se začátkem března 2027.",
+     "V zimě bývají levnější lety s přestupem. Porovnejte i přílet do Alicante, mezi oběma městy jezdí vlaky."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště do centra",
+    "p": [
+     "Letiště je 8 kilometrů západně od města. Do centra jezdí metro linkami 3 a 5, cesta trvá asi 15 minut. Na pláž Malvarrosa pokračujte městskou dopravou, na kole ji máte z centra po rovině."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Létá se z Prahy do Valencie přímo?",
+    "a": "Ano, v zimě Eurowings a od března 2027 podle plánu znovu i Smartwings."
+   },
+   {
+    "q": "Kolik dní na Valencii stačí?",
+    "a": "Na město tři dny. Když chcete přidat pláž nebo výlet k jezeru Albufera, počítejte s pěti."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-alicante/",
+    "title": "Alicante",
+    "text": "Costa Blanca"
+   },
+   {
+    "href": "/letenky-praha-barcelona/",
+    "title": "Barcelona",
+    "text": "Gaudí, pláže a tapas"
+   },
+   {
+    "href": "/letenky-praha-malaga/",
+    "title": "Málaga",
+    "text": "Moře a Andalusie"
+   },
+   {
+    "href": "/letenky-praha-porto/",
+    "title": "Porto",
+    "text": "Portugalsko levněji"
+   }
+  ],
+  "climate": [
+   16,
+   17,
+   18,
+   20,
+   24,
+   28,
+   30,
+   31,
+   28,
+   24,
+   20,
+   17
+  ]
+ },
+ "900009": {
+  "type": "route",
+  "code": "NAP",
+  "slug": "letenky-praha-neapol",
+  "h1": "Letenky do Neapole z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Pizza, Pompeje a lodě na Capri. Podívejte se, kdy je let do Neapole nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Pizza, Pompeje a lodě na Capri.",
+  "sections": [
+   {
+    "h": "Kdy letět do Neapole",
+    "p": [
+     "Na město a Pompeje jsou nejlepší duben, květen, září a říjen. V létě bývá v ulicích i ve vykopávkách horko, zato jezdí nejvíc lodí na Capri a Ischii.",
+     "Nejlevnější letenky bývají v lednu, únoru a listopadu. Na léto a prodloužené víkendy kupujte dřív, linka je oblíbená."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy do Neapole",
+    "p": [
+     "Přímo z Prahy létají easyJet, Ryanair a Wizz Air, dohromady několikrát týdně až denně. Díky konkurenci se tu objevují nízké ceny i na víkend.",
+     "Všichni tři jsou nízkonákladoví dopravci. Než porovnáte cenu, přidejte stejné zavazadlo, jinak srovnání klame."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště do města a na lodě",
+    "p": [
+     "Letiště Capodichino je jen asi 6 kilometrů od centra. Autobus Alibus jezdí k hlavnímu nádraží na Piazza Garibaldi a do přístavu, odkud vyplouvají lodě na ostrovy. Do Pompejí pokračujte vlakem z nádraží Garibaldi."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jak dlouho trvá let z Prahy do Neapole?",
+    "a": "Přímý let přibližně 2 hodiny."
+   },
+   {
+    "q": "Stačí na Neapol víkend?",
+    "a": "Na město a pizzu ano. Na Pompeje, Vesuv nebo Capri si přidejte aspoň jeden až dva dny."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-rim/",
+    "title": "Řím",
+    "text": "Památky a jídlo"
+   },
+   {
+    "href": "/letenky-praha-palermo/",
+    "title": "Palermo",
+    "text": "Sicílie a trhy"
+   },
+   {
+    "href": "/letenky-praha-milan/",
+    "title": "Milán",
+    "text": "Móda, Duomo a jezera"
+   },
+   {
+    "href": "/letenky-praha-malta/",
+    "title": "Malta",
+    "text": "Moře, historie a potápění"
+   }
+  ],
+  "climate": [
+   13,
+   14,
+   16,
+   19,
+   22,
+   28,
+   30,
+   31,
+   27,
+   22,
+   18,
+   14
+  ]
+ },
+ "900010": {
+  "type": "route",
+  "code": "RAK",
+  "slug": "letenky-praha-marrakes",
+  "h1": "Letenky do Marrákeše z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Medina, zahrady a výlety do Atlasu. Podívejte se, kdy je let do Marrákeše nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Medina, zahrady a výlety do Atlasu.",
+  "sections": [
+   {
+    "h": "Kdy letět do Marrákeše",
+    "p": [
+     "Nejlepší měsíce jsou březen, duben, říjen a listopad, kdy bývá přes den mezi 23 a 30 stupni. V červenci a srpnu odpolední teploty často dosahují 39 stupňů. V zimě je přes den kolem dvaceti, noci jsou ale studené.",
+     "Levné letenky se tu objevují hlavně od prosince do února. O jarních prázdninách a na Velikonoce ceny rostou."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy do Marrákeše",
+    "p": [
+     "Přímo z Prahy létají podle přehledu z prosince 2026 easyJet dvakrát týdně a Eurowings jednou týdně. Dny odletu jsou pevné, takže délku pobytu přizpůsobte letovému řádu.",
+     "Když přímý let nevychází, hledejte přestup ve Španělsku, Francii nebo v Itálii. U dvou samostatných letenek si nechte na přestup dost času."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště do mediny",
+    "p": [
+     "Letiště Menara leží jen pár kilometrů od mediny. Vezměte si taxi a na ceně se domluvte dřív, než nastoupíte. Do uliček mediny auta většinou nesmějí, proto si s ubytováním domluvte, kde vás vyzvednou."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Létá se z Prahy do Marrákeše přímo?",
+    "a": "Ano, v zimě 2026/2027 easyJet a Eurowings. Přímý let trvá přibližně čtyři hodiny."
+   },
+   {
+    "q": "Je v Marrákeši v zimě teplo?",
+    "a": "Přes den kolem 20 stupňů, po setmění se rychle ochladí. Hodí se teplá vrstva i do pokoje."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-malaga/",
+    "title": "Málaga",
+    "text": "Moře a Andalusie"
+   },
+   {
+    "href": "/letenky-praha-tenerife/",
+    "title": "Tenerife",
+    "text": "Zimní slunce"
+   },
+   {
+    "href": "/letenky-praha-hurghada/",
+    "title": "Hurghada",
+    "text": "Rudé moře celý rok"
+   },
+   {
+    "href": "/letenky-praha-istanbul/",
+    "title": "Istanbul",
+    "text": "Bazary a Bospor"
+   }
+  ],
+  "climate": [
+   20,
+   22,
+   23,
+   26,
+   30,
+   34,
+   39,
+   39,
+   34,
+   30,
+   24,
+   21
+  ]
+ },
+ "900011": {
+  "type": "route",
+  "code": "ATH",
+  "slug": "letenky-praha-ateny",
+  "h1": "Letenky do Atén z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Akropole, taverny a trajekty na ostrovy. Podívejte se, kdy je let do Atén nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Akropole, taverny a trajekty na ostrovy.",
+  "sections": [
+   {
+    "h": "Kdy letět do Atén",
+    "p": [
+     "Na památky jsou nejlepší březen až květen a říjen. V červenci a srpnu bývá i přes 33 stupňů a Akropole se v největším horku může zavírat. V zimě je přes den kolem 14 stupňů a u památek je klid.",
+     "Nejlevnější bývají leden, únor a listopad. Když pokračujete na ostrovy, plánujte od května do října, kdy jezdí nejvíc trajektů."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy do Atén",
+    "p": [
+     "Přímo z Prahy létají Aegean a SKY express, sezonně nebo jednou týdně i další dopravci. Letadla létají i v zimě.",
+     "Aegean i SKY express nabízejí návazné lety na ostrovy. Společná rezervace je jistější než dvě samostatné letenky, protože při zpoždění řeší návaznost dopravce."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště do centra a do Pirea",
+    "p": [
+     "Letiště je asi 30 kilometrů po silnici od centra. Do města jede metro linka 3 a příměstská železnice, metrem se dostanete až do přístavu Pireus. Než koupíte lístek na trajekt, ověřte si, ze kterého přístavu odplouvá, některé lodě jezdí z Rafiny."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Kolik dní stačí na Atény?",
+    "a": "Na Akropoli, muzeum a centrum tři dny. Na výlet na mys Sunion nebo na ostrov Aigina přidejte jeden den."
+   },
+   {
+    "q": "Jak dlouho trvá let z Prahy do Atén?",
+    "a": "Přímý let zhruba 2 hodiny a 30 minut."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-kreta/",
+    "title": "Kréta",
+    "text": "Laguny a soutěsky"
+   },
+   {
+    "href": "/letenky-praha-istanbul/",
+    "title": "Istanbul",
+    "text": "Bazary a Bospor"
+   },
+   {
+    "href": "/letenky-praha-rim/",
+    "title": "Řím",
+    "text": "Památky a jídlo"
+   },
+   {
+    "href": "/letenky-praha-larnaka/",
+    "title": "Larnaka",
+    "text": "Kypr skoro celý rok"
+   }
+  ],
+  "climate": [
+   13,
+   14,
+   16,
+   21,
+   25,
+   31,
+   34,
+   33,
+   29,
+   24,
+   19,
+   14
+  ]
+ },
+ "900012": {
+  "type": "route",
+  "code": "AYT",
+  "slug": "letenky-praha-antalya",
+  "h1": "Letenky do Antalye z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Turecká riviéra, antická města a starý přístav. Podívejte se, kdy je let do Antalye nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Turecká riviéra, antická města a starý přístav.",
+  "sections": [
+   {
+    "h": "Kdy letět do Antalye",
+    "p": [
+     "Koupací sezona trvá od května do října. V červenci a srpnu bývá i přes 35 stupňů, příjemnější jsou květen, začátek června, druhá polovina září a říjen. V zimě je přes den kolem 15 stupňů a častěji prší.",
+     "Na léto porovnejte samotnou letenku i zájezd, protože do Antalye létá hodně charterů. Zimní letenky bývají levnější a hodí se na památky a golf."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy do Antalye",
+    "p": [
+     "Přímo z Prahy létají Smartwings, Pegasus a SunExpress, v sezoně přidávají lety i charterové společnosti. Spojů je v létě víc než v zimě.",
+     "Přestup v Istanbulu bývá levnější, celkový čas ale vychází na pět hodin a víc. U krátkého pobytu dejte přednost přímému letu."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště do města a letovisek",
+    "p": [
+     "Letiště je 13 kilometrů od centra Antalye. K autobusovému nádraží jezdí autobus 600, do Lary autobus 800. Do Side, Belek nebo Kemeru je to dál a nejjednodušší je transfer objednaný přes hotel. Do Alanye zvažte i letiště Gazipaşa."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Kdy je v Antalyi nejtepleji?",
+    "a": "V červenci a srpnu, kdy průměrná odpolední teplota dosahuje 35 až 37 stupňů."
+   },
+   {
+    "q": "Vyplatí se samotná letenka, nebo zájezd?",
+    "a": "V hlavní sezoně bývá výhodný zájezd s charterem. Mimo sezonu a na poznávání vychází často lépe letenka a hotel zvlášť."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-istanbul/",
+    "title": "Istanbul",
+    "text": "Bazary a Bospor"
+   },
+   {
+    "href": "/letenky-praha-larnaka/",
+    "title": "Larnaka",
+    "text": "Kypr skoro celý rok"
+   },
+   {
+    "href": "/letenky-praha-kreta/",
+    "title": "Kréta",
+    "text": "Laguny a soutěsky"
+   },
+   {
+    "href": "/letenky-praha-hurghada/",
+    "title": "Hurghada",
+    "text": "Rudé moře celý rok"
+   }
+  ],
+  "climate": [
+   14,
+   16,
+   18,
+   22,
+   27,
+   32,
+   37,
+   35,
+   33,
+   27,
+   22,
+   16
+  ]
+ },
+ "900013": {
+  "type": "route",
+  "code": "PMO",
+  "slug": "letenky-praha-palermo",
+  "h1": "Letenky do Palerma z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Trhy, normanské památky a pláž v Mondellu. Podívejte se, kdy je let do Palerma nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Trhy, normanské památky a pláž v Mondellu.",
+  "sections": [
+   {
+    "h": "Kdy letět do Palerma",
+    "p": [
+     "Na poznávání Sicílie jsou nejlepší duben až červen a září s říjnem. Koupat se dá od června do října. V zimě je přes den kolem 15 stupňů, častěji prší, ale letenky patří k nejlevnějším z Prahy.",
+     "Nejdražší je srpen, kdy mají dovolenou i Italové. Tehdy si rezervujte dřív i auto a ubytování u moře."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy do Palerma",
+    "p": [
+     "Přímo z Prahy létají Ryanair a Wizz Air, každý zhruba čtyřikrát týdně. Díky tomu se dá složit prodloužený víkend i celý týden.",
+     "Porovnejte také Katánii na východě ostrova. Hodí se, když chcete vidět Etnu, Taorminu a Syrakusy, nebo když chcete přiletět na jeden konec a odletět z druhého."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště do města",
+    "p": [
+     "Letiště leží asi 35 kilometrů západně od Palerma. Ze stanice Punta Raisi přímo u terminálu jezdí vlak na hlavní nádraží Palermo Centrale, jezdí i autobusy. Když přilétáte pozdě večer, ověřte si poslední spoj předem."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Létá se z Prahy do Palerma přímo?",
+    "a": "Ano, Ryanair a Wizz Air. Let trvá asi 2 hodiny a 20 minut."
+   },
+   {
+    "q": "Potřebuju na Sicílii auto?",
+    "a": "Na samotné Palermo ne. Na pláže, Segestu nebo vnitrozemí se auto hodí, veřejná doprava tam jezdí méně často."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-neapol/",
+    "title": "Neapol",
+    "text": "Pizza, Vesuv a Pompeje"
+   },
+   {
+    "href": "/letenky-praha-rim/",
+    "title": "Řím",
+    "text": "Památky a jídlo"
+   },
+   {
+    "href": "/letenky-praha-malta/",
+    "title": "Malta",
+    "text": "Moře, historie a potápění"
+   },
+   {
+    "href": "/letenky-praha-alicante/",
+    "title": "Alicante",
+    "text": "Costa Blanca"
+   }
+  ],
+  "climate": [
+   15,
+   15,
+   17,
+   19,
+   22,
+   27,
+   31,
+   31,
+   27,
+   24,
+   20,
+   16
+  ]
+ },
+ "900014": {
+  "type": "route",
+  "code": "LCA",
+  "slug": "letenky-praha-larnaka",
+  "h1": "Letenky do Larnaky z Prahy",
+  "kicker": "Levné letenky z Prahy",
+  "intro": "Kyperské pláže s dlouhou sezonou. Podívejte se, kdy je let do Larnaky nejlevnější, kdo tam z Prahy létá a s čím počítat na letišti.",
+  "tagline": "Kyperské pláže s dlouhou sezonou.",
+  "sections": [
+   {
+    "h": "Kdy letět do Larnaky",
+    "p": [
+     "Kypr má dlouhou sezonu, koupat se dá od května do začátku listopadu. V červenci a srpnu bývá 33 a více stupňů, v zimě přes den kolem 17, což stačí na výlety a procházky.",
+     "Zimní a brzké jarní letenky bývají výrazně levnější než letní. Dobrým kompromisem je duben, květen a říjen."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Přímé lety z Prahy do Larnaky",
+    "p": [
+     "Přímo z Prahy létají Wizz Air a Smartwings, v zimě 2026/2027 také Cyprus Airways. Cyprus Airways se podle přehledu linek na léto 2027 do Prahy nevrací.",
+     "Na západ ostrova může být výhodnější letiště v Pafosu. Před koupí si porovnejte, kam vás čeká delší přejezd."
+    ],
+    "boxes": []
+   },
+   {
+    "h": "Z letiště do města a letovisek",
+    "p": [
+     "Letiště je jen 4 kilometry od Larnaky a do města jezdí místní autobusy. Meziměstské autobusy spojují letiště s Limassolem, Nikósií, Ayia Napou a Protarasem. Na Kypru se jezdí vlevo, s tím počítejte, když si chcete půjčit auto."
+    ],
+    "boxes": []
+   }
+  ],
+  "faq": [
+   {
+    "q": "Kdy letět na Kypr k moři?",
+    "a": "Nejjistější je období od června do října. V květnu je už teplo, moře se ale teprve ohřívá."
+   },
+   {
+    "q": "Larnaka, nebo Pafos?",
+    "a": "Larnaka se hodí pro východ ostrova, Ayia Napu a Protaras. Pafos pro západní pobřeží a poloostrov Akamas."
+   },
+   {
+    "q": "Jsou ceny na stránce konečné?",
+    "a": "Ceny obnovujeme každou noc podle posledních vyhledávání. Dopravce je může mezitím změnit, konečnou cenu proto vždy uvidíte u partnera před platbou."
+   }
+  ],
+  "related": [
+   {
+    "href": "/letenky-praha-antalya/",
+    "title": "Antalya",
+    "text": "Turecká riviéra"
+   },
+   {
+    "href": "/letenky-praha-kreta/",
+    "title": "Kréta",
+    "text": "Laguny a soutěsky"
+   },
+   {
+    "href": "/letenky-praha-ateny/",
+    "title": "Atény",
+    "text": "Akropole a ostrovy"
+   },
+   {
+    "href": "/letenky-praha-hurghada/",
+    "title": "Hurghada",
+    "text": "Rudé moře celý rok"
+   }
+  ],
+  "climate": [
+   17,
+   17,
+   20,
+   24,
+   27,
+   31,
+   34,
+   33,
+   31,
+   28,
+   23,
+   19
+  ]
  }
 }

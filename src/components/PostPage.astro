@@ -47,6 +47,7 @@ const crumbs: Crumb[] = [HOME_CRUMB, BLOG_CRUMB, ...(cat ? [[cat.name, catUrl(ca
 				<h2>{r.to || goal ? 'Ověřte si aktuální cenu' : 'Najděte letenku k příštímu výletu'}</h2>
 				<p>{r.to || goal ? 'Akční ceny mizí rychle. Když už nejsou k mání, ukážeme nejbližší levnější termín.' : 'Porovnáme stovky spojení a najdeme nejvýhodnější cenu z Prahy i okolních letišť.'}</p>
 				<Search cta="post_end" compact {...(fare ? { fare } : { toCode: r.to || goal?.[0] || '', toLabel: label || (goal ? `${goal[1]} (${goal[0]})` : ''), dep: live ? r.dep : '', ret: live ? r.ret : '' })} from={start} />
+				<p class="zt4-post__more">Letíte jinam? <a href="/">Levné letenky</a> najdete i do dalších destinací.</p>
 			</div>
 		</article>
 		<aside class="zt4-post__aside">

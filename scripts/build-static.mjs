@@ -22,7 +22,7 @@ https://:deployment.zaletet.pages.dev/*
 /wp-content/*
   Cache-Control: public, max-age=31536000, immutable
 /js/*
-  Cache-Control: public, max-age=3600, must-revalidate
+  Cache-Control: private, max-age=3600, must-revalidate
 /data/*
   Cache-Control: public, max-age=3600
   X-Robots-Tag: noindex
