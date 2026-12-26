@@ -45,7 +45,7 @@ export function postSeo(p: Post): Seo {
 	if (!g) return s;
 	const named = new Set(g.filter((n) => n.name).map((n) => n['@id']));
 	const graph = g.filter((n) => !(n['@type'] === 'Person' && !n.name)).map((n) => n['@type'] !== 'BlogPosting' ? n
-		: { ...n, headline: plain(p.title), author: p.deal || !named.has(n.author?.['@id']) ? REDAKCE : { '@type': 'Person', ...n.author } });
+		: { ...n, headline: plain(p.title), author: p.deal || !n.author?.name || !named.has(n.author['@id']) ? REDAKCE : { '@type': 'Person', ...n.author } });
 	return { ...s, ld: { ...s.ld, '@graph': graph.map((n) => (n.dateModified ? { ...n, dateModified: p.modified } : n)) } };
 }
 
