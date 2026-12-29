@@ -184,5 +184,13 @@
  "/cestovni-pas-cena-a-vyrizeni/": {
   "title": "Cestovní pas 2026: cena, vyřízení, pas do 24 hodin",
   "desc": "Cestovní pas stojí 600 Kč, pro dítě 100 Kč. Jak ho vyřídit, co vzít na úřad, kolik stojí expresní pas a jak dlouho musí platit do zahraničí."
+ },
+ "/vizum-do-egypta/": {
+  "title": "Vízum do Egypta 2027: cena 33 USD a jak ho vyřídit",
+  "desc": "Vízum do Egypta stojí od 1. 1. 2027 na letišti 33 dolarů. Kde ho koupit, kdy stačí e-vízum za 30 USD a kdy na Sinaj vízum nepotřebujete."
+ },
+ "/jet-lag/": {
+  "title": "Jet lag: příznaky, jak dlouho trvá a jak ho překonat",
+  "desc": "Jet lag přijde po letu přes více než tři časová pásma. Jak dlouho trvá, proč je na východ horší a co pomáhá před letem, v letadle i po příletu."
  }
 }
